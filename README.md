@@ -81,4 +81,3 @@ python3 dashboard.py
 3. Electrical Power Substation
 4. Oil & Gas Pipeline
 5. Building Automation System
-# miniproject-custom-ics-security-protocol
