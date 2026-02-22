@@ -1,0 +1,308 @@
+{
+  "device_name": "scenario-building",
+  "device_tier": "high",
+  "resource_multiplier": 1.0,
+  "timestamp": 1771773429.483931,
+  "mode": "scenario",
+  "scenario": {
+    "scenario": "Building Automation System",
+    "devices": [
+      {
+        "name": "Controller-HVAC-1",
+        "type": "plc",
+        "tier": "medium",
+        "cpu_mhz": 400,
+        "ram_kb": 2048,
+        "combos": {
+          "kyber512+chacha20_poly1305": {
+            "handshake_time": 0.002808064000419108,
+            "protect_mean": 2.6843249906960408e-05,
+            "protect_p95": 3.672080056276174e-05,
+            "protect_p99": 5.130975972861049e-05,
+            "meets_deadline": true
+          },
+          "kyber512+aes256_gcm": {
+            "handshake_time": 0.0014396459991985466,
+            "protect_mean": 9.505300113232806e-06,
+            "protect_p95": 1.6355648949684116e-05,
+            "protect_p99": 2.4345527745026616e-05,
+            "meets_deadline": true
+          },
+          "kyber768+chacha20_poly1305": {
+            "handshake_time": 0.002376095999352401,
+            "protect_mean": 2.3404549756378402e-05,
+            "protect_p95": 2.6349602012487605e-05,
+            "protect_p99": 3.898992104950592e-05,
+            "meets_deadline": true
+          },
+          "kyber768+aes256_gcm": {
+            "handshake_time": 0.002300565000041388,
+            "protect_mean": 8.432550202996936e-06,
+            "protect_p95": 1.089764991775156e-05,
+            "protect_p99": 2.0681131863966568e-05,
+            "meets_deadline": true
+          }
+        }
+      },
+      {
+        "name": "Controller-HVAC-2",
+        "type": "plc",
+        "tier": "medium",
+        "cpu_mhz": 400,
+        "ram_kb": 2048,
+        "combos": {
+          "kyber512+chacha20_poly1305": {
+            "handshake_time": 0.0014032469989615493,
+            "protect_mean": 7.881400051701348e-06,
+            "protect_p95": 9.478749961999716e-06,
+            "protect_p99": 1.4992549367889287e-05,
+            "meets_deadline": true
+          },
+          "kyber512+aes256_gcm": {
+            "handshake_time": 0.0014045629977772478,
+            "protect_mean": 8.270599573734217e-06,
+            "protect_p95": 1.3553550707001708e-05,
+            "protect_p99": 1.5993910819815932e-05,
+            "meets_deadline": true
+          },
+          "kyber768+chacha20_poly1305": {
+            "handshake_time": 0.0022732840006938204,
+            "protect_mean": 7.983950490597636e-06,
+            "protect_p95": 9.346299520984761e-06,
+            "protect_p99": 1.3485259296430734e-05,
+            "meets_deadline": true
+          },
+          "kyber768+aes256_gcm": {
+            "handshake_time": 0.002282838999235537,
+            "protect_mean": 9.27614983083913e-06,
+            "protect_p95": 1.1934600115637298e-05,
+            "protect_p99": 1.5181318958639161e-05,
+            "meets_deadline": true
+          }
+        }
+      },
+      {
+        "name": "Controller-HVAC-3",
+        "type": "plc",
+        "tier": "medium",
+        "cpu_mhz": 400,
+        "ram_kb": 2048,
+        "combos": {
+          "kyber512+chacha20_poly1305": {
+            "handshake_time": 0.0014160440005070996,
+            "protect_mean": 1.1822600390587467e-05,
+            "protect_p95": 1.5677951341785964e-05,
+            "protect_p99": 2.187879177654394e-05,
+            "meets_deadline": true
+          },
+          "kyber512+aes256_gcm": {
+            "handshake_time": 0.0014327190001495183,
+            "protect_mean": 1.289744996029185e-05,
+            "protect_p95": 1.706850143818884e-05,
+            "protect_p99": 2.4858502692950412e-05,
+            "meets_deadline": true
+          },
+          "kyber768+chacha20_poly1305": {
+            "handshake_time": 0.002294694997544866,
+            "protect_mean": 8.301500201923773e-06,
+            "protect_p95": 1.0510300671739975e-05,
+            "protect_p99": 1.6245261540461788e-05,
+            "meets_deadline": true
+          },
+          "kyber768+aes256_gcm": {
+            "handshake_time": 0.0022868189989821985,
+            "protect_mean": 1.203085066663334e-05,
+            "protect_p95": 1.30578528114711e-05,
+            "protect_p99": 2.0457969549170218e-05,
+            "meets_deadline": true
+          }
+        }
+      },
+      {
+        "name": "Controller-HVAC-4",
+        "type": "plc",
+        "tier": "medium",
+        "cpu_mhz": 400,
+        "ram_kb": 2048,
+        "combos": {
+          "kyber512+chacha20_poly1305": {
+            "handshake_time": 0.0014003299984324258,
+            "protect_mean": 1.2148449786764105e-05,
+            "protect_p95": 1.3332499474927322e-05,
+            "protect_p99": 1.7307298221567174e-05,
+            "meets_deadline": true
+          },
+          "kyber512+aes256_gcm": {
+            "handshake_time": 0.0013996829984534997,
+            "protect_mean": 1.2438750127330423e-05,
+            "protect_p95": 1.3210651013650935e-05,
+            "protect_p99": 1.7522130001452744e-05,
+            "meets_deadline": true
+          },
+          "kyber768+chacha20_poly1305": {
+            "handshake_time": 0.0022658880006929394,
+            "protect_mean": 8.016500578378327e-06,
+            "protect_p95": 8.913147394196133e-06,
+            "protect_p99": 1.1773028600146057e-05,
+            "meets_deadline": true
+          },
+          "kyber768+aes256_gcm": {
+            "handshake_time": 0.002280501001223456,
+            "protect_mean": 2.5505800294922665e-05,
+            "protect_p95": 4.282119953131769e-05,
+            "protect_p99": 5.045464036811607e-05,
+            "meets_deadline": true
+          }
+        }
+      },
+      {
+        "name": "Controller-HVAC-5",
+        "type": "plc",
+        "tier": "medium",
+        "cpu_mhz": 400,
+        "ram_kb": 2048,
+        "combos": {
+          "kyber512+chacha20_poly1305": {
+            "handshake_time": 0.0014484849998552818,
+            "protect_mean": 2.758940026978962e-05,
+            "protect_p95": 0.00010032739810412751,
+            "protect_p99": 0.00011325347964884711,
+            "meets_deadline": true
+          },
+          "kyber512+aes256_gcm": {
+            "handshake_time": 0.0014099410000198986,
+            "protect_mean": 8.600000182923395e-06,
+            "protect_p95": 1.2952450742886872e-05,
+            "protect_p99": 1.745849043800262e-05,
+            "meets_deadline": true
+          },
+          "kyber768+chacha20_poly1305": {
+            "handshake_time": 0.0022833770017314237,
+            "protect_mean": 8.118900404952001e-06,
+            "protect_p95": 9.483150824962656e-06,
+            "protect_p99": 1.5899827594694206e-05,
+            "meets_deadline": true
+          },
+          "kyber768+aes256_gcm": {
+            "handshake_time": 0.002276614999573212,
+            "protect_mean": 8.447950312984176e-06,
+            "protect_p95": 9.959149792848626e-06,
+            "protect_p99": 1.5935029841784845e-05,
+            "meets_deadline": true
+          }
+        }
+      },
+      {
+        "name": "Controller-HVAC-6",
+        "type": "plc",
+        "tier": "medium",
+        "cpu_mhz": 400,
+        "ram_kb": 2048,
+        "combos": {
+          "kyber512+chacha20_poly1305": {
+            "handshake_time": 0.0013907909997215029,
+            "protect_mean": 9.481400229560678e-06,
+            "protect_p95": 1.4167001972964505e-05,
+            "protect_p99": 1.9532599144440602e-05,
+            "meets_deadline": true
+          },
+          "kyber512+aes256_gcm": {
+            "handshake_time": 0.0013919449993409216,
+            "protect_mean": 8.27135045256e-06,
+            "protect_p95": 1.2477352720452473e-05,
+            "protect_p99": 1.3181873218854888e-05,
+            "meets_deadline": true
+          },
+          "kyber768+chacha20_poly1305": {
+            "handshake_time": 0.002269606000481872,
+            "protect_mean": 7.955499313538894e-06,
+            "protect_p95": 9.31360027607298e-06,
+            "protect_p99": 1.2925118026032572e-05,
+            "meets_deadline": true
+          },
+          "kyber768+aes256_gcm": {
+            "handshake_time": 0.0030459900008281693,
+            "protect_mean": 1.3925299936090595e-05,
+            "protect_p95": 1.6143200627993803e-05,
+            "protect_p99": 2.9066240822430678e-05,
+            "meets_deadline": true
+          }
+        }
+      },
+      {
+        "name": "Controller-HVAC-7",
+        "type": "plc",
+        "tier": "medium",
+        "cpu_mhz": 400,
+        "ram_kb": 2048,
+        "combos": {
+          "kyber512+chacha20_poly1305": {
+            "handshake_time": 0.0014044939998711925,
+            "protect_mean": 1.4816800467087888e-05,
+            "protect_p95": 2.1788799676869545e-05,
+            "protect_p99": 3.751775922864906e-05,
+            "meets_deadline": true
+          },
+          "kyber512+aes256_gcm": {
+            "handshake_time": 0.0014025089985807426,
+            "protect_mean": 1.4156999895931222e-05,
+            "protect_p95": 1.647699991735863e-05,
+            "protect_p99": 1.9684200560732274e-05,
+            "meets_deadline": true
+          },
+          "kyber768+chacha20_poly1305": {
+            "handshake_time": 0.0022939880000194535,
+            "protect_mean": 1.6609300291747787e-05,
+            "protect_p95": 2.6866847474593692e-05,
+            "protect_p99": 5.288697051582854e-05,
+            "meets_deadline": true
+          },
+          "kyber768+aes256_gcm": {
+            "handshake_time": 0.0023018059982859995,
+            "protect_mean": 1.4880550043017138e-05,
+            "protect_p95": 2.786260120046791e-05,
+            "protect_p99": 3.028852042916696e-05,
+            "meets_deadline": true
+          }
+        }
+      },
+      {
+        "name": "Controller-HVAC-8",
+        "type": "plc",
+        "tier": "medium",
+        "cpu_mhz": 400,
+        "ram_kb": 2048,
+        "combos": {
+          "kyber512+chacha20_poly1305": {
+            "handshake_time": 0.0014254560010158457,
+            "protect_mean": 1.4416549856832716e-05,
+            "protect_p95": 1.899070175568341e-05,
+            "protect_p99": 2.511174268875037e-05,
+            "meets_deadline": true
+          },
+          "kyber512+aes256_gcm": {
+            "handshake_time": 0.0014174719981383532,
+            "protect_mean": 1.5396349772345276e-05,
+            "protect_p95": 2.6672547755879352e-05,
+            "protect_p99": 2.8808908318751488e-05,
+            "meets_deadline": true
+          },
+          "kyber768+chacha20_poly1305": {
+            "handshake_time": 0.0023041679996822495,
+            "protect_mean": 1.4378899868461303e-05,
+            "protect_p95": 1.7695449969323824e-05,
+            "protect_p99": 2.6351091401011202e-05,
+            "meets_deadline": true
+          },
+          "kyber768+aes256_gcm": {
+            "handshake_time": 0.0023099509999156,
+            "protect_mean": 1.4036450374987908e-05,
+            "protect_p95": 1.697079969744665e-05,
+            "protect_p99": 2.9811762142344355e-05,
+            "meets_deadline": true
+          }
+        }
+      }
+    ]
+  }
+}

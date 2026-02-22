@@ -1,0 +1,241 @@
+{
+  "device_name": "attacks",
+  "device_tier": "high",
+  "resource_multiplier": 1.0,
+  "timestamp": 1771773429.8037555,
+  "mode": "attacks",
+  "attacks": {
+    "kyber768+chacha20_poly1305": {
+      "total_attacks": 8,
+      "attacks_blocked": 7,
+      "attacks_detected": 7,
+      "block_rate": 0.875,
+      "detection_rate": 0.875,
+      "total_data_leaked": 210,
+      "results": [
+        {
+          "type": "Eavesdropping",
+          "success": false,
+          "detected": true,
+          "data_leaked": 210
+        },
+        {
+          "type": "Man-in-the-Middle",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Replay Attack",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Command Injection",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Session Hijacking",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Downgrade Attack",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Quantum Attack (Shor's/Grover's)",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Insider Threat",
+          "success": true,
+          "detected": false,
+          "data_leaked": 0
+        }
+      ]
+    },
+    "kyber768+aes256_gcm": {
+      "total_attacks": 8,
+      "attacks_blocked": 7,
+      "attacks_detected": 7,
+      "block_rate": 0.875,
+      "detection_rate": 0.875,
+      "total_data_leaked": 210,
+      "results": [
+        {
+          "type": "Eavesdropping",
+          "success": false,
+          "detected": true,
+          "data_leaked": 210
+        },
+        {
+          "type": "Man-in-the-Middle",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Replay Attack",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Command Injection",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Session Hijacking",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Downgrade Attack",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Quantum Attack (Shor's/Grover's)",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Insider Threat",
+          "success": true,
+          "detected": false,
+          "data_leaked": 0
+        }
+      ]
+    },
+    "kyber1024+chacha20_poly1305": {
+      "total_attacks": 8,
+      "attacks_blocked": 7,
+      "attacks_detected": 7,
+      "block_rate": 0.875,
+      "detection_rate": 0.875,
+      "total_data_leaked": 210,
+      "results": [
+        {
+          "type": "Eavesdropping",
+          "success": false,
+          "detected": true,
+          "data_leaked": 210
+        },
+        {
+          "type": "Man-in-the-Middle",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Replay Attack",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Command Injection",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Session Hijacking",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Downgrade Attack",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Quantum Attack (Shor's/Grover's)",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Insider Threat",
+          "success": true,
+          "detected": false,
+          "data_leaked": 0
+        }
+      ]
+    },
+    "kyber1024+aes256_gcm": {
+      "total_attacks": 8,
+      "attacks_blocked": 7,
+      "attacks_detected": 7,
+      "block_rate": 0.875,
+      "detection_rate": 0.875,
+      "total_data_leaked": 210,
+      "results": [
+        {
+          "type": "Eavesdropping",
+          "success": false,
+          "detected": true,
+          "data_leaked": 210
+        },
+        {
+          "type": "Man-in-the-Middle",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Replay Attack",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Command Injection",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Session Hijacking",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Downgrade Attack",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Quantum Attack (Shor's/Grover's)",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Insider Threat",
+          "success": true,
+          "detected": false,
+          "data_leaked": 0
+        }
+      ]
+    }
+  }
+}

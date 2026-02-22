@@ -1,0 +1,308 @@
+{
+  "device_name": "scenario-power",
+  "device_tier": "high",
+  "resource_multiplier": 1.0,
+  "timestamp": 1771773429.5223653,
+  "mode": "scenario",
+  "scenario": {
+    "scenario": "Electrical Power Substation",
+    "devices": [
+      {
+        "name": "RTU-Breaker-1",
+        "type": "rtu",
+        "tier": "medium",
+        "cpu_mhz": 400,
+        "ram_kb": 1024,
+        "combos": {
+          "kyber512+chacha20_poly1305": {
+            "handshake_time": 0.002463834000081988,
+            "protect_mean": 1.4640800509369001e-05,
+            "protect_p95": 2.2036401060177026e-05,
+            "protect_p99": 3.712087913299908e-05,
+            "meets_deadline": true
+          },
+          "kyber512+aes256_gcm": {
+            "handshake_time": 0.0014482629994745366,
+            "protect_mean": 1.3596349344879854e-05,
+            "protect_p95": 1.690860044618604e-05,
+            "protect_p99": 2.8150520447525178e-05,
+            "meets_deadline": true
+          },
+          "kyber768+chacha20_poly1305": {
+            "handshake_time": 0.0023006699993857183,
+            "protect_mean": 8.498449642502236e-06,
+            "protect_p95": 1.060849863279146e-05,
+            "protect_p99": 1.9644897765829214e-05,
+            "meets_deadline": true
+          },
+          "kyber768+aes256_gcm": {
+            "handshake_time": 0.0023700900019321125,
+            "protect_mean": 1.1689399980241432e-05,
+            "protect_p95": 1.6680097360222175e-05,
+            "protect_p99": 6.079202157707179e-05,
+            "meets_deadline": true
+          }
+        }
+      },
+      {
+        "name": "RTU-Breaker-2",
+        "type": "rtu",
+        "tier": "medium",
+        "cpu_mhz": 400,
+        "ram_kb": 1024,
+        "combos": {
+          "kyber512+chacha20_poly1305": {
+            "handshake_time": 0.001401806999638211,
+            "protect_mean": 8.052649172896054e-06,
+            "protect_p95": 9.691499508335259e-06,
+            "protect_p99": 1.4350300698424681e-05,
+            "meets_deadline": true
+          },
+          "kyber512+aes256_gcm": {
+            "handshake_time": 0.0014022790019225795,
+            "protect_mean": 8.421249549428467e-06,
+            "protect_p95": 1.3126999692758548e-05,
+            "protect_p99": 1.4966198214096946e-05,
+            "meets_deadline": true
+          },
+          "kyber768+chacha20_poly1305": {
+            "handshake_time": 0.002277378000144381,
+            "protect_mean": 8.229499690060038e-06,
+            "protect_p95": 9.544351269141775e-06,
+            "protect_p99": 1.4763269646209655e-05,
+            "meets_deadline": true
+          },
+          "kyber768+aes256_gcm": {
+            "handshake_time": 0.0022768249982618727,
+            "protect_mean": 8.086550406005699e-06,
+            "protect_p95": 9.248300739272966e-06,
+            "protect_p99": 1.2976860707567532e-05,
+            "meets_deadline": true
+          }
+        }
+      },
+      {
+        "name": "RTU-Breaker-3",
+        "type": "rtu",
+        "tier": "medium",
+        "cpu_mhz": 400,
+        "ram_kb": 1024,
+        "combos": {
+          "kyber512+chacha20_poly1305": {
+            "handshake_time": 0.0013962619996163994,
+            "protect_mean": 7.683050353080034e-06,
+            "protect_p95": 8.841350791044537e-06,
+            "protect_p99": 1.2357870582491153e-05,
+            "meets_deadline": true
+          },
+          "kyber512+aes256_gcm": {
+            "handshake_time": 0.00139178199970047,
+            "protect_mean": 8.092700591078028e-06,
+            "protect_p95": 1.0218250827165324e-05,
+            "protect_p99": 1.3626852451125154e-05,
+            "meets_deadline": true
+          },
+          "kyber768+chacha20_poly1305": {
+            "handshake_time": 0.002283792997332057,
+            "protect_mean": 8.298499960801563e-06,
+            "protect_p95": 1.1946798804274299e-05,
+            "protect_p99": 1.6427761183877e-05,
+            "meets_deadline": true
+          },
+          "kyber768+aes256_gcm": {
+            "handshake_time": 0.0032821470013004728,
+            "protect_mean": 1.3171649879950564e-05,
+            "protect_p95": 1.4927600386727142e-05,
+            "protect_p99": 2.0834320130234107e-05,
+            "meets_deadline": true
+          }
+        }
+      },
+      {
+        "name": "RTU-Transformer-1",
+        "type": "rtu",
+        "tier": "medium",
+        "cpu_mhz": 400,
+        "ram_kb": 1024,
+        "combos": {
+          "kyber512+chacha20_poly1305": {
+            "handshake_time": 0.0014111989985394757,
+            "protect_mean": 1.4640100198448636e-05,
+            "protect_p95": 1.750644732965157e-05,
+            "protect_p99": 2.3258890432771286e-05,
+            "meets_deadline": true
+          },
+          "kyber512+aes256_gcm": {
+            "handshake_time": 0.002080357000522781,
+            "protect_mean": 1.2818600043829065e-05,
+            "protect_p95": 1.5208299555524724e-05,
+            "protect_p99": 2.2174459845700755e-05,
+            "meets_deadline": true
+          },
+          "kyber768+chacha20_poly1305": {
+            "handshake_time": 0.0023132090027502272,
+            "protect_mean": 2.5766000362636987e-05,
+            "protect_p95": 3.0853751741233286e-05,
+            "protect_p99": 3.838915050437207e-05,
+            "meets_deadline": true
+          },
+          "kyber768+aes256_gcm": {
+            "handshake_time": 0.0023557979984616395,
+            "protect_mean": 2.487165056663798e-05,
+            "protect_p95": 2.7319201399222956e-05,
+            "protect_p99": 3.4800641078618345e-05,
+            "meets_deadline": true
+          }
+        }
+      },
+      {
+        "name": "RTU-Transformer-2",
+        "type": "rtu",
+        "tier": "medium",
+        "cpu_mhz": 400,
+        "ram_kb": 1024,
+        "combos": {
+          "kyber512+chacha20_poly1305": {
+            "handshake_time": 0.0015668410014768597,
+            "protect_mean": 3.106065032625338e-05,
+            "protect_p95": 5.391190152295169e-05,
+            "protect_p99": 7.418718207190974e-05,
+            "meets_deadline": true
+          },
+          "kyber512+aes256_gcm": {
+            "handshake_time": 0.0014297400011855643,
+            "protect_mean": 2.4851949456206056e-05,
+            "protect_p95": 3.197229743818753e-05,
+            "protect_p99": 3.500165927107445e-05,
+            "meets_deadline": true
+          },
+          "kyber768+chacha20_poly1305": {
+            "handshake_time": 0.002299450999998953,
+            "protect_mean": 2.3350199990090913e-05,
+            "protect_p95": 2.5517648646200547e-05,
+            "protect_p99": 2.9616329884447615e-05,
+            "meets_deadline": true
+          },
+          "kyber768+aes256_gcm": {
+            "handshake_time": 0.0023167059989646077,
+            "protect_mean": 2.480180028214818e-05,
+            "protect_p95": 3.5486047818267255e-05,
+            "protect_p99": 3.563880931324093e-05,
+            "meets_deadline": true
+          }
+        }
+      },
+      {
+        "name": "RTU-Transformer-3",
+        "type": "rtu",
+        "tier": "medium",
+        "cpu_mhz": 400,
+        "ram_kb": 1024,
+        "combos": {
+          "kyber512+chacha20_poly1305": {
+            "handshake_time": 0.0014244320009311195,
+            "protect_mean": 8.563250048609916e-06,
+            "protect_p95": 1.0671551171981272e-05,
+            "protect_p99": 1.9830309356620986e-05,
+            "meets_deadline": true
+          },
+          "kyber512+aes256_gcm": {
+            "handshake_time": 0.0014203489990904927,
+            "protect_mean": 1.1908349733857904e-05,
+            "protect_p95": 1.3583697909780321e-05,
+            "protect_p99": 2.2927137943042892e-05,
+            "meets_deadline": true
+          },
+          "kyber768+chacha20_poly1305": {
+            "handshake_time": 0.003921302999515319,
+            "protect_mean": 1.1952299792028498e-05,
+            "protect_p95": 1.3959049283585052e-05,
+            "protect_p99": 2.0374210907903025e-05,
+            "meets_deadline": true
+          },
+          "kyber768+aes256_gcm": {
+            "handshake_time": 0.002293478999490617,
+            "protect_mean": 8.283449642476625e-06,
+            "protect_p95": 1.2306050302868249e-05,
+            "protect_p99": 1.796121166989905e-05,
+            "meets_deadline": true
+          }
+        }
+      },
+      {
+        "name": "Sensor-Current-1",
+        "type": "sensor",
+        "tier": "low",
+        "cpu_mhz": 100,
+        "ram_kb": 32,
+        "combos": {
+          "kyber512+chacha20_poly1305": {
+            "handshake_time": 0.005561079000472091,
+            "protect_mean": 8.0751004134072e-06,
+            "protect_p95": 1.0043800284620384e-05,
+            "protect_p99": 2.04071626649238e-05,
+            "meets_deadline": true
+          },
+          "kyber512+aes256_gcm": {
+            "handshake_time": 0.005572342000959907,
+            "protect_mean": 1.0451099660713225e-05,
+            "protect_p95": 1.3095199028612126e-05,
+            "protect_p99": 2.580543870863037e-05,
+            "meets_deadline": true
+          },
+          "kyber768+chacha20_poly1305": {
+            "handshake_time": 0.009063051002158318,
+            "protect_mean": 1.3311800103110727e-05,
+            "protect_p95": 1.7108198517235005e-05,
+            "protect_p99": 2.7842439740197715e-05,
+            "meets_deadline": true
+          },
+          "kyber768+aes256_gcm": {
+            "handshake_time": 0.009057586998096667,
+            "protect_mean": 8.706799417268484e-06,
+            "protect_p95": 1.1983899094047965e-05,
+            "protect_p99": 2.087437977024818e-05,
+            "meets_deadline": true
+          }
+        }
+      },
+      {
+        "name": "Sensor-Voltage-1",
+        "type": "sensor",
+        "tier": "low",
+        "cpu_mhz": 100,
+        "ram_kb": 32,
+        "combos": {
+          "kyber512+chacha20_poly1305": {
+            "handshake_time": 0.005545826999878045,
+            "protect_mean": 8.327100113092456e-06,
+            "protect_p95": 9.706151649879765e-06,
+            "protect_p99": 1.8737228419922744e-05,
+            "meets_deadline": true
+          },
+          "kyber512+aes256_gcm": {
+            "handshake_time": 0.005545753003389109,
+            "protect_mean": 8.212450484279544e-06,
+            "protect_p95": 1.0347552233724862e-05,
+            "protect_p99": 1.8031910803983907e-05,
+            "meets_deadline": true
+          },
+          "kyber768+chacha20_poly1305": {
+            "handshake_time": 0.009063123998203082,
+            "protect_mean": 1.1363599696778692e-05,
+            "protect_p95": 1.4589449529012212e-05,
+            "protect_p99": 2.833709102560531e-05,
+            "meets_deadline": true
+          },
+          "kyber768+aes256_gcm": {
+            "handshake_time": 0.009055685997736873,
+            "protect_mean": 9.431249964109156e-06,
+            "protect_p95": 1.1941798948100777e-05,
+            "protect_p99": 2.2563559978152607e-05,
+            "meets_deadline": true
+          }
+        }
+      }
+    ]
+  }
+}

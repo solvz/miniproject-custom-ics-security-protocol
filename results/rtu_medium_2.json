@@ -1,0 +1,4899 @@
+{
+  "device_name": "rtu-medium-2",
+  "device_tier": "medium",
+  "resource_multiplier": 2.0,
+  "timestamp": 1771773429.6770675,
+  "mode": "full",
+  "baseline": {
+    "num_packets": 200,
+    "serialize_time_mean": 4.880399865214713e-07,
+    "serialize_time_p95": 4.845000148634421e-07,
+    "deserialize_time_mean": 1.5142999473027884e-06,
+    "deserialize_time_p95": 1.6327005141647526e-06,
+    "packet_size_mean": 13.2,
+    "packet_size_min": 12,
+    "packet_size_max": 18,
+    "throughput_estimate_pps": 2049012.4326237047
+  },
+  "pqc": {
+    "kyber512": {
+      "name": "CRYSTALS-Kyber-512",
+      "security_level": 1,
+      "pk_size": 800,
+      "ct_size": 768,
+      "keygen": {
+        "mean": 0.0003019211998131747,
+        "std": 5.0108448565742405e-06,
+        "p95": 0.00030700160132255403,
+        "p99": 0.00031790592009201647,
+        "min": 0.00030012899878784083,
+        "max": 0.00032063199978438206
+      },
+      "encaps": {
+        "mean": 0.00038083940016804264,
+        "std": 3.932321608267545e-07,
+        "p95": 0.00038148240055306814,
+        "p99": 0.0003819124800793361,
+        "min": 0.0003804279986070469,
+        "max": 0.0003820199999609031
+      },
+      "decaps": {
+        "mean": 0.00042074446707071427,
+        "std": 5.974310973643355e-07,
+        "p95": 0.0004216928995447233,
+        "p99": 0.000422260180930607,
+        "min": 0.00042009200114989653,
+        "max": 0.00042240200127707794
+      },
+      "total_handshake_mean": 0.0011035050670519316
+    },
+    "kyber768": {
+      "name": "CRYSTALS-Kyber-768",
+      "security_level": 3,
+      "pk_size": 1184,
+      "ct_size": 1088,
+      "keygen": {
+        "mean": 0.0005008135330475245,
+        "std": 1.4353505526379474e-06,
+        "p95": 0.0005024849979236024,
+        "p99": 0.0005053969976870576,
+        "min": 0.000500147001730511,
+        "max": 0.0005061249976279214
+      },
+      "encaps": {
+        "mean": 0.0006210705326035774,
+        "std": 1.0207751927744884e-06,
+        "p95": 0.0006232397998246597,
+        "p99": 0.0006236575599905337,
+        "min": 0.0006201120013429318,
+        "max": 0.0006237620000320021
+      },
+      "decaps": {
+        "mean": 0.004021578866619772,
+        "std": 0.012500735988124496,
+        "p95": 0.01571534799986688,
+        "p99": 0.04377910960254664,
+        "min": 0.0006801529998483602,
+        "max": 0.0507950500032166
+      },
+      "total_handshake_mean": 0.005143462932270874
+    },
+    "kyber1024": {
+      "name": "CRYSTALS-Kyber-1024",
+      "security_level": 5,
+      "pk_size": 1568,
+      "ct_size": 1568,
+      "keygen": {
+        "mean": 0.0007406875331071206,
+        "std": 3.2630428733128056e-07,
+        "p95": 0.0007412280996504705,
+        "p99": 0.0007413776188332122,
+        "min": 0.0007402319970424287,
+        "max": 0.0007414149986288976
+      },
+      "encaps": {
+        "mean": 0.0008804462003657439,
+        "std": 3.895162193114848e-07,
+        "p95": 0.0008810807004920207,
+        "p99": 0.000881533740030136,
+        "min": 0.0008801080002740491,
+        "max": 0.0008816469999146648
+      },
+      "decaps": {
+        "mean": 0.0009896331995453997,
+        "std": 3.4241544431965486e-05,
+        "p95": 0.0010218790001090383,
+        "p99": 0.0010985766018711729,
+        "min": 0.0009801759988476988,
+        "max": 0.0011177510023117065
+      },
+      "total_handshake_mean": 0.002610766933018264
+    },
+    "ntru_hps2048509": {
+      "name": "NTRU-HPS-2048-509",
+      "security_level": 1,
+      "pk_size": 699,
+      "ct_size": 699,
+      "keygen": {
+        "mean": 0.004831168200083388,
+        "std": 0.01208774004069256,
+        "p95": 0.016138854298696916,
+        "p99": 0.043275250856895556,
+        "min": 0.0016000690011424012,
+        "max": 0.050059349996445235
+      },
+      "encaps": {
+        "mean": 0.0005011743332336967,
+        "std": 2.6024457169099303e-06,
+        "p95": 0.0005040469997766195,
+        "p99": 0.0005095014001562959,
+        "min": 0.0005001000026823021,
+        "max": 0.000510865000251215
+      },
+      "decaps": {
+        "mean": 0.0006005895331327338,
+        "std": 5.78543628617452e-07,
+        "p95": 0.0006015728984493762,
+        "p99": 0.0006022689800010994,
+        "min": 0.0006000659996061586,
+        "max": 0.0006024430003890302
+      },
+      "total_handshake_mean": 0.005932932066449818
+    },
+    "ntru_hps2048677": {
+      "name": "NTRU-HPS-2048-677",
+      "security_level": 3,
+      "pk_size": 930,
+      "ct_size": 930,
+      "keygen": {
+        "mean": 0.0057230243333227316,
+        "std": 0.01243174183568219,
+        "p95": 0.01735202090167144,
+        "p99": 0.04526107858015163,
+        "min": 0.0024002440004551318,
+        "max": 0.0522383429997717
+      },
+      "encaps": {
+        "mean": 0.0007004325336311013,
+        "std": 1.6801786890137364e-07,
+        "p95": 0.0007006055988313164,
+        "p99": 0.0007006459204421845,
+        "min": 0.0007000670011620969,
+        "max": 0.0007006560008449014
+      },
+      "decaps": {
+        "mean": 0.0008403861339805492,
+        "std": 1.7772118169615534e-07,
+        "p95": 0.0008406443990679691,
+        "p99": 0.000840676879233797,
+        "min": 0.0008401269988098647,
+        "max": 0.0008406849992752541
+      },
+      "total_handshake_mean": 0.007263843000934382
+    },
+    "ntru_hrss701": {
+      "name": "NTRU-HRSS-701",
+      "security_level": 3,
+      "pk_size": 1138,
+      "ct_size": 1138,
+      "keygen": {
+        "mean": 0.005426193333793587,
+        "std": 0.012069739691087607,
+        "p95": 0.016716710600303435,
+        "p99": 0.04381296132109125,
+        "min": 0.002200201000960078,
+        "max": 0.05058702400128823
+      },
+      "encaps": {
+        "mean": 0.003898262199800229,
+        "std": 0.012189996862289196,
+        "p95": 0.01530123909906246,
+        "p99": 0.04266749101894672,
+        "min": 0.0006401020000339486,
+        "max": 0.04950905399891781
+      },
+      "decaps": {
+        "mean": 0.0007608350662242932,
+        "std": 1.6982291354980573e-06,
+        "p95": 0.0007626746999449096,
+        "p99": 0.000766252538014669,
+        "min": 0.0007600639983138535,
+        "max": 0.0007671469975321088
+      },
+      "total_handshake_mean": 0.010085290599818109
+    },
+    "lightsaber": {
+      "name": "LightSaber",
+      "security_level": 1,
+      "pk_size": 672,
+      "ct_size": 736,
+      "keygen": {
+        "mean": 0.00024266693386986541,
+        "std": 6.82935064923026e-06,
+        "p95": 0.00025369379982294045,
+        "p99": 0.0002645219593978254,
+        "min": 0.00024007300089579076,
+        "max": 0.00026722899929154664
+      },
+      "encaps": {
+        "mean": 0.0003206811328709591,
+        "std": 1.2338222188152074e-06,
+        "p95": 0.00032270399897242895,
+        "p99": 0.0003246023987594526,
+        "min": 0.00032009300048230216,
+        "max": 0.00032507699870620854
+      },
+      "decaps": {
+        "mean": 0.0003605521337400811,
+        "std": 9.67097659647041e-07,
+        "p95": 0.0003616079004132189,
+        "p99": 0.00036361997976200653,
+        "min": 0.0003600790005293675,
+        "max": 0.00036412299959920347
+      },
+      "total_handshake_mean": 0.0009239002004809056
+    },
+    "saber": {
+      "name": "Saber",
+      "security_level": 3,
+      "pk_size": 992,
+      "ct_size": 1088,
+      "keygen": {
+        "mean": 0.00040033006662270053,
+        "std": 1.610360360292543e-07,
+        "p95": 0.00040059939965431113,
+        "p99": 0.0004006710809335345,
+        "min": 0.0004000690023531206,
+        "max": 0.0004006890012533404
+      },
+      "encaps": {
+        "mean": 0.0005203920663916506,
+        "std": 2.6882789487618405e-07,
+        "p95": 0.0005208100003073924,
+        "p99": 0.0005209220011602156,
+        "min": 0.000520057998073753,
+        "max": 0.0005209500013734214
+      },
+      "decaps": {
+        "mean": 0.0005803577337549844,
+        "std": 1.4833338387531582e-07,
+        "p95": 0.0005805743003293173,
+        "p99": 0.0005806644596304978,
+        "min": 0.0005801359984616283,
+        "max": 0.0005806869994557928
+      },
+      "total_handshake_mean": 0.0015010798667693356
+    },
+    "firesaber": {
+      "name": "FireSaber",
+      "security_level": 5,
+      "pk_size": 1312,
+      "ct_size": 1472,
+      "keygen": {
+        "mean": 0.00393147593276808,
+        "std": 0.012463158246345703,
+        "p95": 0.015591088897417596,
+        "p99": 0.04356969297739849,
+        "min": 0.0006001029978506267,
+        "max": 0.050564343997393735
+      },
+      "encaps": {
+        "mean": 0.0007407059337613948,
+        "std": 1.338129631219061e-06,
+        "p95": 0.0007421098009217531,
+        "p99": 0.0007449747622013091,
+        "min": 0.0007401189977827016,
+        "max": 0.0007456910025211982
+      },
+      "decaps": {
+        "mean": 0.0008404204670417433,
+        "std": 1.8978019872886322e-07,
+        "p95": 0.0008406917004322167,
+        "p99": 0.0008407191424339544,
+        "min": 0.0008400629994866904,
+        "max": 0.0008407260029343888
+      },
+      "total_handshake_mean": 0.0055126023335712185
+    },
+    "frodokem640": {
+      "name": "FrodoKEM-640-AES",
+      "security_level": 1,
+      "pk_size": 9616,
+      "ct_size": 9720,
+      "keygen": {
+        "mean": 0.009033292799722403,
+        "std": 0.011345452214687987,
+        "p95": 0.01965199579972245,
+        "p99": 0.04511766875853934,
+        "min": 0.006000093002512585,
+        "max": 0.05148408699824358
+      },
+      "encaps": {
+        "mean": 0.016063658599644745,
+        "std": 0.01812280825551124,
+        "p95": 0.05267803489878133,
+        "p99": 0.05278588138091436,
+        "min": 0.0070001210006012116,
+        "max": 0.05281284300144762
+      },
+      "decaps": {
+        "mean": 0.013903853400309647,
+        "std": 0.016126637423934043,
+        "p95": 0.053402585900039407,
+        "p99": 0.057527250780258325,
+        "min": 0.0076002519999747165,
+        "max": 0.05855841700031306
+      },
+      "total_handshake_mean": 0.0390008047996768
+    },
+    "frodokem976": {
+      "name": "FrodoKEM-976-AES",
+      "security_level": 3,
+      "pk_size": 15632,
+      "ct_size": 15744,
+      "keygen": {
+        "mean": 0.023655160066603762,
+        "std": 0.01940079510221989,
+        "p95": 0.05767103509970184,
+        "p99": 0.05791972381957748,
+        "min": 0.012000101996818557,
+        "max": 0.057981895999546396
+      },
+      "encaps": {
+        "mean": 0.02597737586669003,
+        "std": 0.019198445499015598,
+        "p95": 0.05794455980103521,
+        "p99": 0.057965915959284756,
+        "min": 0.014400117001059698,
+        "max": 0.057971254998847144
+      },
+      "decaps": {
+        "mean": 0.024176765266505147,
+        "std": 0.017153491258015723,
+        "p95": 0.05874381659996288,
+        "p99": 0.058779713718759015,
+        "min": 0.015600177001033444,
+        "max": 0.058788687998458045
+      },
+      "total_handshake_mean": 0.07380930119979895
+    }
+  },
+  "symmetric": {
+    "chacha20_poly1305": {
+      "algorithm": "chacha20_poly1305",
+      "algorithm_name": "ChaCha20-Poly1305",
+      "iterations": 15,
+      "resource_multiplier": 2.0,
+      "results_by_size": {
+        "12": {
+          "plaintext_size": 12,
+          "encryption_time_mean": 1.4334667260603358e-06,
+          "encryption_time_std": 1.8665561196733076e-06,
+          "encryption_time_p95": 3.58239849447272e-06,
+          "encryption_time_p99": 7.417278684442859e-06,
+          "decryption_time_mean": 9.119331177013616e-07,
+          "decryption_time_std": 4.3685173072394336e-07,
+          "decryption_time_p95": 1.462498767068608e-06,
+          "decryption_time_p99": 2.299697807757183e-06,
+          "overhead_bytes": 28,
+          "ciphertext_size": 28
+        },
+        "50": {
+          "plaintext_size": 50,
+          "encryption_time_mean": 9.851336168746154e-07,
+          "encryption_time_std": 2.9446710818352637e-07,
+          "encryption_time_p95": 1.4228011423256239e-06,
+          "encryption_time_p99": 1.918961497722193e-06,
+          "decryption_time_mean": 7.80666353724276e-07,
+          "decryption_time_std": 1.7313570706787618e-07,
+          "decryption_time_p95": 1.0035986633738496e-06,
+          "decryption_time_p99": 1.3351171946851533e-06,
+          "overhead_bytes": 28,
+          "ciphertext_size": 66
+        },
+        "100": {
+          "plaintext_size": 100,
+          "encryption_time_mean": 1.0051999803787718e-06,
+          "encryption_time_std": 1.6728945458752872e-07,
+          "encryption_time_p95": 1.309398794546723e-06,
+          "encryption_time_p99": 1.5098782023414966e-06,
+          "decryption_time_mean": 8.743998478166759e-07,
+          "decryption_time_std": 9.44276966501474e-08,
+          "decryption_time_p95": 1.0515977919567374e-06,
+          "decryption_time_p99": 1.1479198292363435e-06,
+          "overhead_bytes": 28,
+          "ciphertext_size": 116
+        },
+        "250": {
+          "plaintext_size": 250,
+          "encryption_time_mean": 1.129199517890811e-06,
+          "encryption_time_std": 3.0543682364467654e-07,
+          "encryption_time_p95": 1.485402026446535e-06,
+          "encryption_time_p99": 2.1058805577922605e-06,
+          "decryption_time_mean": 1.0047338340276232e-06,
+          "decryption_time_std": 1.1907426539859206e-07,
+          "decryption_time_p95": 1.1878000805154439e-06,
+          "decryption_time_p99": 1.375962165184319e-06,
+          "overhead_bytes": 28,
+          "ciphertext_size": 266
+        },
+        "500": {
+          "plaintext_size": 500,
+          "encryption_time_mean": 1.1238007573410869e-06,
+          "encryption_time_std": 2.0620674452651696e-07,
+          "encryption_time_p95": 1.435098965885117e-06,
+          "encryption_time_p99": 1.7806196410674598e-06,
+          "decryption_time_mean": 1.027533047211667e-06,
+          "decryption_time_std": 1.383719152917517e-07,
+          "decryption_time_p95": 1.218998659169301e-06,
+          "decryption_time_p99": 1.4653980906587092e-06,
+          "overhead_bytes": 28,
+          "ciphertext_size": 516
+        }
+      }
+    },
+    "aes128_gcm": {
+      "algorithm": "aes128_gcm",
+      "algorithm_name": "AES-128-GCM",
+      "iterations": 15,
+      "resource_multiplier": 2.0,
+      "results_by_size": {
+        "12": {
+          "plaintext_size": 12,
+          "encryption_time_mean": 9.272667133094122e-07,
+          "encryption_time_std": 1.0946823984940588e-06,
+          "encryption_time_p95": 2.1354004275053694e-06,
+          "encryption_time_p99": 4.4358795275911664e-06,
+          "decryption_time_mean": 6.281336633643757e-07,
+          "decryption_time_std": 3.561778852738386e-07,
+          "decryption_time_p95": 1.1311003618175151e-06,
+          "decryption_time_p99": 1.7678179574431844e-06,
+          "overhead_bytes": 28,
+          "ciphertext_size": 28
+        },
+        "50": {
+          "plaintext_size": 50,
+          "encryption_time_mean": 7.38199984577174e-07,
+          "encryption_time_std": 4.1231305343028175e-07,
+          "encryption_time_p95": 1.2008018529741077e-06,
+          "encryption_time_p99": 2.0553604554152105e-06,
+          "decryption_time_mean": 5.981996461438636e-07,
+          "decryption_time_std": 2.4638638539222585e-07,
+          "decryption_time_p95": 9.532996045891187e-07,
+          "decryption_time_p99": 1.3906603271607305e-06,
+          "overhead_bytes": 28,
+          "ciphertext_size": 66
+        },
+        "100": {
+          "plaintext_size": 100,
+          "encryption_time_mean": 7.164002454373986e-07,
+          "encryption_time_std": 2.226078502989084e-07,
+          "encryption_time_p95": 1.0999985533999272e-06,
+          "encryption_time_p99": 1.4191997615853321e-06,
+          "decryption_time_mean": 5.841325522245218e-07,
+          "decryption_time_std": 1.1977491767827967e-07,
+          "decryption_time_p95": 7.898986950749529e-07,
+          "decryption_time_p99": 9.539782331557944e-07,
+          "overhead_bytes": 28,
+          "ciphertext_size": 116
+        },
+        "250": {
+          "plaintext_size": 250,
+          "encryption_time_mean": 7.801335110949974e-07,
+          "encryption_time_std": 2.3179425632461354e-07,
+          "encryption_time_p95": 1.1674008419504383e-06,
+          "encryption_time_p99": 1.4518829266307873e-06,
+          "decryption_time_mean": 6.34733441984281e-07,
+          "decryption_time_std": 1.3753472670040983e-07,
+          "decryption_time_p95": 8.34601814858615e-07,
+          "decryption_time_p99": 1.054121530614793e-06,
+          "overhead_bytes": 28,
+          "ciphertext_size": 266
+        },
+        "500": {
+          "plaintext_size": 500,
+          "encryption_time_mean": 7.248670347811033e-07,
+          "encryption_time_std": 1.9085216017063203e-07,
+          "encryption_time_p95": 9.692012099549168e-07,
+          "encryption_time_p99": 1.3354409020394083e-06,
+          "decryption_time_mean": 6.188670037469516e-07,
+          "decryption_time_std": 9.411835587033257e-08,
+          "decryption_time_p95": 7.657996320631352e-07,
+          "decryption_time_p99": 9.147606033366172e-07,
+          "overhead_bytes": 28,
+          "ciphertext_size": 516
+        }
+      }
+    },
+    "aes256_gcm": {
+      "algorithm": "aes256_gcm",
+      "algorithm_name": "AES-256-GCM",
+      "iterations": 15,
+      "resource_multiplier": 2.0,
+      "results_by_size": {
+        "12": {
+          "plaintext_size": 12,
+          "encryption_time_mean": 7.015337663081785e-07,
+          "encryption_time_std": 2.0633712245517062e-07,
+          "encryption_time_p95": 1.0069015843328082e-06,
+          "encryption_time_p99": 1.3501812645699825e-06,
+          "decryption_time_mean": 5.46066197178637e-07,
+          "decryption_time_std": 1.1181520794844931e-07,
+          "decryption_time_p95": 7.406983058899638e-07,
+          "decryption_time_p99": 8.913379861041902e-07,
+          "overhead_bytes": 28,
+          "ciphertext_size": 28
+        },
+        "50": {
+          "plaintext_size": 50,
+          "encryption_time_mean": 7.60934199206531e-07,
+          "encryption_time_std": 2.144407255778261e-07,
+          "encryption_time_p95": 1.1409007129259404e-06,
+          "encryption_time_p99": 1.3553802273236214e-06,
+          "decryption_time_mean": 6.621996969139825e-07,
+          "decryption_time_std": 2.1328036272716477e-07,
+          "decryption_time_p95": 1.0395011486252769e-06,
+          "decryption_time_p99": 1.1374998575774951e-06,
+          "overhead_bytes": 28,
+          "ciphertext_size": 66
+        },
+        "100": {
+          "plaintext_size": 100,
+          "encryption_time_mean": 9.276673760420332e-07,
+          "encryption_time_std": 5.365055612526157e-07,
+          "encryption_time_p95": 1.5972989785950612e-06,
+          "encryption_time_p99": 2.5666596775408823e-06,
+          "decryption_time_mean": 7.457997223051886e-07,
+          "decryption_time_std": 2.4850772015382466e-07,
+          "decryption_time_p95": 1.1156000255141405e-06,
+          "decryption_time_p99": 1.2735209020320324e-06,
+          "overhead_bytes": 28,
+          "ciphertext_size": 116
+        },
+        "250": {
+          "plaintext_size": 250,
+          "encryption_time_mean": 7.59799392350639e-07,
+          "encryption_time_std": 4.004979823856958e-07,
+          "encryption_time_p95": 1.337300273007712e-06,
+          "encryption_time_p99": 2.043460190179757e-06,
+          "decryption_time_mean": 6.254670248987775e-07,
+          "decryption_time_std": 1.7135248124361635e-07,
+          "decryption_time_p95": 8.463990525342517e-07,
+          "decryption_time_p99": 1.175678626168519e-06,
+          "overhead_bytes": 28,
+          "ciphertext_size": 266
+        },
+        "500": {
+          "plaintext_size": 500,
+          "encryption_time_mean": 7.729334659719219e-07,
+          "encryption_time_std": 3.06039125486943e-07,
+          "encryption_time_p95": 1.2046013580402348e-06,
+          "encryption_time_p99": 1.7489206948084752e-06,
+          "decryption_time_mean": 6.369994177172582e-07,
+          "decryption_time_std": 1.1943481932219798e-07,
+          "decryption_time_p95": 8.535975211998445e-07,
+          "decryption_time_p99": 1.0059179476229472e-06,
+          "overhead_bytes": 28,
+          "ciphertext_size": 516
+        }
+      }
+    },
+    "ascon128": {
+      "algorithm": "ascon128",
+      "algorithm_name": "Ascon-128",
+      "iterations": 15,
+      "resource_multiplier": 2.0,
+      "results_by_size": {
+        "12": {
+          "plaintext_size": 12,
+          "encryption_time_mean": 1.0742333203476544e-05,
+          "encryption_time_std": 1.3764486851044097e-05,
+          "encryption_time_p95": 2.9149398324079763e-05,
+          "encryption_time_p99": 5.509867740329353e-05,
+          "decryption_time_mean": 8.284333064996948e-06,
+          "decryption_time_std": 6.261336781132628e-06,
+          "decryption_time_p95": 1.5846000314922978e-05,
+          "decryption_time_p99": 2.8423600742826224e-05,
+          "overhead_bytes": 32,
+          "ciphertext_size": 28
+        },
+        "50": {
+          "plaintext_size": 50,
+          "encryption_time_mean": 1.8092199995104843e-05,
+          "encryption_time_std": 2.8138942043126488e-06,
+          "encryption_time_p95": 2.4706198746571315e-05,
+          "encryption_time_p99": 2.6018839125754312e-05,
+          "decryption_time_mean": 1.859339924218754e-05,
+          "decryption_time_std": 6.421263209598391e-06,
+          "decryption_time_p95": 2.560309985710771e-05,
+          "decryption_time_p99": 3.917581816494929e-05,
+          "overhead_bytes": 32,
+          "ciphertext_size": 66
+        },
+        "100": {
+          "plaintext_size": 100,
+          "encryption_time_mean": 5.242513361736201e-05,
+          "encryption_time_std": 3.5467332750989703e-05,
+          "encryption_time_p95": 0.0001291189979383489,
+          "encryption_time_p99": 0.00013442779883916954,
+          "decryption_time_mean": 4.4622133524777986e-05,
+          "decryption_time_std": 2.4524561509471845e-05,
+          "decryption_time_p95": 8.635479935037432e-05,
+          "decryption_time_p99": 0.0001152765606093453,
+          "overhead_bytes": 32,
+          "ciphertext_size": 116
+        },
+        "250": {
+          "plaintext_size": 250,
+          "encryption_time_mean": 7.080886716721579e-05,
+          "encryption_time_std": 3.347539931519766e-06,
+          "encryption_time_p95": 7.677949943172279e-05,
+          "encryption_time_p99": 8.080870036792475e-05,
+          "decryption_time_mean": 7.059073347287873e-05,
+          "decryption_time_std": 3.4818023763529205e-06,
+          "decryption_time_p95": 7.797640064381993e-05,
+          "decryption_time_p99": 8.08816794597078e-05,
+          "overhead_bytes": 32,
+          "ciphertext_size": 266
+        },
+        "500": {
+          "plaintext_size": 500,
+          "encryption_time_mean": 0.00014313106730696746,
+          "encryption_time_std": 2.720506140664314e-06,
+          "encryption_time_p95": 0.00014688690062030217,
+          "encryption_time_p99": 0.00014949818127206525,
+          "decryption_time_mean": 0.00014270846634948005,
+          "decryption_time_std": 2.886778572765599e-06,
+          "decryption_time_p95": 0.000146802800372825,
+          "decryption_time_p99": 0.00014888936020724942,
+          "overhead_bytes": 32,
+          "ciphertext_size": 516
+        }
+      }
+    }
+  },
+  "kdf": {
+    "hkdf_sha256": {
+      "algorithm": "hkdf_sha256",
+      "algorithm_name": "HKDF-SHA256",
+      "iterations": 100,
+      "mean_time": 4.273280101187993e-06,
+      "std_time": 1.3615352240140546e-05,
+      "p95_time": 3.426902549108489e-06,
+      "p99_time": 9.461718873354347e-06,
+      "min_time": 2.6989982870873064e-06,
+      "max_time": 0.00013961899821879342,
+      "resource_multiplier": 2.0
+    },
+    "blake2b_kdf": {
+      "algorithm": "blake2b_kdf",
+      "algorithm_name": "BLAKE2b-KDF",
+      "iterations": 100,
+      "mean_time": 9.079398296307773e-07,
+      "std_time": 9.76123647109087e-07,
+      "p95_time": 8.560982678318396e-07,
+      "p99_time": 1.4909728997736708e-06,
+      "min_time": 7.689995982218534e-07,
+      "max_time": 1.0595998901408166e-05,
+      "resource_multiplier": 2.0
+    }
+  },
+  "hybrid": {
+    "kyber512+chacha20_poly1305": {
+      "pqc_algorithm": "kyber512",
+      "symmetric_algorithm": "chacha20_poly1305",
+      "kdf_algorithm": "hkdf_sha256",
+      "resource_multiplier": 2.0,
+      "handshake": {
+        "mean": 0.0011395335004635854,
+        "std": 7.740929925565582e-05,
+        "p95": 0.0012642444495213564,
+        "min": 0.0011089140025433153,
+        "max": 0.0013708039987250231
+      },
+      "per_packet": {
+        "12": {
+          "encrypt_mean": 3.121143631038389e-06,
+          "encrypt_std": 3.0497827592372326e-06,
+          "encrypt_p95": 8.124401574605138e-06,
+          "encrypt_p99": 1.0080881838803175e-05,
+          "decrypt_mean": 8.273427998314478e-06,
+          "decrypt_std": 1.7384447558090615e-06,
+          "decrypt_p95": 1.1160300346091388e-05,
+          "decrypt_p99": 1.1464860290288924e-05,
+          "kdf_mean": 5.837429073705737e-06,
+          "total_protect_mean": 1.0738570251435573e-05,
+          "total_unprotect_mean": 8.273427998314478e-06,
+          "overhead_bytes": 28
+        },
+        "50": {
+          "encrypt_mean": 2.1477145699983728e-06,
+          "encrypt_std": 8.292321681614727e-07,
+          "encrypt_p95": 3.534001371008343e-06,
+          "encrypt_p99": 4.014002406620419e-06,
+          "decrypt_mean": 6.925286600432758e-06,
+          "decrypt_std": 9.96967975720417e-07,
+          "decrypt_p95": 8.59140054672025e-06,
+          "decrypt_p99": 9.170280973194166e-06,
+          "kdf_mean": 5.009142893998485e-06,
+          "total_protect_mean": 8.856143332585426e-06,
+          "total_unprotect_mean": 6.925286600432758e-06,
+          "overhead_bytes": 28
+        },
+        "100": {
+          "encrypt_mean": 1.9295709664999905e-06,
+          "encrypt_std": 4.0772358785410725e-07,
+          "encrypt_p95": 2.608500290079973e-06,
+          "encrypt_p99": 2.828100041369907e-06,
+          "decrypt_mean": 6.623284986874621e-06,
+          "decrypt_std": 4.832657686829713e-07,
+          "decrypt_p95": 7.414998981403186e-06,
+          "decrypt_p99": 7.686198950977995e-06,
+          "kdf_mean": 4.430571217588815e-06,
+          "total_protect_mean": 7.796286289314075e-06,
+          "total_unprotect_mean": 6.623284986874621e-06,
+          "overhead_bytes": 28
+        },
+        "250": {
+          "encrypt_mean": 2.583428535477391e-06,
+          "encrypt_std": 7.969034838656566e-07,
+          "encrypt_p95": 3.913899490726179e-06,
+          "encrypt_p99": 4.385979627841151e-06,
+          "decrypt_mean": 7.96257154433988e-06,
+          "decrypt_std": 7.044910776748372e-07,
+          "decrypt_p95": 9.150299229077062e-06,
+          "decrypt_p99": 9.548459711368194e-06,
+          "kdf_mean": 5.199571335521926e-06,
+          "total_protect_mean": 9.44128623814322e-06,
+          "total_unprotect_mean": 7.96257154433988e-06,
+          "overhead_bytes": 28
+        },
+        "500": {
+          "encrypt_mean": 2.1508577836877e-06,
+          "encrypt_std": 4.012437174745295e-07,
+          "encrypt_p95": 2.8391008527250955e-06,
+          "encrypt_p99": 3.019820796907879e-06,
+          "decrypt_mean": 6.808000762248412e-06,
+          "decrypt_std": 4.1016263503900543e-07,
+          "decrypt_p95": 7.521999577875249e-06,
+          "decrypt_p99": 7.668399121030234e-06,
+          "kdf_mean": 4.370284711642723e-06,
+          "total_protect_mean": 7.944714265509642e-06,
+          "total_unprotect_mean": 6.808000762248412e-06,
+          "overhead_bytes": 28
+        }
+      }
+    },
+    "kyber512+aes128_gcm": {
+      "pqc_algorithm": "kyber512",
+      "symmetric_algorithm": "aes128_gcm",
+      "kdf_algorithm": "hkdf_sha256",
+      "resource_multiplier": 2.0,
+      "handshake": {
+        "mean": 0.006163136599570862,
+        "std": 0.014960248891387976,
+        "p95": 0.02883253189920646,
+        "min": 0.0011085760015703272,
+        "max": 0.05104092200053856
+      },
+      "per_packet": {
+        "12": {
+          "encrypt_mean": 2.815285759944735e-06,
+          "encrypt_std": 3.3373692243174736e-06,
+          "encrypt_p95": 8.253200212493533e-06,
+          "encrypt_p99": 1.0431440314278001e-05,
+          "decrypt_mean": 6.58985715875003e-06,
+          "decrypt_std": 1.2991486591447132e-06,
+          "decrypt_p95": 8.733598588150924e-06,
+          "decrypt_p99": 9.539517704979515e-06,
+          "kdf_mean": 4.813428469268339e-06,
+          "total_protect_mean": 9.239142985149687e-06,
+          "total_unprotect_mean": 6.58985715875003e-06,
+          "overhead_bytes": 28
+        },
+        "50": {
+          "encrypt_mean": 1.8950002933187143e-06,
+          "encrypt_std": 1.0234447530572025e-06,
+          "encrypt_p95": 3.6001008993480336e-06,
+          "encrypt_p99": 4.208021127851678e-06,
+          "decrypt_mean": 6.456142208272857e-06,
+          "decrypt_std": 1.1651076355119905e-06,
+          "decrypt_p95": 8.367798000108448e-06,
+          "decrypt_p99": 9.105557401198892e-06,
+          "kdf_mean": 4.781142446777917e-06,
+          "total_protect_mean": 8.400999961720248e-06,
+          "total_unprotect_mean": 6.456142208272857e-06,
+          "overhead_bytes": 28
+        },
+        "100": {
+          "encrypt_mean": 1.6321438514361425e-06,
+          "encrypt_std": 5.469191828684275e-07,
+          "encrypt_p95": 2.5497018214082335e-06,
+          "encrypt_p99": 2.8739426488755265e-06,
+          "decrypt_mean": 6.2662859688446455e-06,
+          "decrypt_std": 6.833882426785899e-07,
+          "decrypt_p95": 7.407999873976222e-06,
+          "decrypt_p99": 7.811199975549243e-06,
+          "kdf_mean": 4.265428807619693e-06,
+          "total_protect_mean": 7.424571647009413e-06,
+          "total_unprotect_mean": 6.2662859688446455e-06,
+          "overhead_bytes": 28
+        },
+        "250": {
+          "encrypt_mean": 1.944000749582691e-06,
+          "encrypt_std": 6.004358050289779e-07,
+          "encrypt_p95": 2.968300759675912e-06,
+          "encrypt_p99": 3.2752608967712144e-06,
+          "decrypt_mean": 7.3348580502040154e-06,
+          "decrypt_std": 6.136432822990572e-07,
+          "decrypt_p95": 8.389802314923144e-06,
+          "decrypt_p99": 8.647562426631338e-06,
+          "kdf_mean": 4.7102865729747075e-06,
+          "total_protect_mean": 8.437142761457445e-06,
+          "total_unprotect_mean": 7.3348580502040154e-06,
+          "overhead_bytes": 28
+        },
+        "500": {
+          "encrypt_mean": 1.9084291125182062e-06,
+          "encrypt_std": 5.20875290988233e-07,
+          "encrypt_p95": 2.8078004106646397e-06,
+          "encrypt_p99": 3.065560522372834e-06,
+          "decrypt_mean": 7.476284476329706e-06,
+          "decrypt_std": 8.2340005042624e-07,
+          "decrypt_p95": 8.863599941832944e-06,
+          "decrypt_p99": 9.287919820053503e-06,
+          "kdf_mean": 5.31128586901884e-06,
+          "total_protect_mean": 9.020142377786605e-06,
+          "total_unprotect_mean": 7.476284476329706e-06,
+          "overhead_bytes": 28
+        }
+      }
+    },
+    "kyber512+aes256_gcm": {
+      "pqc_algorithm": "kyber512",
+      "symmetric_algorithm": "aes256_gcm",
+      "kdf_algorithm": "hkdf_sha256",
+      "resource_multiplier": 2.0,
+      "handshake": {
+        "mean": 0.001111957899775007,
+        "std": 3.542079877245071e-06,
+        "p95": 0.0011185604011188844,
+        "min": 0.0011090560001321137,
+        "max": 0.0011197880012332462
+      },
+      "per_packet": {
+        "12": {
+          "encrypt_mean": 2.5692861527204514e-06,
+          "encrypt_std": 1.986796498995842e-06,
+          "encrypt_p95": 5.8802990679396276e-06,
+          "encrypt_p99": 7.089658392942508e-06,
+          "decrypt_mean": 7.283285542923425e-06,
+          "decrypt_std": 1.4078047747393215e-06,
+          "decrypt_p95": 9.661499643698332e-06,
+          "decrypt_p99": 1.0447498643770812e-05,
+          "kdf_mean": 6.156999526345837e-06,
+          "total_protect_mean": 1.0340855494307886e-05,
+          "total_unprotect_mean": 7.283285542923425e-06,
+          "overhead_bytes": 28
+        },
+        "50": {
+          "encrypt_mean": 1.8402856117713133e-06,
+          "encrypt_std": 6.647636123877983e-07,
+          "encrypt_p95": 2.9762995836790643e-06,
+          "encrypt_p99": 3.3384589187335214e-06,
+          "decrypt_mean": 7.473571063850873e-06,
+          "decrypt_std": 1.3050234569912564e-06,
+          "decrypt_p95": 9.707101344247348e-06,
+          "decrypt_p99": 1.0051022181869484e-05,
+          "kdf_mean": 4.710857215936162e-06,
+          "total_protect_mean": 8.300713359078924e-06,
+          "total_unprotect_mean": 7.473571063850873e-06,
+          "overhead_bytes": 28
+        },
+        "100": {
+          "encrypt_mean": 1.980143029608631e-06,
+          "encrypt_std": 6.286953285046503e-07,
+          "encrypt_p95": 3.0584011255996294e-06,
+          "encrypt_p99": 3.2604809530312193e-06,
+          "decrypt_mean": 7.670142492445717e-06,
+          "decrypt_std": 1.4219487088277943e-06,
+          "decrypt_p95": 9.754598431754858e-06,
+          "decrypt_p99": 9.778118401300163e-06,
+          "kdf_mean": 4.948285745090938e-06,
+          "total_protect_mean": 8.849856905206771e-06,
+          "total_unprotect_mean": 7.670142492445717e-06,
+          "overhead_bytes": 28
+        },
+        "250": {
+          "encrypt_mean": 1.8017142013247524e-06,
+          "encrypt_std": 4.5797297761066906e-07,
+          "encrypt_p95": 2.5814999389694997e-06,
+          "encrypt_p99": 2.8082993958378205e-06,
+          "decrypt_mean": 6.773142688741375e-06,
+          "decrypt_std": 5.448672463778989e-07,
+          "decrypt_p95": 7.692598228459246e-06,
+          "decrypt_p99": 7.948917700559832e-06,
+          "kdf_mean": 4.441857267270929e-06,
+          "total_protect_mean": 7.805284570037787e-06,
+          "total_unprotect_mean": 6.773142688741375e-06,
+          "overhead_bytes": 28
+        },
+        "500": {
+          "encrypt_mean": 1.8389998461186354e-06,
+          "encrypt_std": 5.275092649454923e-07,
+          "encrypt_p95": 2.749698978732339e-06,
+          "encrypt_p99": 3.0043385777389624e-06,
+          "decrypt_mean": 6.876000822688054e-06,
+          "decrypt_std": 5.940928362615822e-07,
+          "decrypt_p95": 7.877501411712727e-06,
+          "decrypt_p99": 8.195501213776878e-06,
+          "kdf_mean": 4.443428354404334e-06,
+          "total_protect_mean": 7.856285914645664e-06,
+          "total_unprotect_mean": 6.876000822688054e-06,
+          "overhead_bytes": 28
+        }
+      }
+    },
+    "kyber512+ascon128": {
+      "pqc_algorithm": "kyber512",
+      "symmetric_algorithm": "ascon128",
+      "kdf_algorithm": "hkdf_sha256",
+      "resource_multiplier": 2.0,
+      "handshake": {
+        "mean": 0.0011093222998169948,
+        "std": 2.2351883694175333e-06,
+        "p95": 0.0011131631990792812,
+        "min": 0.0011077069975726772,
+        "max": 0.0011153159975947347
+      },
+      "per_packet": {
+        "12": {
+          "encrypt_mean": 3.1723000574856997e-05,
+          "encrypt_std": 5.8896470275436275e-05,
+          "encrypt_p95": 0.00012576629960676643,
+          "encrypt_p99": 0.00016594205895671611,
+          "decrypt_mean": 1.8625571621149512e-05,
+          "decrypt_std": 1.5222963222662855e-05,
+          "decrypt_p95": 4.34010024036979e-05,
+          "decrypt_p99": 5.336580266884992e-05,
+          "kdf_mean": 3.431828632268922e-05,
+          "total_protect_mean": 7.165499846450984e-05,
+          "total_unprotect_mean": 1.8625571621149512e-05,
+          "overhead_bytes": 32
+        },
+        "50": {
+          "encrypt_mean": 1.9204000376963188e-05,
+          "encrypt_std": 2.0059019390833977e-06,
+          "encrypt_p95": 2.2557300690095867e-05,
+          "encrypt_p99": 2.3771461274009196e-05,
+          "decrypt_mean": 2.336057202358331e-05,
+          "decrypt_std": 1.1935028534292568e-06,
+          "decrypt_p95": 2.5397800345672292e-05,
+          "decrypt_p99": 2.601315951324068e-05,
+          "kdf_mean": 4.92728577228263e-06,
+          "total_protect_mean": 2.5045285708204445e-05,
+          "total_unprotect_mean": 2.336057202358331e-05,
+          "overhead_bytes": 32
+        },
+        "100": {
+          "encrypt_mean": 3.326799976223681e-05,
+          "encrypt_std": 3.591778745174807e-06,
+          "encrypt_p95": 3.952379920519888e-05,
+          "encrypt_p99": 4.106555948965251e-05,
+          "decrypt_mean": 3.7551714090763456e-05,
+          "decrypt_std": 3.355991664480353e-06,
+          "decrypt_p95": 4.334760014899075e-05,
+          "decrypt_p99": 4.421591991558671e-05,
+          "kdf_mean": 5.006570842981871e-06,
+          "total_protect_mean": 3.919814272584128e-05,
+          "total_unprotect_mean": 3.7551714090763456e-05,
+          "overhead_bytes": 32
+        },
+        "250": {
+          "encrypt_mean": 7.111228634520168e-05,
+          "encrypt_std": 2.715021892748311e-06,
+          "encrypt_p95": 7.582220096082892e-05,
+          "encrypt_p99": 7.669484177313279e-05,
+          "decrypt_mean": 7.536300004825794e-05,
+          "decrypt_std": 1.954109527716844e-06,
+          "decrypt_p95": 7.805410059518181e-05,
+          "decrypt_p99": 7.833082039724104e-05,
+          "kdf_mean": 4.847857780987397e-06,
+          "total_protect_mean": 7.685342903382011e-05,
+          "total_unprotect_mean": 7.536300004825794e-05,
+          "overhead_bytes": 32
+        },
+        "500": {
+          "encrypt_mean": 0.00014084671420278028,
+          "encrypt_std": 4.681583818210654e-06,
+          "encrypt_p95": 0.00014885999989928676,
+          "encrypt_p99": 0.00015118559909751638,
+          "decrypt_mean": 0.00014475171493748867,
+          "decrypt_std": 3.2728741272298643e-06,
+          "decrypt_p95": 0.00015011720170150512,
+          "decrypt_p99": 0.00015102824123459867,
+          "kdf_mean": 4.712571743376819e-06,
+          "total_protect_mean": 0.00014639600028333786,
+          "total_unprotect_mean": 0.00014475171493748867,
+          "overhead_bytes": 32
+        }
+      }
+    },
+    "kyber768+chacha20_poly1305": {
+      "pqc_algorithm": "kyber768",
+      "symmetric_algorithm": "chacha20_poly1305",
+      "kdf_algorithm": "hkdf_sha256",
+      "resource_multiplier": 2.0,
+      "handshake": {
+        "mean": 0.00687587939974037,
+        "std": 0.015086324945025516,
+        "p95": 0.029566070500186416,
+        "min": 0.001809528999729082,
+        "max": 0.05213452899988624
+      },
+      "per_packet": {
+        "12": {
+          "encrypt_mean": 3.072285575659147e-06,
+          "encrypt_std": 3.013618981559039e-06,
+          "encrypt_p95": 8.031900506466622e-06,
+          "encrypt_p99": 9.948780643753704e-06,
+          "decrypt_mean": 6.957999305866126e-06,
+          "decrypt_std": 1.4708954083738435e-06,
+          "decrypt_p95": 9.424698146176522e-06,
+          "decrypt_p99": 1.0300937938154673e-05,
+          "kdf_mean": 4.8128567868843675e-06,
+          "total_protect_mean": 9.395142634665327e-06,
+          "total_unprotect_mean": 6.957999305866126e-06,
+          "overhead_bytes": 28
+        },
+        "50": {
+          "encrypt_mean": 2.199570839625916e-06,
+          "encrypt_std": 9.035421895738197e-07,
+          "encrypt_p95": 3.6728997656609846e-06,
+          "encrypt_p99": 4.23378005507402e-06,
+          "decrypt_mean": 6.870570879462841e-06,
+          "decrypt_std": 1.256655188862725e-06,
+          "decrypt_p95": 8.934501238400115e-06,
+          "decrypt_p99": 9.732502076076341e-06,
+          "kdf_mean": 5.143856729513832e-06,
+          "total_protect_mean": 8.912857863054211e-06,
+          "total_unprotect_mean": 6.870570879462841e-06,
+          "overhead_bytes": 28
+        },
+        "100": {
+          "encrypt_mean": 1.9791431051479388e-06,
+          "encrypt_std": 4.797923857421318e-07,
+          "encrypt_p95": 2.795399996102787e-06,
+          "encrypt_p99": 3.0478795088129114e-06,
+          "decrypt_mean": 6.807570441326659e-06,
+          "decrypt_std": 5.6750758112808e-07,
+          "decrypt_p95": 7.77469904278405e-06,
+          "decrypt_p99": 8.060539403231813e-06,
+          "kdf_mean": 4.613000263426719e-06,
+          "total_protect_mean": 8.086285691076358e-06,
+          "total_unprotect_mean": 6.807570441326659e-06,
+          "overhead_bytes": 28
+        },
+        "250": {
+          "encrypt_mean": 2.248284934986649e-06,
+          "encrypt_std": 6.584763846895677e-07,
+          "encrypt_p95": 3.361099516041576e-06,
+          "encrypt_p99": 3.7242192775011053e-06,
+          "decrypt_mean": 6.891571891693664e-06,
+          "decrypt_std": 4.855718893108885e-07,
+          "decrypt_p95": 7.6881013228558e-06,
+          "decrypt_p99": 7.96242180513218e-06,
+          "kdf_mean": 4.416999997504588e-06,
+          "total_protect_mean": 8.103857128714611e-06,
+          "total_unprotect_mean": 6.891571891693664e-06,
+          "overhead_bytes": 28
+        },
+        "500": {
+          "encrypt_mean": 2.0877144249555258e-06,
+          "encrypt_std": 3.9522733936232476e-07,
+          "encrypt_p95": 2.761299037956632e-06,
+          "encrypt_p99": 2.962659418699331e-06,
+          "decrypt_mean": 6.871286002154063e-06,
+          "decrypt_std": 5.352392165132505e-07,
+          "decrypt_p95": 7.773099787300452e-06,
+          "decrypt_p99": 8.073819772107526e-06,
+          "kdf_mean": 4.414715346813734e-06,
+          "total_protect_mean": 7.90557065296785e-06,
+          "total_unprotect_mean": 6.871286002154063e-06,
+          "overhead_bytes": 28
+        }
+      }
+    },
+    "kyber768+aes128_gcm": {
+      "pqc_algorithm": "kyber768",
+      "symmetric_algorithm": "aes128_gcm",
+      "kdf_algorithm": "hkdf_sha256",
+      "resource_multiplier": 2.0,
+      "handshake": {
+        "mean": 0.0018170353996538324,
+        "std": 1.0216412325067998e-05,
+        "p95": 0.0018341621487707016,
+        "min": 0.0018089010009134654,
+        "max": 0.0018462369989720173
+      },
+      "per_packet": {
+        "12": {
+          "encrypt_mean": 2.934571966761723e-06,
+          "encrypt_std": 3.1408210595255284e-06,
+          "encrypt_p95": 8.039601380005473e-06,
+          "encrypt_p99": 1.0098322527483101e-05,
+          "decrypt_mean": 6.9525714414859455e-06,
+          "decrypt_std": 1.2854058422124859e-06,
+          "decrypt_p95": 9.08379988686647e-06,
+          "decrypt_p99": 9.876760232145897e-06,
+          "kdf_mean": 4.875713784713298e-06,
+          "total_protect_mean": 9.525856772337907e-06,
+          "total_unprotect_mean": 6.9525714414859455e-06,
+          "overhead_bytes": 28
+        },
+        "50": {
+          "encrypt_mean": 1.953715192420142e-06,
+          "encrypt_std": 9.63034768436426e-07,
+          "encrypt_p95": 3.558800744940525e-06,
+          "encrypt_p99": 4.1453602170804505e-06,
+          "decrypt_mean": 6.929142857968275e-06,
+          "decrypt_std": 7.953278277017642e-07,
+          "decrypt_p95": 8.257901208708061e-06,
+          "decrypt_p99": 8.722780767129733e-06,
+          "kdf_mean": 4.888000278567363e-06,
+          "total_protect_mean": 8.593001049510868e-06,
+          "total_unprotect_mean": 6.929142857968275e-06,
+          "overhead_bytes": 28
+        },
+        "100": {
+          "encrypt_mean": 1.7101421170601888e-06,
+          "encrypt_std": 5.346910226268527e-07,
+          "encrypt_p95": 2.6390982384327792e-06,
+          "encrypt_p99": 2.8366177866701034e-06,
+          "decrypt_mean": 6.640855385090358e-06,
+          "decrypt_std": 6.629125447742578e-07,
+          "decrypt_p95": 7.738297426840289e-06,
+          "decrypt_p99": 8.141257421812042e-06,
+          "kdf_mean": 4.4550002452784355e-06,
+          "total_protect_mean": 7.83814279462344e-06,
+          "total_unprotect_mean": 6.640855385090358e-06,
+          "overhead_bytes": 28
+        },
+        "250": {
+          "encrypt_mean": 1.7264293481795384e-06,
+          "encrypt_std": 5.023539144226346e-07,
+          "encrypt_p95": 2.583800960564985e-06,
+          "encrypt_p99": 2.8511609707493328e-06,
+          "decrypt_mean": 6.799999287717842e-06,
+          "decrypt_std": 6.842216644888452e-07,
+          "decrypt_p95": 7.986499622347764e-06,
+          "decrypt_p99": 8.273299536085687e-06,
+          "kdf_mean": 4.487143347172865e-06,
+          "total_protect_mean": 7.849143522824826e-06,
+          "total_unprotect_mean": 6.799999287717842e-06,
+          "overhead_bytes": 28
+        },
+        "500": {
+          "encrypt_mean": 6.232000617144097e-06,
+          "encrypt_std": 4.5753485051916684e-06,
+          "encrypt_p95": 1.3393299377639775e-05,
+          "encrypt_p99": 1.4379459098563528e-05,
+          "decrypt_mean": 1.2378999859460496e-05,
+          "decrypt_std": 8.129550990705802e-06,
+          "decrypt_p95": 2.6211499789496878e-05,
+          "decrypt_p99": 2.86462994699832e-05,
+          "kdf_mean": 1.4552714544281895e-05,
+          "total_protect_mean": 2.5824857272839707e-05,
+          "total_unprotect_mean": 1.2378999859460496e-05,
+          "overhead_bytes": 28
+        }
+      }
+    },
+    "kyber768+aes256_gcm": {
+      "pqc_algorithm": "kyber768",
+      "symmetric_algorithm": "aes256_gcm",
+      "kdf_algorithm": "hkdf_sha256",
+      "resource_multiplier": 2.0,
+      "handshake": {
+        "mean": 0.006736795100368909,
+        "std": 0.01463638610549247,
+        "p95": 0.028846825499749634,
+        "min": 0.0018080870031553786,
+        "max": 0.05064455100000487
+      },
+      "per_packet": {
+        "12": {
+          "encrypt_mean": 8.445427998334967e-06,
+          "encrypt_std": 7.821497415136803e-06,
+          "encrypt_p95": 2.2025499492883673e-05,
+          "encrypt_p99": 2.526669937651604e-05,
+          "decrypt_mean": 2.0492713831897292e-05,
+          "decrypt_std": 6.277759649233578e-06,
+          "decrypt_p95": 2.939259757113177e-05,
+          "decrypt_p99": 3.0628117165178986e-05,
+          "kdf_mean": 1.542742912923651e-05,
+          "total_protect_mean": 2.7445856436055953e-05,
+          "total_unprotect_mean": 2.0492713831897292e-05,
+          "overhead_bytes": 28
+        },
+        "50": {
+          "encrypt_mean": 2.490571724982666e-06,
+          "encrypt_std": 1.5460630547389851e-06,
+          "encrypt_p95": 5.064801007392813e-06,
+          "encrypt_p99": 5.994560997351071e-06,
+          "decrypt_mean": 8.249000010047375e-06,
+          "decrypt_std": 1.4932484001729652e-06,
+          "decrypt_p95": 1.0789499356178565e-05,
+          "decrypt_p99": 1.109309887397103e-05,
+          "kdf_mean": 6.233714105162237e-06,
+          "total_protect_mean": 1.090142801071384e-05,
+          "total_unprotect_mean": 8.249000010047375e-06,
+          "overhead_bytes": 28
+        },
+        "100": {
+          "encrypt_mean": 1.856713684641623e-06,
+          "encrypt_std": 8.473969477429127e-07,
+          "encrypt_p95": 3.2786985684651866e-06,
+          "encrypt_p99": 3.7709380558226247e-06,
+          "decrypt_mean": 6.8645718524099464e-06,
+          "decrypt_std": 9.908906362442932e-07,
+          "decrypt_p95": 8.534202424925751e-06,
+          "decrypt_p99": 9.082842516363598e-06,
+          "kdf_mean": 5.021285947545298e-06,
+          "total_protect_mean": 8.567000934687843e-06,
+          "total_unprotect_mean": 6.8645718524099464e-06,
+          "overhead_bytes": 28
+        },
+        "250": {
+          "encrypt_mean": 1.771571468062965e-06,
+          "encrypt_std": 4.4595328541382567e-07,
+          "encrypt_p95": 2.5278994144173333e-06,
+          "encrypt_p99": 2.7695784956449637e-06,
+          "decrypt_mean": 8.409143837135552e-06,
+          "decrypt_std": 4.5380451675935055e-06,
+          "decrypt_p95": 1.5984401761670588e-05,
+          "decrypt_p99": 1.8744882909231815e-05,
+          "kdf_mean": 4.398429155116901e-06,
+          "total_protect_mean": 7.667285639659635e-06,
+          "total_unprotect_mean": 8.409143837135552e-06,
+          "overhead_bytes": 28
+        },
+        "500": {
+          "encrypt_mean": 1.7118566445008452e-06,
+          "encrypt_std": 4.6852037611542317e-07,
+          "encrypt_p95": 2.5121993530774484e-06,
+          "encrypt_p99": 2.7608389063971113e-06,
+          "decrypt_mean": 6.4252853917423636e-06,
+          "decrypt_std": 5.754353290612904e-07,
+          "decrypt_p95": 7.380598981399089e-06,
+          "decrypt_p99": 7.680119306314735e-06,
+          "kdf_mean": 4.245428759272077e-06,
+          "total_protect_mean": 7.447428548143112e-06,
+          "total_unprotect_mean": 6.4252853917423636e-06,
+          "overhead_bytes": 28
+        }
+      }
+    },
+    "kyber768+ascon128": {
+      "pqc_algorithm": "kyber768",
+      "symmetric_algorithm": "ascon128",
+      "kdf_algorithm": "hkdf_sha256",
+      "resource_multiplier": 2.0,
+      "handshake": {
+        "mean": 0.0018109685002855257,
+        "std": 3.075112498948342e-06,
+        "p95": 0.0018158619996029302,
+        "min": 0.001807125998311676,
+        "max": 0.0018170949988416396
+      },
+      "per_packet": {
+        "12": {
+          "encrypt_mean": 1.1021427781088278e-05,
+          "encrypt_std": 7.674431551097888e-06,
+          "encrypt_p95": 2.3408698689308934e-05,
+          "encrypt_p99": 2.8523338623926965e-05,
+          "decrypt_mean": 1.2656999128271959e-05,
+          "decrypt_std": 1.6392277497287576e-06,
+          "decrypt_p95": 1.5393700596177948e-05,
+          "decrypt_p99": 1.6375541017623616e-05,
+          "kdf_mean": 4.960570160099971e-06,
+          "total_protect_mean": 1.68217156897299e-05,
+          "total_unprotect_mean": 1.2656999128271959e-05,
+          "overhead_bytes": 32
+        },
+        "50": {
+          "encrypt_mean": 1.999014265103532e-05,
+          "encrypt_std": 3.750641563503717e-06,
+          "encrypt_p95": 2.6130799597012804e-05,
+          "encrypt_p99": 2.8538959668367166e-05,
+          "decrypt_mean": 2.322514306537674e-05,
+          "decrypt_std": 1.340709067602551e-06,
+          "decrypt_p95": 2.545939896663185e-05,
+          "decrypt_p99": 2.6129478865186684e-05,
+          "kdf_mean": 5.856570559054879e-06,
+          "total_protect_mean": 2.690728537605277e-05,
+          "total_unprotect_mean": 2.322514306537674e-05,
+          "overhead_bytes": 32
+        },
+        "100": {
+          "encrypt_mean": 3.2389428919746675e-05,
+          "encrypt_std": 1.7715813262318182e-06,
+          "encrypt_p95": 3.51616989064496e-05,
+          "encrypt_p99": 3.52003394800704e-05,
+          "decrypt_mean": 3.696728578818563e-05,
+          "decrypt_std": 3.40194946227433e-06,
+          "decrypt_p95": 4.2519600174273355e-05,
+          "decrypt_p99": 4.471992047911044e-05,
+          "kdf_mean": 4.799856209761596e-06,
+          "total_protect_mean": 3.805257126389604e-05,
+          "total_unprotect_mean": 3.696728578818563e-05,
+          "overhead_bytes": 32
+        },
+        "250": {
+          "encrypt_mean": 7.30017148141217e-05,
+          "encrypt_std": 2.890921798897149e-06,
+          "encrypt_p95": 7.775490194035228e-05,
+          "encrypt_p99": 7.823418178304564e-05,
+          "decrypt_mean": 7.60000002628658e-05,
+          "decrypt_std": 1.2842361005834285e-06,
+          "decrypt_p95": 7.786890018905979e-05,
+          "decrypt_p99": 7.79017808235949e-05,
+          "kdf_mean": 4.768856472635109e-06,
+          "total_protect_mean": 7.868714237702079e-05,
+          "total_unprotect_mean": 7.60000002628658e-05,
+          "overhead_bytes": 32
+        },
+        "500": {
+          "encrypt_mean": 0.00014036857204960791,
+          "encrypt_std": 3.3037339833673022e-06,
+          "encrypt_p95": 0.00014593560081266332,
+          "encrypt_p99": 0.0001474183201935375,
+          "decrypt_mean": 0.00014421414328223494,
+          "decrypt_std": 2.5681632089373573e-06,
+          "decrypt_p95": 0.0001485010994656477,
+          "decrypt_p99": 0.00014891941929818131,
+          "kdf_mean": 4.891000051949439e-06,
+          "total_protect_mean": 0.00014616314365412109,
+          "total_unprotect_mean": 0.00014421414328223494,
+          "overhead_bytes": 32
+        }
+      }
+    },
+    "kyber1024+chacha20_poly1305": {
+      "pqc_algorithm": "kyber1024",
+      "symmetric_algorithm": "chacha20_poly1305",
+      "kdf_algorithm": "hkdf_sha256",
+      "resource_multiplier": 2.0,
+      "handshake": {
+        "mean": 0.007631900399428559,
+        "std": 0.014961156610237314,
+        "p95": 0.030154058200059754,
+        "min": 0.0026085339995916,
+        "max": 0.05251499199948739
+      },
+      "per_packet": {
+        "12": {
+          "encrypt_mean": 2.7187135336654526e-06,
+          "encrypt_std": 2.6944974699301542e-06,
+          "encrypt_p95": 7.112798630259926e-06,
+          "encrypt_p99": 8.868157747201619e-06,
+          "decrypt_mean": 6.258998057871525e-06,
+          "decrypt_std": 1.2014069926728847e-06,
+          "decrypt_p95": 8.3146987890359e-06,
+          "decrypt_p99": 8.931737829698248e-06,
+          "kdf_mean": 4.593286056271089e-06,
+          "total_protect_mean": 8.631285579342927e-06,
+          "total_unprotect_mean": 6.258998057871525e-06,
+          "overhead_bytes": 28
+        },
+        "50": {
+          "encrypt_mean": 1.822143531171605e-06,
+          "encrypt_std": 7.77959887190798e-07,
+          "encrypt_p95": 3.1505005608778434e-06,
+          "encrypt_p99": 3.5741009924095116e-06,
+          "decrypt_mean": 5.877571571285703e-06,
+          "decrypt_std": 7.572908936395498e-07,
+          "decrypt_p95": 7.120400186977348e-06,
+          "decrypt_p99": 7.591280664200893e-06,
+          "kdf_mean": 4.308714518888987e-06,
+          "total_protect_mean": 7.446142782490435e-06,
+          "total_unprotect_mean": 5.877571571285703e-06,
+          "overhead_bytes": 28
+        },
+        "100": {
+          "encrypt_mean": 1.688286179809698e-06,
+          "encrypt_std": 3.5519189398611955e-07,
+          "encrypt_p95": 2.2948999685468145e-06,
+          "encrypt_p99": 2.4813789787003767e-06,
+          "decrypt_mean": 5.956141519293721e-06,
+          "decrypt_std": 5.064527381094966e-07,
+          "decrypt_p95": 6.79289805702865e-06,
+          "decrypt_p99": 7.101778173819184e-06,
+          "kdf_mean": 3.924713902441519e-06,
+          "total_protect_mean": 6.821714902928631e-06,
+          "total_unprotect_mean": 5.956141519293721e-06,
+          "overhead_bytes": 28
+        },
+        "250": {
+          "encrypt_mean": 2.2332855483650097e-06,
+          "encrypt_std": 5.830996172004945e-07,
+          "encrypt_p95": 3.2333991839550427e-06,
+          "encrypt_p99": 3.507478686515241e-06,
+          "decrypt_mean": 7.19957149288218e-06,
+          "decrypt_std": 6.316082365717335e-07,
+          "decrypt_p95": 8.259698734036646e-06,
+          "decrypt_p99": 8.600738292443566e-06,
+          "kdf_mean": 4.396999949156972e-06,
+          "total_protect_mean": 8.027285470494202e-06,
+          "total_unprotect_mean": 7.19957149288218e-06,
+          "overhead_bytes": 28
+        },
+        "500": {
+          "encrypt_mean": 1.9367149174546024e-06,
+          "encrypt_std": 3.5130630662166817e-07,
+          "encrypt_p95": 2.5447010557400058e-06,
+          "encrypt_p99": 2.705740989767946e-06,
+          "decrypt_mean": 6.26828581776603e-06,
+          "decrypt_std": 5.055666230819781e-07,
+          "decrypt_p95": 7.1156995545607055e-06,
+          "decrypt_p99": 7.403939234791323e-06,
+          "kdf_mean": 3.9822859564862616e-06,
+          "total_protect_mean": 7.2048569563776255e-06,
+          "total_unprotect_mean": 6.26828581776603e-06,
+          "overhead_bytes": 28
+        }
+      }
+    },
+    "kyber1024+aes128_gcm": {
+      "pqc_algorithm": "kyber1024",
+      "symmetric_algorithm": "aes128_gcm",
+      "kdf_algorithm": "hkdf_sha256",
+      "resource_multiplier": 2.0,
+      "handshake": {
+        "mean": 0.0026251058003254,
+        "std": 1.7370625217619638e-05,
+        "p95": 0.002658586452162126,
+        "min": 0.0026095440007338766,
+        "max": 0.0026655070032575168
+      },
+      "per_packet": {
+        "12": {
+          "encrypt_mean": 2.788428121545751e-06,
+          "encrypt_std": 3.013314211469546e-06,
+          "encrypt_p95": 7.700500646024004e-06,
+          "encrypt_p99": 9.66490006248932e-06,
+          "decrypt_mean": 7.0295718614943326e-06,
+          "decrypt_std": 1.3492926126565753e-06,
+          "decrypt_p95": 9.282900282414627e-06,
+          "decrypt_p99": 1.0086179972859098e-05,
+          "kdf_mean": 5.145858137568991e-06,
+          "total_protect_mean": 9.67928592997071e-06,
+          "total_unprotect_mean": 7.0295718614943326e-06,
+          "overhead_bytes": 28
+        },
+        "50": {
+          "encrypt_mean": 2.0015722839161754e-06,
+          "encrypt_std": 1.0438151647550685e-06,
+          "encrypt_p95": 3.720001768670043e-06,
+          "encrypt_p99": 4.370401657070032e-06,
+          "decrypt_mean": 7.408000133831852e-06,
+          "decrypt_std": 1.5940390020791124e-06,
+          "decrypt_p95": 1.0049899356090461e-05,
+          "decrypt_p99": 1.1025979838450437e-05,
+          "kdf_mean": 5.234571290202439e-06,
+          "total_protect_mean": 9.066142021245988e-06,
+          "total_unprotect_mean": 7.408000133831852e-06,
+          "overhead_bytes": 28
+        },
+        "100": {
+          "encrypt_mean": 1.746285436508645e-06,
+          "encrypt_std": 5.04523104171669e-07,
+          "encrypt_p95": 2.6210000214632596e-06,
+          "encrypt_p99": 2.817800123011693e-06,
+          "decrypt_mean": 7.4792858088455565e-06,
+          "decrypt_std": 1.323082487256235e-06,
+          "decrypt_p95": 9.748999946168623e-06,
+          "decrypt_p99": 1.0101800362463108e-05,
+          "kdf_mean": 4.6081430420079935e-06,
+          "total_protect_mean": 8.074714839624772e-06,
+          "total_unprotect_mean": 7.4792858088455565e-06,
+          "overhead_bytes": 28
+        },
+        "250": {
+          "encrypt_mean": 1.7911417152000858e-06,
+          "encrypt_std": 5.036978829734042e-07,
+          "encrypt_p95": 2.6495985366636878e-06,
+          "encrypt_p99": 2.9179181001381943e-06,
+          "decrypt_mean": 7.037857098371855e-06,
+          "decrypt_std": 5.426866476582128e-07,
+          "decrypt_p95": 7.952600572025402e-06,
+          "decrypt_p99": 8.237721485784276e-06,
+          "kdf_mean": 4.5198570920287495e-06,
+          "total_protect_mean": 8.014000091601961e-06,
+          "total_unprotect_mean": 7.037857098371855e-06,
+          "overhead_bytes": 28
+        },
+        "500": {
+          "encrypt_mean": 1.7994279915001243e-06,
+          "encrypt_std": 4.462077291808397e-07,
+          "encrypt_p95": 2.574999962234869e-06,
+          "encrypt_p99": 2.7741993835661556e-06,
+          "decrypt_mean": 6.9768565091570574e-06,
+          "decrypt_std": 5.130132265948759e-07,
+          "decrypt_p95": 7.806498979334718e-06,
+          "decrypt_p99": 8.105298984446562e-06,
+          "kdf_mean": 4.545571885371048e-06,
+          "total_protect_mean": 8.005857775320432e-06,
+          "total_unprotect_mean": 6.9768565091570574e-06,
+          "overhead_bytes": 28
+        }
+      }
+    },
+    "kyber1024+aes256_gcm": {
+      "pqc_algorithm": "kyber1024",
+      "symmetric_algorithm": "aes256_gcm",
+      "kdf_algorithm": "hkdf_sha256",
+      "resource_multiplier": 2.0,
+      "handshake": {
+        "mean": 0.00755173669931537,
+        "std": 0.01481414991190852,
+        "p95": 0.029776875450079336,
+        "min": 0.0026096769979631063,
+        "max": 0.05199418499978492
+      },
+      "per_packet": {
+        "12": {
+          "encrypt_mean": 4.935855810929622e-06,
+          "encrypt_std": 7.6059356586505855e-06,
+          "encrypt_p95": 1.728449788060969e-05,
+          "encrypt_p99": 2.2289697226369744e-05,
+          "decrypt_mean": 7.616285854185532e-06,
+          "decrypt_std": 2.19132968880596e-06,
+          "decrypt_p95": 1.1362498480593782e-05,
+          "decrypt_p99": 1.2503698089858515e-05,
+          "kdf_mean": 6.520000169984996e-06,
+          "total_protect_mean": 1.3196428231562354e-05,
+          "total_unprotect_mean": 7.616285854185532e-06,
+          "overhead_bytes": 28
+        },
+        "50": {
+          "encrypt_mean": 2.0022853277623653e-06,
+          "encrypt_std": 1.0757444657149735e-06,
+          "encrypt_p95": 3.783201464102602e-06,
+          "encrypt_p99": 4.442241697688586e-06,
+          "decrypt_mean": 6.668142304988578e-06,
+          "decrypt_std": 7.591809512000662e-07,
+          "decrypt_p95": 7.919899144326336e-06,
+          "decrypt_p99": 8.38477957586292e-06,
+          "kdf_mean": 4.887000354106671e-06,
+          "total_protect_mean": 8.63657208226089e-06,
+          "total_unprotect_mean": 6.668142304988578e-06,
+          "overhead_bytes": 28
+        },
+        "100": {
+          "encrypt_mean": 1.7971433408092707e-06,
+          "encrypt_std": 4.881540537138179e-07,
+          "encrypt_p95": 2.613299875520169e-06,
+          "encrypt_p99": 2.893859636969864e-06,
+          "decrypt_mean": 1.2219857515966786e-05,
+          "decrypt_std": 1.116201854762719e-05,
+          "decrypt_p95": 3.0807100847596284e-05,
+          "decrypt_p99": 3.7614220782415925e-05,
+          "kdf_mean": 6.364857524334054e-06,
+          "total_protect_mean": 1.0257714166073129e-05,
+          "total_unprotect_mean": 1.2219857515966786e-05,
+          "overhead_bytes": 28
+        },
+        "250": {
+          "encrypt_mean": 1.8309999307218407e-06,
+          "encrypt_std": 6.075329110019996e-07,
+          "encrypt_p95": 2.831701931427232e-06,
+          "encrypt_p99": 3.199142738594673e-06,
+          "decrypt_mean": 6.960857717785984e-06,
+          "decrypt_std": 5.180462195665039e-07,
+          "decrypt_p95": 7.810499300830997e-06,
+          "decrypt_p99": 8.051698168856092e-06,
+          "kdf_mean": 4.659715029577326e-06,
+          "total_protect_mean": 8.097571740758472e-06,
+          "total_unprotect_mean": 6.960857717785984e-06,
+          "overhead_bytes": 28
+        },
+        "500": {
+          "encrypt_mean": 1.8218571702683611e-06,
+          "encrypt_std": 4.670412194872532e-07,
+          "encrypt_p95": 2.6144003641093142e-06,
+          "encrypt_p99": 2.8740795823978255e-06,
+          "decrypt_mean": 6.866427741312821e-06,
+          "decrypt_std": 4.389509482359515e-07,
+          "decrypt_p95": 7.5938965892419216e-06,
+          "decrypt_p99": 7.835576543584466e-06,
+          "kdf_mean": 4.472142401417452e-06,
+          "total_protect_mean": 7.920285237820021e-06,
+          "total_unprotect_mean": 6.866427741312821e-06,
+          "overhead_bytes": 28
+        }
+      }
+    },
+    "kyber1024+ascon128": {
+      "pqc_algorithm": "kyber1024",
+      "symmetric_algorithm": "ascon128",
+      "kdf_algorithm": "hkdf_sha256",
+      "resource_multiplier": 2.0,
+      "handshake": {
+        "mean": 0.0026125396005227232,
+        "std": 8.050538932572688e-06,
+        "p95": 0.00262676045185799,
+        "min": 0.002607505000923993,
+        "max": 0.00263529200310586
+      },
+      "per_packet": {
+        "12": {
+          "encrypt_mean": 1.0545999560106014e-05,
+          "encrypt_std": 6.562749509982699e-06,
+          "encrypt_p95": 2.117600015481001e-05,
+          "encrypt_p99": 2.5505600642645722e-05,
+          "decrypt_mean": 1.3451143396585913e-05,
+          "decrypt_std": 2.5607459487733272e-06,
+          "decrypt_p95": 1.7662000755080953e-05,
+          "decrypt_p99": 1.7947600135812535e-05,
+          "kdf_mean": 5.476000036911241e-06,
+          "total_protect_mean": 1.6963286595585358e-05,
+          "total_unprotect_mean": 1.3451143396585913e-05,
+          "overhead_bytes": 32
+        },
+        "50": {
+          "encrypt_mean": 3.5924857261956534e-05,
+          "encrypt_std": 8.660766504216944e-06,
+          "encrypt_p95": 4.995829986000897e-05,
+          "encrypt_p99": 5.559806078963446e-05,
+          "decrypt_mean": 4.158857076877861e-05,
+          "decrypt_std": 2.6491324096205705e-06,
+          "decrypt_p95": 4.587239927786867e-05,
+          "decrypt_p99": 4.7557679572491906e-05,
+          "kdf_mean": 2.0551286330113987e-05,
+          "total_protect_mean": 5.851628572729949e-05,
+          "total_unprotect_mean": 4.158857076877861e-05,
+          "overhead_bytes": 32
+        },
+        "100": {
+          "encrypt_mean": 3.419857135408425e-05,
+          "encrypt_std": 4.4543505536610946e-06,
+          "encrypt_p95": 4.187630038359202e-05,
+          "encrypt_p99": 4.303766021621413e-05,
+          "decrypt_mean": 3.7671285099349916e-05,
+          "decrypt_std": 3.4755448096457485e-06,
+          "decrypt_p95": 4.372579969640355e-05,
+          "decrypt_p99": 4.490755985898431e-05,
+          "kdf_mean": 5.393571752522673e-06,
+          "total_protect_mean": 4.057700009850253e-05,
+          "total_unprotect_mean": 3.7671285099349916e-05,
+          "overhead_bytes": 32
+        },
+        "250": {
+          "encrypt_mean": 7.230957167588972e-05,
+          "encrypt_std": 2.2023154013995445e-06,
+          "encrypt_p95": 7.573599978059065e-05,
+          "encrypt_p99": 7.592559930344578e-05,
+          "decrypt_mean": 7.531828617045124e-05,
+          "decrypt_std": 1.6918967206906745e-06,
+          "decrypt_p95": 7.764009933453053e-05,
+          "decrypt_p99": 7.802241889294237e-05,
+          "kdf_mean": 4.946285896169554e-06,
+          "total_protect_mean": 7.813414257335742e-05,
+          "total_unprotect_mean": 7.531828617045124e-05,
+          "overhead_bytes": 32
+        },
+        "500": {
+          "encrypt_mean": 0.00014263085696646676,
+          "encrypt_std": 2.6766984550747893e-06,
+          "encrypt_p95": 0.00014612069899158086,
+          "encrypt_p99": 0.00014686493952467572,
+          "decrypt_mean": 0.00014660557124963297,
+          "decrypt_std": 1.4450792023379137e-06,
+          "decrypt_p95": 0.00014842359923932235,
+          "decrypt_p99": 0.00014869911850837525,
+          "kdf_mean": 4.894285146812243e-06,
+          "total_protect_mean": 0.00014838928525153148,
+          "total_unprotect_mean": 0.00014660557124963297,
+          "overhead_bytes": 32
+        }
+      }
+    },
+    "ntru_hps2048509+chacha20_poly1305": {
+      "pqc_algorithm": "ntru_hps2048509",
+      "symmetric_algorithm": "chacha20_poly1305",
+      "kdf_algorithm": "hkdf_sha256",
+      "resource_multiplier": 2.0,
+      "handshake": {
+        "mean": 0.0027151220998348435,
+        "std": 5.214383451092497e-06,
+        "p95": 0.002725045449915342,
+        "min": 0.002710846001718892,
+        "max": 0.002726709997659782
+      },
+      "per_packet": {
+        "12": {
+          "encrypt_mean": 3.092714385794742e-06,
+          "encrypt_std": 3.4161779648848908e-06,
+          "encrypt_p95": 8.633000834379339e-06,
+          "encrypt_p99": 1.0884201910812403e-05,
+          "decrypt_mean": 6.689286237815395e-06,
+          "decrypt_std": 1.2999236945721797e-06,
+          "decrypt_p95": 8.85720146470703e-06,
+          "decrypt_p99": 9.624241647543384e-06,
+          "kdf_mean": 4.642856635785263e-06,
+          "total_protect_mean": 9.152570523188583e-06,
+          "total_unprotect_mean": 6.689286237815395e-06,
+          "overhead_bytes": 28
+        },
+        "50": {
+          "encrypt_mean": 1.969143860541018e-06,
+          "encrypt_std": 7.624632837570422e-07,
+          "encrypt_p95": 3.2660995202604668e-06,
+          "encrypt_p99": 3.691619058372452e-06,
+          "decrypt_mean": 6.334714271361008e-06,
+          "decrypt_std": 6.698409823303738e-07,
+          "decrypt_p95": 7.425000512739642e-06,
+          "decrypt_p99": 7.861800695536658e-06,
+          "kdf_mean": 4.458999943121203e-06,
+          "total_protect_mean": 7.933143414058058e-06,
+          "total_unprotect_mean": 6.334714271361008e-06,
+          "overhead_bytes": 28
+        },
+        "100": {
+          "encrypt_mean": 1.8444282302100743e-06,
+          "encrypt_std": 3.7091871467388605e-07,
+          "encrypt_p95": 2.477200541761703e-06,
+          "encrypt_p99": 2.6730410900199784e-06,
+          "decrypt_mean": 6.445571800993223e-06,
+          "decrypt_std": 4.5267262982265057e-07,
+          "decrypt_p95": 7.196201477199792e-06,
+          "decrypt_p99": 7.464041700586676e-06,
+          "kdf_mean": 4.261855792719871e-06,
+          "total_protect_mean": 7.475000269810802e-06,
+          "total_unprotect_mean": 6.445571800993223e-06,
+          "overhead_bytes": 28
+        },
+        "250": {
+          "encrypt_mean": 2.409142325632274e-06,
+          "encrypt_std": 5.459905992488676e-07,
+          "encrypt_p95": 3.329700484755448e-06,
+          "encrypt_p99": 3.608340266509912e-06,
+          "decrypt_mean": 8.576713818391518e-06,
+          "decrypt_std": 2.1133735189899387e-06,
+          "decrypt_p95": 1.2215301103424277e-05,
+          "decrypt_p99": 1.3302261068020013e-05,
+          "kdf_mean": 4.783000414525824e-06,
+          "total_protect_mean": 8.775143214734271e-06,
+          "total_unprotect_mean": 8.576713818391518e-06,
+          "overhead_bytes": 28
+        },
+        "500": {
+          "encrypt_mean": 2.0951426579683485e-06,
+          "encrypt_std": 4.3151863523265715e-07,
+          "encrypt_p95": 2.8180991648696357e-06,
+          "encrypt_p99": 3.070818784181028e-06,
+          "decrypt_mean": 6.649570942889633e-06,
+          "decrypt_std": 4.228399269807426e-07,
+          "decrypt_p95": 7.355101115535944e-06,
+          "decrypt_p99": 7.555021729785948e-06,
+          "kdf_mean": 4.159428499406204e-06,
+          "total_protect_mean": 7.595141921358715e-06,
+          "total_unprotect_mean": 6.649570942889633e-06,
+          "overhead_bytes": 28
+        }
+      }
+    },
+    "ntru_hps2048509+aes128_gcm": {
+      "pqc_algorithm": "ntru_hps2048509",
+      "symmetric_algorithm": "aes128_gcm",
+      "kdf_algorithm": "hkdf_sha256",
+      "resource_multiplier": 2.0,
+      "handshake": {
+        "mean": 0.007549051799651351,
+        "std": 0.014497236054460958,
+        "p95": 0.02929976514951699,
+        "min": 0.002709121999941999,
+        "max": 0.05104075599956559
+      },
+      "per_packet": {
+        "12": {
+          "encrypt_mean": 2.9754280278991374e-06,
+          "encrypt_std": 3.1470736972957577e-06,
+          "encrypt_p95": 8.217698632506648e-06,
+          "encrypt_p99": 1.0145138221560042e-05,
+          "decrypt_mean": 7.03842774133331e-06,
+          "decrypt_std": 1.596715439827502e-06,
+          "decrypt_p95": 9.691697778180239e-06,
+          "decrypt_p99": 1.0589537560008464e-05,
+          "kdf_mean": 4.771573003381491e-06,
+          "total_protect_mean": 9.400000375795311e-06,
+          "total_unprotect_mean": 7.03842774133331e-06,
+          "overhead_bytes": 28
+        },
+        "50": {
+          "encrypt_mean": 1.9747146455171915e-06,
+          "encrypt_std": 1.1762024412814785e-06,
+          "encrypt_p95": 3.945899516111238e-06,
+          "encrypt_p99": 4.648379835998638e-06,
+          "decrypt_mean": 6.677286104864574e-06,
+          "decrypt_std": 9.784581527721206e-07,
+          "decrypt_p95": 8.304299990413709e-06,
+          "decrypt_p99": 8.868059812812134e-06,
+          "kdf_mean": 5.1078578897951436e-06,
+          "total_protect_mean": 8.860571792216173e-06,
+          "total_unprotect_mean": 6.677286104864574e-06,
+          "overhead_bytes": 28
+        },
+        "100": {
+          "encrypt_mean": 1.6841430416596786e-06,
+          "encrypt_std": 4.3338623786472106e-07,
+          "encrypt_p95": 2.4121007299982005e-06,
+          "encrypt_p99": 2.645620552357286e-06,
+          "decrypt_mean": 6.51256985812714e-06,
+          "decrypt_std": 6.276972504987958e-07,
+          "decrypt_p95": 7.558097058790735e-06,
+          "decrypt_p99": 7.906816535978577e-06,
+          "kdf_mean": 4.327571722179917e-06,
+          "total_protect_mean": 7.6082848993662215e-06,
+          "total_unprotect_mean": 6.51256985812714e-06,
+          "overhead_bytes": 28
+        },
+        "250": {
+          "encrypt_mean": 1.717714310091521e-06,
+          "encrypt_std": 5.220908283966991e-07,
+          "encrypt_p95": 2.611500167404301e-06,
+          "encrypt_p99": 2.8551001014420756e-06,
+          "decrypt_mean": 6.573428566168461e-06,
+          "decrypt_std": 5.863689250960502e-07,
+          "decrypt_p95": 7.560700032627209e-06,
+          "decrypt_p99": 7.880139601184054e-06,
+          "kdf_mean": 4.286285859832008e-06,
+          "total_protect_mean": 7.601427829026111e-06,
+          "total_unprotect_mean": 6.573428566168461e-06,
+          "overhead_bytes": 28
+        },
+        "500": {
+          "encrypt_mean": 1.774857082637027e-06,
+          "encrypt_std": 4.900946105927886e-07,
+          "encrypt_p95": 2.582200249889865e-06,
+          "encrypt_p99": 2.7900400164071466e-06,
+          "decrypt_mean": 6.577857545510467e-06,
+          "decrypt_std": 6.715358409024719e-07,
+          "decrypt_p95": 7.712298975093289e-06,
+          "decrypt_p99": 8.07925869594328e-06,
+          "kdf_mean": 4.373000722677846e-06,
+          "total_protect_mean": 7.729428554219859e-06,
+          "total_unprotect_mean": 6.577857545510467e-06,
+          "overhead_bytes": 28
+        }
+      }
+    },
+    "ntru_hps2048509+aes256_gcm": {
+      "pqc_algorithm": "ntru_hps2048509",
+      "symmetric_algorithm": "aes256_gcm",
+      "kdf_algorithm": "hkdf_sha256",
+      "resource_multiplier": 2.0,
+      "handshake": {
+        "mean": 0.0027171802004886557,
+        "std": 1.1819069354582925e-05,
+        "p95": 0.0027380513505704585,
+        "min": 0.0027089790019090287,
+        "max": 0.002750947001914028
+      },
+      "per_packet": {
+        "12": {
+          "encrypt_mean": 2.8484287862998566e-06,
+          "encrypt_std": 2.9701178089706582e-06,
+          "encrypt_p95": 7.79019937908742e-06,
+          "encrypt_p99": 9.615639064577404e-06,
+          "decrypt_mean": 6.7081429213950675e-06,
+          "decrypt_std": 1.33860047889402e-06,
+          "decrypt_p95": 8.913598867366088e-06,
+          "decrypt_p99": 9.736319334479047e-06,
+          "kdf_mean": 4.7514274358815915e-06,
+          "total_protect_mean": 9.160999720084614e-06,
+          "total_unprotect_mean": 6.7081429213950675e-06,
+          "overhead_bytes": 28
+        },
+        "50": {
+          "encrypt_mean": 2.0755708516974536e-06,
+          "encrypt_std": 1.1708543590240079e-06,
+          "encrypt_p95": 4.006599556305444e-06,
+          "encrypt_p99": 4.711719302576965e-06,
+          "decrypt_mean": 7.222000151939158e-06,
+          "decrypt_std": 1.3730686930076933e-06,
+          "decrypt_p95": 9.459899592911823e-06,
+          "decrypt_p99": 9.917579445755107e-06,
+          "kdf_mean": 4.926857010494652e-06,
+          "total_protect_mean": 8.771142997180245e-06,
+          "total_unprotect_mean": 7.222000151939158e-06,
+          "overhead_bytes": 28
+        },
+        "100": {
+          "encrypt_mean": 1.7159992629396065e-06,
+          "encrypt_std": 3.5862523426412086e-07,
+          "encrypt_p95": 2.2851996618555855e-06,
+          "encrypt_p99": 2.4690401187399397e-06,
+          "decrypt_mean": 6.4989996774654306e-06,
+          "decrypt_std": 5.623435892584406e-07,
+          "decrypt_p95": 7.462299618055112e-06,
+          "decrypt_p99": 7.750059958198107e-06,
+          "kdf_mean": 4.341999946128843e-06,
+          "total_protect_mean": 7.591713905899919e-06,
+          "total_unprotect_mean": 6.4989996774654306e-06,
+          "overhead_bytes": 28
+        },
+        "250": {
+          "encrypt_mean": 3.006999967120854e-06,
+          "encrypt_std": 3.1545590510353925e-06,
+          "encrypt_p95": 8.22889851406216e-06,
+          "encrypt_p99": 1.019857765641063e-05,
+          "decrypt_mean": 7.149143389792048e-06,
+          "decrypt_std": 1.8238288127894325e-06,
+          "decrypt_p95": 1.0207200466538776e-05,
+          "decrypt_p99": 1.1274240314378402e-05,
+          "kdf_mean": 9.67514279182069e-06,
+          "total_protect_mean": 1.562000034027733e-05,
+          "total_unprotect_mean": 7.149143389792048e-06,
+          "overhead_bytes": 28
+        },
+        "500": {
+          "encrypt_mean": 2.095713300929804e-06,
+          "encrypt_std": 1.021320931340679e-06,
+          "encrypt_p95": 3.829399065580217e-06,
+          "encrypt_p99": 4.405878426041453e-06,
+          "decrypt_mean": 6.938000296941027e-06,
+          "decrypt_std": 7.914766195572115e-07,
+          "decrypt_p95": 8.301599882543087e-06,
+          "decrypt_p99": 8.512319182045758e-06,
+          "kdf_mean": 5.526000417635909e-06,
+          "total_protect_mean": 9.529428747815213e-06,
+          "total_unprotect_mean": 6.938000296941027e-06,
+          "overhead_bytes": 28
+        }
+      }
+    },
+    "ntru_hps2048509+ascon128": {
+      "pqc_algorithm": "ntru_hps2048509",
+      "symmetric_algorithm": "ascon128",
+      "kdf_algorithm": "hkdf_sha256",
+      "resource_multiplier": 2.0,
+      "handshake": {
+        "mean": 0.0027185433995327913,
+        "std": 2.0131802964319266e-05,
+        "p95": 0.0027528946988240933,
+        "min": 0.0027080789986939635,
+        "max": 0.0027775249982369132
+      },
+      "per_packet": {
+        "12": {
+          "encrypt_mean": 1.1166856503613027e-05,
+          "encrypt_std": 7.684471828363775e-06,
+          "encrypt_p95": 2.3700499150436357e-05,
+          "encrypt_p99": 2.870569849619641e-05,
+          "decrypt_mean": 1.3233142713683524e-05,
+          "decrypt_std": 1.568178071579825e-06,
+          "decrypt_p95": 1.585860009072348e-05,
+          "decrypt_p99": 1.67173208319582e-05,
+          "kdf_mean": 5.303999517179493e-06,
+          "total_protect_mean": 1.7333429111334097e-05,
+          "total_unprotect_mean": 1.3233142713683524e-05,
+          "overhead_bytes": 32
+        },
+        "50": {
+          "encrypt_mean": 1.9590428044986246e-05,
+          "encrypt_std": 2.5469313535015492e-06,
+          "encrypt_p95": 2.389179935562424e-05,
+          "encrypt_p99": 2.5359159772051494e-05,
+          "decrypt_mean": 2.321271417063794e-05,
+          "decrypt_std": 1.3604694252532286e-06,
+          "decrypt_p95": 2.55112987360917e-05,
+          "decrypt_p99": 2.6283858751412478e-05,
+          "kdf_mean": 5.1592848779234505e-06,
+          "total_protect_mean": 2.5672714920282097e-05,
+          "total_unprotect_mean": 2.321271417063794e-05,
+          "overhead_bytes": 32
+        },
+        "100": {
+          "encrypt_mean": 3.271042909805796e-05,
+          "encrypt_std": 2.703573630666392e-06,
+          "encrypt_p95": 3.735060163307935e-05,
+          "encrypt_p99": 3.7988522090017794e-05,
+          "decrypt_mean": 3.5994427889818326e-05,
+          "decrypt_std": 1.218677205695452e-06,
+          "decrypt_p95": 3.782919993682299e-05,
+          "decrypt_p99": 3.790743889112491e-05,
+          "kdf_mean": 4.767856548174418e-06,
+          "total_protect_mean": 3.831900072067843e-05,
+          "total_unprotect_mean": 3.5994427889818326e-05,
+          "overhead_bytes": 32
+        },
+        "250": {
+          "encrypt_mean": 7.251785739624341e-05,
+          "encrypt_std": 1.5042004984822163e-06,
+          "encrypt_p95": 7.49863997043576e-05,
+          "encrypt_p99": 7.577647964353674e-05,
+          "decrypt_mean": 7.809371371487421e-05,
+          "decrypt_std": 5.069919671495876e-06,
+          "decrypt_p95": 8.666499961691443e-05,
+          "decrypt_p99": 8.937459911976475e-05,
+          "kdf_mean": 4.929999704472721e-06,
+          "total_protect_mean": 7.827171326165885e-05,
+          "total_unprotect_mean": 7.809371371487421e-05,
+          "overhead_bytes": 32
+        },
+        "500": {
+          "encrypt_mean": 0.00017395085732070065,
+          "encrypt_std": 7.049110872061915e-05,
+          "encrypt_p95": 0.00028812539858336084,
+          "encrypt_p99": 0.00033462347819295234,
+          "decrypt_mean": 0.00015400328577795465,
+          "decrypt_std": 9.272484658631579e-06,
+          "decrypt_p95": 0.0001667283991992008,
+          "decrypt_p99": 0.00016748967856983655,
+          "kdf_mean": 5.515714812125745e-06,
+          "total_protect_mean": 0.00018042728593822436,
+          "total_unprotect_mean": 0.00015400328577795465,
+          "overhead_bytes": 32
+        }
+      }
+    },
+    "lightsaber+chacha20_poly1305": {
+      "pqc_algorithm": "lightsaber",
+      "symmetric_algorithm": "chacha20_poly1305",
+      "kdf_algorithm": "hkdf_sha256",
+      "resource_multiplier": 2.0,
+      "handshake": {
+        "mean": 0.0009354632002214203,
+        "std": 1.2286629534224677e-05,
+        "p95": 0.0009570565991452894,
+        "min": 0.0009275320007873233,
+        "max": 0.0009667999984230846
+      },
+      "per_packet": {
+        "12": {
+          "encrypt_mean": 3.082570661458054e-06,
+          "encrypt_std": 3.0715917618368127e-06,
+          "encrypt_p95": 8.253399937530042e-06,
+          "encrypt_p99": 1.006347978545818e-05,
+          "decrypt_mean": 7.246285739321527e-06,
+          "decrypt_std": 2.6195062237254887e-06,
+          "decrypt_p95": 1.1595497562666419e-05,
+          "decrypt_p99": 1.3209496755735013e-05,
+          "kdf_mean": 5.307428572060806e-06,
+          "total_protect_mean": 9.963716105890594e-06,
+          "total_unprotect_mean": 7.246285739321527e-06,
+          "overhead_bytes": 28
+        },
+        "50": {
+          "encrypt_mean": 1.91071376320906e-06,
+          "encrypt_std": 6.281025396918551e-07,
+          "encrypt_p95": 2.9571001505246373e-06,
+          "encrypt_p99": 3.329819810460321e-06,
+          "decrypt_mean": 7.360142002913303e-06,
+          "decrypt_std": 2.9794134208121354e-06,
+          "decrypt_p95": 1.2201099525555031e-05,
+          "decrypt_p99": 1.4155419703456569e-05,
+          "kdf_mean": 4.4367147243714755e-06,
+          "total_protect_mean": 7.778286089887843e-06,
+          "total_unprotect_mean": 7.360142002913303e-06,
+          "overhead_bytes": 28
+        },
+        "100": {
+          "encrypt_mean": 1.8854292907885143e-06,
+          "encrypt_std": 4.156467221092918e-07,
+          "encrypt_p95": 2.5992005248554044e-06,
+          "encrypt_p99": 2.787840494420379e-06,
+          "decrypt_mean": 6.504714942171372e-06,
+          "decrypt_std": 6.959421996234524e-07,
+          "decrypt_p95": 7.643801291123964e-06,
+          "decrypt_p99": 7.735961189609952e-06,
+          "kdf_mean": 5.98471420484462e-06,
+          "total_protect_mean": 9.232715196308813e-06,
+          "total_unprotect_mean": 6.504714942171372e-06,
+          "overhead_bytes": 28
+        },
+        "250": {
+          "encrypt_mean": 2.093857931738187e-06,
+          "encrypt_std": 6.136461708973343e-07,
+          "encrypt_p95": 3.1300012778956433e-06,
+          "encrypt_p99": 3.4732017957139754e-06,
+          "decrypt_mean": 6.439857575709798e-06,
+          "decrypt_std": 4.525656603372591e-07,
+          "decrypt_p95": 7.181699402281082e-06,
+          "decrypt_p99": 7.414738138322718e-06,
+          "kdf_mean": 4.184286288883803e-06,
+          "total_protect_mean": 7.580143054448334e-06,
+          "total_unprotect_mean": 6.439857575709798e-06,
+          "overhead_bytes": 28
+        },
+        "500": {
+          "encrypt_mean": 3.8384288408061754e-06,
+          "encrypt_std": 3.2692118998481375e-06,
+          "encrypt_p95": 9.486101043876256e-06,
+          "encrypt_p99": 1.1013220937456933e-05,
+          "decrypt_mean": 8.225142145030467e-06,
+          "decrypt_std": 2.200192103728587e-06,
+          "decrypt_p95": 1.1811499280156565e-05,
+          "decrypt_p99": 1.290949890972115e-05,
+          "kdf_mean": 9.48157165631918e-06,
+          "total_protect_mean": 1.579742768496674e-05,
+          "total_unprotect_mean": 8.225142145030467e-06,
+          "overhead_bytes": 28
+        }
+      }
+    },
+    "lightsaber+aes128_gcm": {
+      "pqc_algorithm": "lightsaber",
+      "symmetric_algorithm": "aes128_gcm",
+      "kdf_algorithm": "hkdf_sha256",
+      "resource_multiplier": 2.0,
+      "handshake": {
+        "mean": 0.0059985750991472745,
+        "std": 0.01501663043419094,
+        "p95": 0.02862439909822564,
+        "min": 0.0009291409987781662,
+        "max": 0.051047494998783804
+      },
+      "per_packet": {
+        "12": {
+          "encrypt_mean": 2.670141839189455e-06,
+          "encrypt_std": 2.7080145911784633e-06,
+          "encrypt_p95": 7.133998587960373e-06,
+          "encrypt_p99": 8.847598364809524e-06,
+          "decrypt_mean": 7.133142519575943e-06,
+          "decrypt_std": 1.3048204495402117e-06,
+          "decrypt_p95": 9.264201071346176e-06,
+          "decrypt_p99": 1.009844141663052e-05,
+          "kdf_mean": 5.03557177060949e-06,
+          "total_protect_mean": 9.422286633967555e-06,
+          "total_unprotect_mean": 7.133142519575943e-06,
+          "overhead_bytes": 28
+        },
+        "50": {
+          "encrypt_mean": 2.1077144733031413e-06,
+          "encrypt_std": 1.065221259730348e-06,
+          "encrypt_p95": 3.887800266966222e-06,
+          "encrypt_p99": 4.531960003077983e-06,
+          "decrypt_mean": 6.947571299471227e-06,
+          "decrypt_std": 9.139431261679352e-07,
+          "decrypt_p95": 8.496699592797084e-06,
+          "decrypt_p99": 9.017739648697897e-06,
+          "kdf_mean": 4.969713959975966e-06,
+          "total_protect_mean": 8.862857482329542e-06,
+          "total_unprotect_mean": 6.947571299471227e-06,
+          "overhead_bytes": 28
+        },
+        "100": {
+          "encrypt_mean": 1.8175721509448652e-06,
+          "encrypt_std": 4.829435438014965e-07,
+          "encrypt_p95": 2.644499545567668e-06,
+          "encrypt_p99": 2.9000995709793635e-06,
+          "decrypt_mean": 6.777855950141591e-06,
+          "decrypt_std": 7.631510153814708e-07,
+          "decrypt_p95": 8.046000220929271e-06,
+          "decrypt_p99": 8.497200687997974e-06,
+          "kdf_mean": 4.502285134679239e-06,
+          "total_protect_mean": 7.954858509557588e-06,
+          "total_unprotect_mean": 6.777855950141591e-06,
+          "overhead_bytes": 28
+        },
+        "250": {
+          "encrypt_mean": 1.8234282574017665e-06,
+          "encrypt_std": 5.565293721891594e-07,
+          "encrypt_p95": 2.7889993361895897e-06,
+          "encrypt_p99": 3.0073994275880974e-06,
+          "decrypt_mean": 6.887142392640401e-06,
+          "decrypt_std": 7.222143390814086e-07,
+          "decrypt_p95": 8.09359953564126e-06,
+          "decrypt_p99": 8.525119992555118e-06,
+          "kdf_mean": 4.499999444565869e-06,
+          "total_protect_mean": 7.979713700478896e-06,
+          "total_unprotect_mean": 6.887142392640401e-06,
+          "overhead_bytes": 28
+        },
+        "500": {
+          "encrypt_mean": 1.8627142708282918e-06,
+          "encrypt_std": 5.614329711721107e-07,
+          "encrypt_p95": 2.831301389960571e-06,
+          "encrypt_p99": 3.1046614458318794e-06,
+          "decrypt_mean": 6.744857403516237e-06,
+          "decrypt_std": 6.140542082683007e-07,
+          "decrypt_p95": 7.798300794092937e-06,
+          "decrypt_p99": 8.011662139324471e-06,
+          "kdf_mean": 4.4665710967300195e-06,
+          "total_protect_mean": 7.985142604281594e-06,
+          "total_unprotect_mean": 6.744857403516237e-06,
+          "overhead_bytes": 28
+        }
+      }
+    },
+    "lightsaber+aes256_gcm": {
+      "pqc_algorithm": "lightsaber",
+      "symmetric_algorithm": "aes256_gcm",
+      "kdf_algorithm": "hkdf_sha256",
+      "resource_multiplier": 2.0,
+      "handshake": {
+        "mean": 0.0009314164992247243,
+        "std": 2.5557152424619514e-06,
+        "p95": 0.0009362595992570277,
+        "min": 0.0009292959985032212,
+        "max": 0.0009367060010845307
+      },
+      "per_packet": {
+        "12": {
+          "encrypt_mean": 2.235428837593645e-06,
+          "encrypt_std": 1.9602384576982113e-06,
+          "encrypt_p95": 5.426699499366801e-06,
+          "encrypt_p99": 6.7061393929179734e-06,
+          "decrypt_mean": 5.88471396310654e-06,
+          "decrypt_std": 1.0794073497856687e-06,
+          "decrypt_p95": 7.684199226787312e-06,
+          "decrypt_p99": 8.316839084727689e-06,
+          "kdf_mean": 4.472142401417452e-06,
+          "total_protect_mean": 8.15114357724919e-06,
+          "total_unprotect_mean": 5.88471396310654e-06,
+          "overhead_bytes": 28
+        },
+        "50": {
+          "encrypt_mean": 1.7227144521062395e-06,
+          "encrypt_std": 8.318701733023997e-07,
+          "encrypt_p95": 3.1233994377544137e-06,
+          "encrypt_p99": 3.603878940339199e-06,
+          "decrypt_mean": 6.059857176816357e-06,
+          "decrypt_std": 7.839286853961154e-07,
+          "decrypt_p95": 7.38890048523899e-06,
+          "decrypt_p99": 7.80098016548436e-06,
+          "kdf_mean": 5.282142020795229e-06,
+          "total_protect_mean": 8.549999620299786e-06,
+          "total_unprotect_mean": 6.059857176816357e-06,
+          "overhead_bytes": 28
+        },
+        "100": {
+          "encrypt_mean": 1.5038572850504091e-06,
+          "encrypt_std": 4.670326436115762e-07,
+          "encrypt_p95": 2.310000490979291e-06,
+          "encrypt_p99": 2.540400673751719e-06,
+          "decrypt_mean": 5.841285850952513e-06,
+          "decrypt_std": 4.901943239727371e-07,
+          "decrypt_p95": 6.691199814667924e-06,
+          "decrypt_p99": 6.906239286763593e-06,
+          "kdf_mean": 3.938142721641011e-06,
+          "total_protect_mean": 6.865429375985903e-06,
+          "total_unprotect_mean": 5.841285850952513e-06,
+          "overhead_bytes": 28
+        },
+        "250": {
+          "encrypt_mean": 1.5540005863710706e-06,
+          "encrypt_std": 4.107667402029774e-07,
+          "encrypt_p95": 2.2587017156183714e-06,
+          "encrypt_p99": 2.4725415278226134e-06,
+          "decrypt_mean": 5.9037135672822065e-06,
+          "decrypt_std": 4.707160240833403e-07,
+          "decrypt_p95": 6.690200098091735e-06,
+          "decrypt_p99": 6.93644120474346e-06,
+          "kdf_mean": 3.930856369801664e-06,
+          "total_protect_mean": 6.901856977492571e-06,
+          "total_unprotect_mean": 5.9037135672822065e-06,
+          "overhead_bytes": 28
+        },
+        "500": {
+          "encrypt_mean": 1.5938562033365348e-06,
+          "encrypt_std": 4.0546633785885005e-07,
+          "encrypt_p95": 2.2855980205349617e-06,
+          "encrypt_p99": 2.4963173200376327e-06,
+          "decrypt_mean": 5.891142271658671e-06,
+          "decrypt_std": 5.125551586155655e-07,
+          "decrypt_p95": 6.762400153093039e-06,
+          "decrypt_p99": 7.0340803358703844e-06,
+          "kdf_mean": 3.849857291373025e-06,
+          "total_protect_mean": 6.854428647784516e-06,
+          "total_unprotect_mean": 5.891142271658671e-06,
+          "overhead_bytes": 28
+        }
+      }
+    },
+    "lightsaber+ascon128": {
+      "pqc_algorithm": "lightsaber",
+      "symmetric_algorithm": "ascon128",
+      "kdf_algorithm": "hkdf_sha256",
+      "resource_multiplier": 2.0,
+      "handshake": {
+        "mean": 0.0009306594998633955,
+        "std": 4.606811323473123e-06,
+        "p95": 0.0009384628992847865,
+        "min": 0.0009271769995393697,
+        "max": 0.0009432590013602749
+      },
+      "per_packet": {
+        "12": {
+          "encrypt_mean": 4.117028584005311e-05,
+          "encrypt_std": 7.720021174978202e-05,
+          "encrypt_p95": 0.00016521849865966926,
+          "encrypt_p99": 0.00021719409785873713,
+          "decrypt_mean": 2.1771856804012453e-05,
+          "decrypt_std": 1.3895050322313184e-05,
+          "decrypt_p95": 4.540119989542288e-05,
+          "decrypt_p99": 5.239143996732308e-05,
+          "kdf_mean": 1.6581999911327978e-05,
+          "total_protect_mean": 5.987399968684518e-05,
+          "total_unprotect_mean": 2.1771856804012453e-05,
+          "overhead_bytes": 32
+        },
+        "50": {
+          "encrypt_mean": 1.8404428763980312e-05,
+          "encrypt_std": 1.897679394124483e-06,
+          "encrypt_p95": 2.1654200099874285e-05,
+          "encrypt_p99": 2.256764069898054e-05,
+          "decrypt_mean": 2.187457201736314e-05,
+          "decrypt_std": 9.298831699868927e-07,
+          "decrypt_p95": 2.3477100694435648e-05,
+          "decrypt_p99": 2.3842620648792945e-05,
+          "kdf_mean": 5.94199965624804e-06,
+          "total_protect_mean": 2.5192713759939318e-05,
+          "total_unprotect_mean": 2.187457201736314e-05,
+          "overhead_bytes": 32
+        },
+        "100": {
+          "encrypt_mean": 3.092871390565831e-05,
+          "encrypt_std": 1.9502270538529878e-06,
+          "encrypt_p95": 3.4242299443576484e-05,
+          "encrypt_p99": 3.4669259621296076e-05,
+          "decrypt_mean": 3.408157187680315e-05,
+          "decrypt_std": 8.552743445393543e-07,
+          "decrypt_p95": 3.544779974617995e-05,
+          "decrypt_p99": 3.5741559258894995e-05,
+          "kdf_mean": 4.541999909893743e-06,
+          "total_protect_mean": 3.6282571922388994e-05,
+          "total_unprotect_mean": 3.408157187680315e-05,
+          "overhead_bytes": 32
+        },
+        "250": {
+          "encrypt_mean": 6.886814246952002e-05,
+          "encrypt_std": 1.5941529804742682e-06,
+          "encrypt_p95": 7.11904009222053e-05,
+          "encrypt_p99": 7.161808054661378e-05,
+          "decrypt_mean": 7.272071421279438e-05,
+          "decrypt_std": 3.360964890803685e-06,
+          "decrypt_p95": 7.847640044928994e-05,
+          "decrypt_p99": 8.008728087588679e-05,
+          "kdf_mean": 4.388427831664947e-06,
+          "total_protect_mean": 7.402157072127531e-05,
+          "total_unprotect_mean": 7.272071421279438e-05,
+          "overhead_bytes": 32
+        },
+        "500": {
+          "encrypt_mean": 0.00014039500092621893,
+          "encrypt_std": 1.1993878677489854e-05,
+          "encrypt_p95": 0.00015767390032124238,
+          "encrypt_p99": 0.0001589187797071645,
+          "decrypt_mean": 0.00014482699875121137,
+          "decrypt_std": 1.2652875675491727e-05,
+          "decrypt_p95": 0.0001594532990566222,
+          "decrypt_p99": 0.00015971225882822183,
+          "kdf_mean": 4.641857231035829e-06,
+          "total_protect_mean": 0.00014586914299538227,
+          "total_unprotect_mean": 0.00014482699875121137,
+          "overhead_bytes": 32
+        }
+      }
+    },
+    "saber+chacha20_poly1305": {
+      "pqc_algorithm": "saber",
+      "symmetric_algorithm": "chacha20_poly1305",
+      "kdf_algorithm": "hkdf_sha256",
+      "resource_multiplier": 2.0,
+      "handshake": {
+        "mean": 0.006432070599475992,
+        "std": 0.014744889234142872,
+        "p95": 0.02856801835023356,
+        "min": 0.0015075310002430342,
+        "max": 0.05066671600070549
+      },
+      "per_packet": {
+        "12": {
+          "encrypt_mean": 2.7778566748436006e-06,
+          "encrypt_std": 2.5982410621157983e-06,
+          "encrypt_p95": 7.015099254203955e-06,
+          "encrypt_p99": 8.707819361006838e-06,
+          "decrypt_mean": 6.5310003784751255e-06,
+          "decrypt_std": 1.1925949524459024e-06,
+          "decrypt_p95": 8.509899635100735e-06,
+          "decrypt_p99": 9.241178777301682e-06,
+          "kdf_mean": 4.638998819115971e-06,
+          "total_protect_mean": 8.807714038994163e-06,
+          "total_unprotect_mean": 6.5310003784751255e-06,
+          "overhead_bytes": 28
+        },
+        "50": {
+          "encrypt_mean": 2.0187139203439334e-06,
+          "encrypt_std": 8.564689667631562e-07,
+          "encrypt_p95": 3.4278004022780792e-06,
+          "encrypt_p99": 3.963961062254383e-06,
+          "decrypt_mean": 6.331000934421484e-06,
+          "decrypt_std": 6.601745922599739e-07,
+          "decrypt_p95": 7.416901644319295e-06,
+          "decrypt_p99": 7.816982106305658e-06,
+          "kdf_mean": 4.952285442933706e-06,
+          "total_protect_mean": 8.51528550681126e-06,
+          "total_unprotect_mean": 6.331000934421484e-06,
+          "overhead_bytes": 28
+        },
+        "100": {
+          "encrypt_mean": 1.870429384455617e-06,
+          "encrypt_std": 3.1269853761072963e-07,
+          "encrypt_p95": 2.387601125519722e-06,
+          "encrypt_p99": 2.555120445322245e-06,
+          "decrypt_mean": 6.360285104684797e-06,
+          "decrypt_std": 3.940947588746263e-07,
+          "decrypt_p95": 7.035998351057059e-06,
+          "decrypt_p99": 7.2015976911643515e-06,
+          "kdf_mean": 4.156714047504855e-06,
+          "total_protect_mean": 7.367285953867915e-06,
+          "total_unprotect_mean": 6.360285104684797e-06,
+          "overhead_bytes": 28
+        },
+        "250": {
+          "encrypt_mean": 2.3241419902270925e-06,
+          "encrypt_std": 5.264297611092576e-07,
+          "encrypt_p95": 3.2183012081077315e-06,
+          "encrypt_p99": 3.5108619340462606e-06,
+          "decrypt_mean": 7.511572351047237e-06,
+          "decrypt_std": 4.07087576758288e-07,
+          "decrypt_p95": 8.138001430779695e-06,
+          "decrypt_p99": 8.327601826749741e-06,
+          "kdf_mean": 4.725285439885088e-06,
+          "total_protect_mean": 8.552571151605142e-06,
+          "total_unprotect_mean": 7.511572351047237e-06,
+          "overhead_bytes": 28
+        },
+        "500": {
+          "encrypt_mean": 2.006000743546922e-06,
+          "encrypt_std": 3.765129291254887e-07,
+          "encrypt_p95": 2.6564994186628606e-06,
+          "encrypt_p99": 2.8424990887288e-06,
+          "decrypt_mean": 6.370570710194963e-06,
+          "decrypt_std": 4.4902566360396147e-07,
+          "decrypt_p95": 7.108299905667081e-06,
+          "decrypt_p99": 7.3384599818382404e-06,
+          "kdf_mean": 4.156285285716876e-06,
+          "total_protect_mean": 7.510285545972043e-06,
+          "total_unprotect_mean": 6.370570710194963e-06,
+          "overhead_bytes": 28
+        }
+      }
+    },
+    "saber+aes128_gcm": {
+      "pqc_algorithm": "saber",
+      "symmetric_algorithm": "aes128_gcm",
+      "kdf_algorithm": "hkdf_sha256",
+      "resource_multiplier": 2.0,
+      "handshake": {
+        "mean": 0.0015298287002224243,
+        "std": 5.0662105601102946e-05,
+        "p95": 0.0016104253496450837,
+        "min": 0.001508227000158513,
+        "max": 0.001680920999206137
+      },
+      "per_packet": {
+        "12": {
+          "encrypt_mean": 2.6484288225349573e-06,
+          "encrypt_std": 2.5258868003497346e-06,
+          "encrypt_p95": 6.759499956388022e-06,
+          "encrypt_p99": 8.409500296693291e-06,
+          "decrypt_mean": 7.003286425190579e-06,
+          "decrypt_std": 1.2059739714309376e-06,
+          "decrypt_p95": 9.011999645736067e-06,
+          "decrypt_p99": 9.74159891484305e-06,
+          "kdf_mean": 5.27142921263086e-06,
+          "total_protect_mean": 9.652000049495005e-06,
+          "total_unprotect_mean": 7.003286425190579e-06,
+          "overhead_bytes": 28
+        },
+        "50": {
+          "encrypt_mean": 1.9494286139628717e-06,
+          "encrypt_std": 7.81657619748092e-07,
+          "encrypt_p95": 3.239801662857643e-06,
+          "encrypt_p99": 3.6775613989448167e-06,
+          "decrypt_mean": 6.804285346463855e-06,
+          "decrypt_std": 8.888145693375643e-07,
+          "decrypt_p95": 8.29159907880239e-06,
+          "decrypt_p99": 8.819119393592699e-06,
+          "kdf_mean": 4.6639995291895635e-06,
+          "total_protect_mean": 8.285429170687816e-06,
+          "total_unprotect_mean": 6.804285346463855e-06,
+          "overhead_bytes": 28
+        },
+        "100": {
+          "encrypt_mean": 1.76257110849422e-06,
+          "encrypt_std": 4.916858160271158e-07,
+          "encrypt_p95": 2.6036985218524927e-06,
+          "encrypt_p99": 2.855937927961349e-06,
+          "decrypt_mean": 6.603144096776045e-06,
+          "decrypt_std": 7.039031563669095e-07,
+          "decrypt_p95": 7.772400203975847e-06,
+          "decrypt_p99": 8.197679635486564e-06,
+          "kdf_mean": 4.383001006707283e-06,
+          "total_protect_mean": 7.790856865800119e-06,
+          "total_unprotect_mean": 6.603144096776045e-06,
+          "overhead_bytes": 28
+        },
+        "250": {
+          "encrypt_mean": 1.785713850819905e-06,
+          "encrypt_std": 4.789158498987275e-07,
+          "encrypt_p95": 2.6151985366595902e-06,
+          "encrypt_p99": 2.8326382016530257e-06,
+          "decrypt_mean": 6.606856914004311e-06,
+          "decrypt_std": 3.746737839514635e-07,
+          "decrypt_p95": 7.223198554129339e-06,
+          "decrypt_p99": 7.4358378333272405e-06,
+          "kdf_mean": 4.349856421218387e-06,
+          "total_protect_mean": 7.832000327263294e-06,
+          "total_unprotect_mean": 6.606856914004311e-06,
+          "overhead_bytes": 28
+        },
+        "500": {
+          "encrypt_mean": 1.8329997796432248e-06,
+          "encrypt_std": 4.623018898906952e-07,
+          "encrypt_p95": 2.629600567161105e-06,
+          "encrypt_p99": 2.821120942826382e-06,
+          "decrypt_mean": 6.669428590352514e-06,
+          "decrypt_std": 5.29120245896462e-07,
+          "decrypt_p95": 7.562400423921644e-06,
+          "decrypt_p99": 7.86767981480807e-06,
+          "kdf_mean": 4.3127142167317544e-06,
+          "total_protect_mean": 7.787429370052581e-06,
+          "total_unprotect_mean": 6.669428590352514e-06,
+          "overhead_bytes": 28
+        }
+      }
+    },
+    "saber+aes256_gcm": {
+      "pqc_algorithm": "saber",
+      "symmetric_algorithm": "aes256_gcm",
+      "kdf_algorithm": "hkdf_sha256",
+      "resource_multiplier": 2.0,
+      "handshake": {
+        "mean": 0.0015117384002223844,
+        "std": 4.244956625426429e-06,
+        "p95": 0.0015199202514850185,
+        "min": 0.0015079029981279746,
+        "max": 0.0015220060013234615
+      },
+      "per_packet": {
+        "12": {
+          "encrypt_mean": 2.3187156849806863e-06,
+          "encrypt_std": 1.8686642168483429e-06,
+          "encrypt_p95": 5.411900929175314e-06,
+          "encrypt_p99": 6.579980254173276e-06,
+          "decrypt_mean": 6.733999595910843e-06,
+          "decrypt_std": 9.698167529934411e-07,
+          "decrypt_p95": 8.400300430366768e-06,
+          "decrypt_p99": 8.901660476112738e-06,
+          "kdf_mean": 4.629000094220308e-06,
+          "total_protect_mean": 8.547714449897675e-06,
+          "total_unprotect_mean": 6.733999595910843e-06,
+          "overhead_bytes": 28
+        },
+        "50": {
+          "encrypt_mean": 1.8449999125940458e-06,
+          "encrypt_std": 8.804933078413626e-07,
+          "encrypt_p95": 3.300601383671163e-06,
+          "encrypt_p99": 3.847321495413779e-06,
+          "decrypt_mean": 6.64899978021692e-06,
+          "decrypt_std": 6.112757179338304e-07,
+          "decrypt_p95": 7.679400005144998e-06,
+          "decrypt_p99": 8.030280441744252e-06,
+          "kdf_mean": 4.52128577827742e-06,
+          "total_protect_mean": 7.99642813425245e-06,
+          "total_unprotect_mean": 6.64899978021692e-06,
+          "overhead_bytes": 28
+        },
+        "100": {
+          "encrypt_mean": 1.6297142013042633e-06,
+          "encrypt_std": 4.254570679138645e-07,
+          "encrypt_p95": 2.358999336138367e-06,
+          "encrypt_p99": 2.5845982600003475e-06,
+          "decrypt_mean": 6.582858207236443e-06,
+          "decrypt_std": 6.8031993587357e-07,
+          "decrypt_p95": 7.723599992459638e-06,
+          "decrypt_p99": 8.095119119388982e-06,
+          "kdf_mean": 4.424285829632676e-06,
+          "total_protect_mean": 7.642000127816573e-06,
+          "total_unprotect_mean": 6.582858207236443e-06,
+          "overhead_bytes": 28
+        },
+        "250": {
+          "encrypt_mean": 1.8127149295261397e-06,
+          "encrypt_std": 5.892094774621917e-07,
+          "encrypt_p95": 2.773200685624032e-06,
+          "encrypt_p99": 3.1514410511590533e-06,
+          "decrypt_mean": 6.574570891513888e-06,
+          "decrypt_std": 5.36755788159279e-07,
+          "decrypt_p95": 7.469099364243447e-06,
+          "decrypt_p99": 7.76981934905052e-06,
+          "kdf_mean": 4.913142350103174e-06,
+          "total_protect_mean": 8.336999079412116e-06,
+          "total_unprotect_mean": 6.574570891513888e-06,
+          "overhead_bytes": 28
+        },
+        "500": {
+          "encrypt_mean": 1.857143485852118e-06,
+          "encrypt_std": 5.615772613795399e-07,
+          "encrypt_p95": 2.8225997084518888e-06,
+          "encrypt_p99": 3.1005200435174624e-06,
+          "decrypt_mean": 6.553571438416839e-06,
+          "decrypt_std": 6.527625773507414e-07,
+          "decrypt_p95": 7.638000170118174e-06,
+          "decrypt_p99": 8.038799205678514e-06,
+          "kdf_mean": 4.349714020333652e-06,
+          "total_protect_mean": 7.786714767072616e-06,
+          "total_unprotect_mean": 6.553571438416839e-06,
+          "overhead_bytes": 28
+        }
+      }
+    },
+    "saber+ascon128": {
+      "pqc_algorithm": "saber",
+      "symmetric_algorithm": "ascon128",
+      "kdf_algorithm": "hkdf_sha256",
+      "resource_multiplier": 2.0,
+      "handshake": {
+        "mean": 0.006324645399945439,
+        "std": 0.014256440117395703,
+        "p95": 0.027910887100006172,
+        "min": 0.0015074869988893624,
+        "max": 0.04909153299740865
+      },
+      "per_packet": {
+        "12": {
+          "encrypt_mean": 1.0390428672378351e-05,
+          "encrypt_std": 6.137857362169377e-06,
+          "encrypt_p95": 2.035739998973439e-05,
+          "encrypt_p99": 2.4397080051130608e-05,
+          "decrypt_mean": 1.2968571224649037e-05,
+          "decrypt_std": 1.5757933213136538e-06,
+          "decrypt_p95": 1.5550201351288702e-05,
+          "decrypt_p99": 1.654524152399972e-05,
+          "kdf_mean": 5.3507142833301e-06,
+          "total_protect_mean": 1.664885660699968e-05,
+          "total_unprotect_mean": 1.2968571224649037e-05,
+          "overhead_bytes": 32
+        },
+        "50": {
+          "encrypt_mean": 2.0230999715360148e-05,
+          "encrypt_std": 3.2057148992547693e-06,
+          "encrypt_p95": 2.5538500631228085e-05,
+          "encrypt_p99": 2.753650012891739e-05,
+          "decrypt_mean": 2.4091143651665853e-05,
+          "decrypt_std": 1.3699534587999855e-06,
+          "decrypt_p95": 2.6410900682094506e-05,
+          "decrypt_p99": 2.67485804943135e-05,
+          "kdf_mean": 5.443142851748105e-06,
+          "total_protect_mean": 2.656628514939387e-05,
+          "total_unprotect_mean": 2.4091143651665853e-05,
+          "overhead_bytes": 32
+        },
+        "100": {
+          "encrypt_mean": 3.3244572218141654e-05,
+          "encrypt_std": 1.5014058471212782e-06,
+          "encrypt_p95": 3.56505002855556e-05,
+          "encrypt_p99": 3.649170022981707e-05,
+          "decrypt_mean": 3.720199986543905e-05,
+          "decrypt_std": 8.658660843534321e-07,
+          "decrypt_p95": 3.8632499126833864e-05,
+          "decrypt_p99": 3.9123298847698607e-05,
+          "kdf_mean": 5.070142963502024e-06,
+          "total_protect_mean": 3.924028611176514e-05,
+          "total_unprotect_mean": 3.720199986543905e-05,
+          "overhead_bytes": 32
+        },
+        "250": {
+          "encrypt_mean": 7.68572858110669e-05,
+          "encrypt_std": 6.804560230104574e-06,
+          "encrypt_p95": 8.799759925750548e-05,
+          "encrypt_p99": 9.236751931894105e-05,
+          "decrypt_mean": 8.023799922999128e-05,
+          "decrypt_std": 4.134609721521828e-06,
+          "decrypt_p95": 8.721590020286384e-05,
+          "decrypt_p99": 8.940158011682797e-05,
+          "kdf_mean": 5.082284977626321e-06,
+          "total_protect_mean": 8.283671455241606e-05,
+          "total_unprotect_mean": 8.023799922999128e-05,
+          "overhead_bytes": 32
+        },
+        "500": {
+          "encrypt_mean": 0.00014548085683990003,
+          "encrypt_std": 2.9802336664410473e-06,
+          "encrypt_p95": 0.00015033290001156274,
+          "encrypt_p99": 0.00015194258077826816,
+          "decrypt_mean": 0.00014871742886108614,
+          "decrypt_std": 2.8114469681257734e-06,
+          "decrypt_p95": 0.00015302459978556727,
+          "decrypt_p99": 0.0001531777188210981,
+          "kdf_mean": 5.0951426341531e-06,
+          "total_protect_mean": 0.00015145257098733315,
+          "total_unprotect_mean": 0.00014871742886108614,
+          "overhead_bytes": 32
+        }
+      }
+    },
+    "frodokem640+chacha20_poly1305": {
+      "pqc_algorithm": "frodokem640",
+      "symmetric_algorithm": "chacha20_poly1305",
+      "kdf_algorithm": "hkdf_sha256",
+      "resource_multiplier": 2.0,
+      "handshake": {
+        "mean": 0.03942686209993553,
+        "std": 0.02295003911153294,
+        "p95": 0.06952133945014793,
+        "min": 0.020662478000303963,
+        "max": 0.0722228329977952
+      },
+      "per_packet": {
+        "12": {
+          "encrypt_mean": 2.6698570374199856e-06,
+          "encrypt_std": 2.4585856842430567e-06,
+          "encrypt_p95": 6.700800076941955e-06,
+          "encrypt_p99": 8.278559762402435e-06,
+          "decrypt_mean": 6.329285887269569e-06,
+          "decrypt_std": 1.1891959902444584e-06,
+          "decrypt_p95": 8.270101534435523e-06,
+          "decrypt_p99": 9.036422270582987e-06,
+          "kdf_mean": 4.588285394545112e-06,
+          "total_protect_mean": 8.64699956894453e-06,
+          "total_unprotect_mean": 6.329285887269569e-06,
+          "overhead_bytes": 28
+        },
+        "50": {
+          "encrypt_mean": 1.9048571370409003e-06,
+          "encrypt_std": 8.976753941346925e-07,
+          "encrypt_p95": 3.437700070207937e-06,
+          "encrypt_p99": 3.9299395575653755e-06,
+          "decrypt_mean": 5.991857636087973e-06,
+          "decrypt_std": 7.796068656227558e-07,
+          "decrypt_p95": 7.299799835891462e-06,
+          "decrypt_p99": 7.730359866400248e-06,
+          "kdf_mean": 4.5698579924646765e-06,
+          "total_protect_mean": 7.858142323259796e-06,
+          "total_unprotect_mean": 5.991857636087973e-06,
+          "overhead_bytes": 28
+        },
+        "100": {
+          "encrypt_mean": 1.6788560190304582e-06,
+          "encrypt_std": 3.4911930190268063e-07,
+          "encrypt_p95": 2.2650987375527615e-06,
+          "encrypt_p99": 2.455418580211699e-06,
+          "decrypt_mean": 5.852857222115355e-06,
+          "decrypt_std": 6.150669123143631e-07,
+          "decrypt_p95": 6.9028981670271595e-06,
+          "decrypt_p99": 7.235778466565534e-06,
+          "kdf_mean": 3.884999646938273e-06,
+          "total_protect_mean": 6.804571707367099e-06,
+          "total_unprotect_mean": 5.852857222115355e-06,
+          "overhead_bytes": 28
+        },
+        "250": {
+          "encrypt_mean": 2.2611431112246853e-06,
+          "encrypt_std": 5.921535586901207e-07,
+          "encrypt_p95": 3.263299004174768e-06,
+          "encrypt_p99": 3.5774579737335436e-06,
+          "decrypt_mean": 7.174427862212594e-06,
+          "decrypt_std": 6.778566245816976e-07,
+          "decrypt_p95": 8.31910001579672e-06,
+          "decrypt_p99": 8.655820274725556e-06,
+          "kdf_mean": 4.451714110993115e-06,
+          "total_protect_mean": 8.185428928949737e-06,
+          "total_unprotect_mean": 7.174427862212594e-06,
+          "overhead_bytes": 28
+        },
+        "500": {
+          "encrypt_mean": 1.88971431011201e-06,
+          "encrypt_std": 3.358412127652011e-07,
+          "encrypt_p95": 2.463499549776315e-06,
+          "encrypt_p99": 2.6134989457204934e-06,
+          "decrypt_mean": 6.6759998195006375e-06,
+          "decrypt_std": 1.2894183757962999e-06,
+          "decrypt_p95": 8.91439958650153e-06,
+          "decrypt_p99": 9.416479952051304e-06,
+          "kdf_mean": 4.221569854832653e-06,
+          "total_protect_mean": 7.357570991319205e-06,
+          "total_unprotect_mean": 6.6759998195006375e-06,
+          "overhead_bytes": 28
+        }
+      }
+    },
+    "frodokem640+aes128_gcm": {
+      "pqc_algorithm": "frodokem640",
+      "symmetric_algorithm": "aes128_gcm",
+      "kdf_algorithm": "hkdf_sha256",
+      "resource_multiplier": 2.0,
+      "handshake": {
+        "mean": 0.03902911039949686,
+        "std": 0.022565038737388212,
+        "p95": 0.06885442539933137,
+        "min": 0.02064016499934951,
+        "max": 0.07163399799901526
+      },
+      "per_packet": {
+        "12": {
+          "encrypt_mean": 3.05885831559343e-06,
+          "encrypt_std": 3.3762602267628e-06,
+          "encrypt_p95": 8.587100819568142e-06,
+          "encrypt_p99": 1.0759820215753276e-05,
+          "decrypt_mean": 7.292856025742367e-06,
+          "decrypt_std": 1.459883192690981e-06,
+          "decrypt_p95": 9.729298108140935e-06,
+          "decrypt_p99": 1.0597857981338164e-05,
+          "kdf_mean": 5.286857361040477e-06,
+          "total_protect_mean": 1.0089572502433189e-05,
+          "total_unprotect_mean": 7.292856025742367e-06,
+          "overhead_bytes": 28
+        },
+        "50": {
+          "encrypt_mean": 2.0961431021402987e-06,
+          "encrypt_std": 1.0578209758708193e-06,
+          "encrypt_p95": 3.916497371392323e-06,
+          "encrypt_p99": 4.460096970433368e-06,
+          "decrypt_mean": 7.329714987593304e-06,
+          "decrypt_std": 1.0144546908751338e-06,
+          "decrypt_p95": 9.05319975572638e-06,
+          "decrypt_p99": 9.606639359844847e-06,
+          "kdf_mean": 5.361428130916985e-06,
+          "total_protect_mean": 9.341715277904378e-06,
+          "total_unprotect_mean": 7.329714987593304e-06,
+          "overhead_bytes": 28
+        },
+        "100": {
+          "encrypt_mean": 1.7598561368816133e-06,
+          "encrypt_std": 4.978136794382027e-07,
+          "encrypt_p95": 2.6084984710905696e-06,
+          "encrypt_p99": 2.8376981208566573e-06,
+          "decrypt_mean": 7.031000028031745e-06,
+          "decrypt_std": 7.51395487311585e-07,
+          "decrypt_p95": 8.294800136354751e-06,
+          "decrypt_p99": 8.67016009578947e-06,
+          "kdf_mean": 4.724999598693103e-06,
+          "total_protect_mean": 8.35328475139769e-06,
+          "total_unprotect_mean": 7.031000028031745e-06,
+          "overhead_bytes": 28
+        },
+        "250": {
+          "encrypt_mean": 1.949999776635585e-06,
+          "encrypt_std": 5.511259923894362e-07,
+          "encrypt_p95": 2.8679995011771088e-06,
+          "encrypt_p99": 3.1607994606019923e-06,
+          "decrypt_mean": 7.131570912731279e-06,
+          "decrypt_std": 5.553951151932824e-07,
+          "decrypt_p95": 8.071200136328115e-06,
+          "decrypt_p99": 8.370240248041226e-06,
+          "kdf_mean": 4.7298568201118286e-06,
+          "total_protect_mean": 8.380572191007169e-06,
+          "total_unprotect_mean": 7.131570912731279e-06,
+          "overhead_bytes": 28
+        },
+        "500": {
+          "encrypt_mean": 1.868856218477179e-06,
+          "encrypt_std": 5.045636453465931e-07,
+          "encrypt_p95": 2.7343987312633537e-06,
+          "encrypt_p99": 3.0012785282451652e-06,
+          "decrypt_mean": 6.897285077554573e-06,
+          "decrypt_std": 5.472151654245389e-07,
+          "decrypt_p95": 7.820398604962974e-06,
+          "decrypt_p99": 8.1256779958494e-06,
+          "kdf_mean": 4.513285862880626e-06,
+          "total_protect_mean": 8.047857201225789e-06,
+          "total_unprotect_mean": 6.897285077554573e-06,
+          "overhead_bytes": 28
+        }
+      }
+    },
+    "frodokem640+aes256_gcm": {
+      "pqc_algorithm": "frodokem640",
+      "symmetric_algorithm": "aes256_gcm",
+      "kdf_algorithm": "hkdf_sha256",
+      "resource_multiplier": 2.0,
+      "handshake": {
+        "mean": 0.03852612029986631,
+        "std": 0.02183894247627043,
+        "p95": 0.06591754345172376,
+        "min": 0.020635927998228,
+        "max": 0.06605887900150265
+      },
+      "per_packet": {
+        "12": {
+          "encrypt_mean": 2.966285267445658e-06,
+          "encrypt_std": 2.8364889829540394e-06,
+          "encrypt_p95": 7.660698611289257e-06,
+          "encrypt_p99": 9.432138758711514e-06,
+          "decrypt_mean": 7.265571184689179e-06,
+          "decrypt_std": 1.3564525494145445e-06,
+          "decrypt_p95": 9.583499195287001e-06,
+          "decrypt_p99": 1.0309499484719707e-05,
+          "kdf_mean": 5.369429085736296e-06,
+          "total_protect_mean": 1.0083571396535262e-05,
+          "total_unprotect_mean": 7.265571184689179e-06,
+          "overhead_bytes": 28
+        },
+        "50": {
+          "encrypt_mean": 2.0449998763589453e-06,
+          "encrypt_std": 1.012029530986999e-06,
+          "encrypt_p95": 3.7682999391108735e-06,
+          "encrypt_p99": 4.324860055930912e-06,
+          "decrypt_mean": 7.1211429063363795e-06,
+          "decrypt_std": 1.0485098194244062e-06,
+          "decrypt_p95": 8.880399764166213e-06,
+          "decrypt_p99": 9.488079886068588e-06,
+          "kdf_mean": 5.13085667210232e-06,
+          "total_protect_mean": 9.037285053636879e-06,
+          "total_unprotect_mean": 7.1211429063363795e-06,
+          "overhead_bytes": 28
+        },
+        "100": {
+          "encrypt_mean": 1.806857783646722e-06,
+          "encrypt_std": 4.503908672846822e-07,
+          "encrypt_p95": 2.551501529524102e-06,
+          "encrypt_p99": 2.7735014737118032e-06,
+          "decrypt_mean": 7.496570885580565e-06,
+          "decrypt_std": 1.381599728492321e-06,
+          "decrypt_p95": 9.881398727884515e-06,
+          "decrypt_p99": 1.0400278697488829e-05,
+          "kdf_mean": 4.619286171094115e-06,
+          "total_protect_mean": 8.085571607807651e-06,
+          "total_unprotect_mean": 7.496570885580565e-06,
+          "overhead_bytes": 28
+        },
+        "250": {
+          "encrypt_mean": 1.8991418723349592e-06,
+          "encrypt_std": 6.01666380244163e-07,
+          "encrypt_p95": 2.9390990675892673e-06,
+          "encrypt_p99": 3.2206192554440344e-06,
+          "decrypt_mean": 6.876428545053516e-06,
+          "decrypt_std": 5.112541837830574e-07,
+          "decrypt_p95": 7.751500015729106e-06,
+          "decrypt_p99": 8.011900426936336e-06,
+          "kdf_mean": 4.555858010592471e-06,
+          "total_protect_mean": 8.090427789803861e-06,
+          "total_unprotect_mean": 6.876428545053516e-06,
+          "overhead_bytes": 28
+        },
+        "500": {
+          "encrypt_mean": 1.926000030445201e-06,
+          "encrypt_std": 5.165907993365828e-07,
+          "encrypt_p95": 2.81950196949765e-06,
+          "encrypt_p99": 3.0583023908548053e-06,
+          "decrypt_mean": 6.953857726849881e-06,
+          "decrypt_std": 5.110083169210248e-07,
+          "decrypt_p95": 7.806800203979946e-06,
+          "decrypt_p99": 8.107760295388288e-06,
+          "kdf_mean": 4.5488564605225946e-06,
+          "total_protect_mean": 8.079429660158763e-06,
+          "total_unprotect_mean": 6.953857726849881e-06,
+          "overhead_bytes": 28
+        }
+      }
+    },
+    "frodokem640+ascon128": {
+      "pqc_algorithm": "frodokem640",
+      "symmetric_algorithm": "ascon128",
+      "kdf_algorithm": "hkdf_sha256",
+      "resource_multiplier": 2.0,
+      "handshake": {
+        "mean": 0.0386466673004179,
+        "std": 0.022034944206418265,
+        "p95": 0.06686889640059235,
+        "min": 0.02064261299892678,
+        "max": 0.06750499299960211
+      },
+      "per_packet": {
+        "12": {
+          "encrypt_mean": 1.0316429584885814e-05,
+          "encrypt_std": 6.589304748900841e-06,
+          "encrypt_p95": 2.1150401516933914e-05,
+          "encrypt_p99": 2.53508814057568e-05,
+          "decrypt_mean": 1.2548285407579637e-05,
+          "decrypt_std": 1.7004237722173915e-06,
+          "decrypt_p95": 1.5365999206551348e-05,
+          "decrypt_p99": 1.6345198455383068e-05,
+          "kdf_mean": 5.227428378670343e-06,
+          "total_protect_mean": 1.6425998702678563e-05,
+          "total_unprotect_mean": 1.2548285407579637e-05,
+          "overhead_bytes": 32
+        },
+        "50": {
+          "encrypt_mean": 2.012457064535868e-05,
+          "encrypt_std": 5.084054114400655e-06,
+          "encrypt_p95": 2.8939398544025603e-05,
+          "encrypt_p99": 3.0336678391904567e-05,
+          "decrypt_mean": 2.235185820609331e-05,
+          "decrypt_std": 1.5133308209501048e-06,
+          "decrypt_p95": 2.4763701367191972e-05,
+          "decrypt_p99": 2.4809541646391153e-05,
+          "kdf_mean": 5.3280003027923935e-06,
+          "total_protect_mean": 2.6404142512806823e-05,
+          "total_unprotect_mean": 2.235185820609331e-05,
+          "overhead_bytes": 32
+        },
+        "100": {
+          "encrypt_mean": 3.0174143051096636e-05,
+          "encrypt_std": 1.5484330562903626e-06,
+          "encrypt_p95": 3.2680999356671234e-05,
+          "encrypt_p99": 3.3700999265420246e-05,
+          "decrypt_mean": 3.4417999683812794e-05,
+          "decrypt_std": 1.3515738637076637e-06,
+          "decrypt_p95": 3.6707499384647234e-05,
+          "decrypt_p99": 3.7056699948152524e-05,
+          "kdf_mean": 4.582571688972946e-06,
+          "total_protect_mean": 3.558857185583163e-05,
+          "total_unprotect_mean": 3.4417999683812794e-05,
+          "overhead_bytes": 32
+        },
+        "250": {
+          "encrypt_mean": 6.866185711779898e-05,
+          "encrypt_std": 1.8427738658968028e-06,
+          "encrypt_p95": 7.166659888753202e-05,
+          "encrypt_p99": 7.187971837993245e-05,
+          "decrypt_mean": 7.149428607330524e-05,
+          "decrypt_std": 7.096438321594408e-07,
+          "decrypt_p95": 7.234100085042882e-05,
+          "decrypt_p99": 7.234820142912213e-05,
+          "kdf_mean": 4.679429236732956e-06,
+          "total_protect_mean": 7.417757089050221e-05,
+          "total_unprotect_mean": 7.149428607330524e-05,
+          "overhead_bytes": 32
+        },
+        "500": {
+          "encrypt_mean": 0.00014061100072077743,
+          "encrypt_std": 5.9583922847014805e-06,
+          "encrypt_p95": 0.00014684929956274573,
+          "encrypt_p99": 0.00014714665892824995,
+          "decrypt_mean": 0.00014421628553204106,
+          "decrypt_std": 7.018370348574693e-06,
+          "decrypt_p95": 0.0001531437002995517,
+          "decrypt_p99": 0.00015432474014232867,
+          "kdf_mean": 4.763285687658936e-06,
+          "total_protect_mean": 0.00014629228566523774,
+          "total_unprotect_mean": 0.00014421628553204106,
+          "overhead_bytes": 32
+        }
+      }
+    }
+  },
+  "attacks": {
+    "kyber768+chacha20_poly1305": {
+      "total_attacks": 8,
+      "attacks_blocked": 7,
+      "attacks_detected": 7,
+      "block_rate": 0.875,
+      "detection_rate": 0.875,
+      "total_data_leaked": 210,
+      "results": [
+        {
+          "type": "Eavesdropping",
+          "success": false,
+          "detected": true,
+          "data_leaked": 210
+        },
+        {
+          "type": "Man-in-the-Middle",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Replay Attack",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Command Injection",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Session Hijacking",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Downgrade Attack",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Quantum Attack (Shor's/Grover's)",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Insider Threat",
+          "success": true,
+          "detected": false,
+          "data_leaked": 0
+        }
+      ]
+    },
+    "kyber768+aes256_gcm": {
+      "total_attacks": 8,
+      "attacks_blocked": 7,
+      "attacks_detected": 7,
+      "block_rate": 0.875,
+      "detection_rate": 0.875,
+      "total_data_leaked": 210,
+      "results": [
+        {
+          "type": "Eavesdropping",
+          "success": false,
+          "detected": true,
+          "data_leaked": 210
+        },
+        {
+          "type": "Man-in-the-Middle",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Replay Attack",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Command Injection",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Session Hijacking",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Downgrade Attack",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Quantum Attack (Shor's/Grover's)",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Insider Threat",
+          "success": true,
+          "detected": false,
+          "data_leaked": 0
+        }
+      ]
+    },
+    "kyber1024+chacha20_poly1305": {
+      "total_attacks": 8,
+      "attacks_blocked": 7,
+      "attacks_detected": 7,
+      "block_rate": 0.875,
+      "detection_rate": 0.875,
+      "total_data_leaked": 210,
+      "results": [
+        {
+          "type": "Eavesdropping",
+          "success": false,
+          "detected": true,
+          "data_leaked": 210
+        },
+        {
+          "type": "Man-in-the-Middle",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Replay Attack",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Command Injection",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Session Hijacking",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Downgrade Attack",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Quantum Attack (Shor's/Grover's)",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Insider Threat",
+          "success": true,
+          "detected": false,
+          "data_leaked": 0
+        }
+      ]
+    },
+    "kyber1024+aes256_gcm": {
+      "total_attacks": 8,
+      "attacks_blocked": 7,
+      "attacks_detected": 7,
+      "block_rate": 0.875,
+      "detection_rate": 0.875,
+      "total_data_leaked": 210,
+      "results": [
+        {
+          "type": "Eavesdropping",
+          "success": false,
+          "detected": true,
+          "data_leaked": 210
+        },
+        {
+          "type": "Man-in-the-Middle",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Replay Attack",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Command Injection",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Session Hijacking",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Downgrade Attack",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Quantum Attack (Shor's/Grover's)",
+          "success": false,
+          "detected": true,
+          "data_leaked": 0
+        },
+        {
+          "type": "Insider Threat",
+          "success": true,
+          "detected": false,
+          "data_leaked": 0
+        }
+      ]
+    }
+  },
+  "determinism": {
+    "kyber512+chacha20_poly1305": {
+      "mean_ms": 0.006864,
+      "std_ms": 0.000498,
+      "p95_ms": 0.007109,
+      "p99_ms": 0.008099,
+      "min_ms": 0.006512,
+      "max_ms": 0.011448,
+      "cov": 0.07255,
+      "jitter_ms": 0.004936,
+      "wcet_headroom": 1.1798,
+      "budget_compliance": {
+        "50ms": {
+          "crypto_budget_pct": 0.0137,
+          "passes": true
+        },
+        "100ms": {
+          "crypto_budget_pct": 0.0069,
+          "passes": true
+        },
+        "500ms": {
+          "crypto_budget_pct": 0.0014,
+          "passes": true
+        },
+        "1000ms": {
+          "crypto_budget_pct": 0.0007,
+          "passes": true
+        },
+        "5000ms": {
+          "crypto_budget_pct": 0.0001,
+          "passes": true
+        }
+      },
+      "latency_histogram": {
+        "bins": [
+          0.006512,
+          0.006759,
+          0.007006,
+          0.007252,
+          0.007499,
+          0.007746,
+          0.007993,
+          0.00824,
+          0.008486,
+          0.008733,
+          0.00898,
+          0.009227,
+          0.009474,
+          0.00972,
+          0.009967,
+          0.010214,
+          0.010461,
+          0.010708,
+          0.010954,
+          0.011201,
+          0.011448
+        ],
+        "counts": [
+          35,
+          54,
+          8,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    "kyber512+aes128_gcm": {
+      "mean_ms": 0.007032,
+      "std_ms": 0.001312,
+      "p95_ms": 0.007292,
+      "p99_ms": 0.015032,
+      "min_ms": 0.006567,
+      "max_ms": 0.016486,
+      "cov": 0.186626,
+      "jitter_ms": 0.009919,
+      "wcet_headroom": 2.1375,
+      "budget_compliance": {
+        "50ms": {
+          "crypto_budget_pct": 0.0141,
+          "passes": true
+        },
+        "100ms": {
+          "crypto_budget_pct": 0.007,
+          "passes": true
+        },
+        "500ms": {
+          "crypto_budget_pct": 0.0014,
+          "passes": true
+        },
+        "1000ms": {
+          "crypto_budget_pct": 0.0007,
+          "passes": true
+        },
+        "5000ms": {
+          "crypto_budget_pct": 0.0001,
+          "passes": true
+        }
+      },
+      "latency_histogram": {
+        "bins": [
+          0.006567,
+          0.007063,
+          0.007559,
+          0.008055,
+          0.008551,
+          0.009047,
+          0.009543,
+          0.010039,
+          0.010535,
+          0.011031,
+          0.011526,
+          0.012022,
+          0.012518,
+          0.013014,
+          0.01351,
+          0.014006,
+          0.014502,
+          0.014998,
+          0.015494,
+          0.01599,
+          0.016486
+        ],
+        "counts": [
+          88,
+          8,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    "kyber512+aes256_gcm": {
+      "mean_ms": 0.006935,
+      "std_ms": 0.000593,
+      "p95_ms": 0.007124,
+      "p99_ms": 0.010036,
+      "min_ms": 0.006568,
+      "max_ms": 0.011461,
+      "cov": 0.085465,
+      "jitter_ms": 0.004893,
+      "wcet_headroom": 1.4473,
+      "budget_compliance": {
+        "50ms": {
+          "crypto_budget_pct": 0.0139,
+          "passes": true
+        },
+        "100ms": {
+          "crypto_budget_pct": 0.0069,
+          "passes": true
+        },
+        "500ms": {
+          "crypto_budget_pct": 0.0014,
+          "passes": true
+        },
+        "1000ms": {
+          "crypto_budget_pct": 0.0007,
+          "passes": true
+        },
+        "5000ms": {
+          "crypto_budget_pct": 0.0001,
+          "passes": true
+        }
+      },
+      "latency_histogram": {
+        "bins": [
+          0.006568,
+          0.006813,
+          0.007057,
+          0.007302,
+          0.007547,
+          0.007791,
+          0.008036,
+          0.008281,
+          0.008525,
+          0.00877,
+          0.009014,
+          0.009259,
+          0.009504,
+          0.009748,
+          0.009993,
+          0.010238,
+          0.010482,
+          0.010727,
+          0.010972,
+          0.011216,
+          0.011461
+        ],
+        "counts": [
+          49,
+          40,
+          7,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    "kyber512+ascon128": {
+      "mean_ms": 0.037483,
+      "std_ms": 0.00182,
+      "p95_ms": 0.038355,
+      "p99_ms": 0.041227,
+      "min_ms": 0.035687,
+      "max_ms": 0.053239,
+      "cov": 0.048566,
+      "jitter_ms": 0.017552,
+      "wcet_headroom": 1.0999,
+      "budget_compliance": {
+        "50ms": {
+          "crypto_budget_pct": 0.075,
+          "passes": true
+        },
+        "100ms": {
+          "crypto_budget_pct": 0.0375,
+          "passes": true
+        },
+        "500ms": {
+          "crypto_budget_pct": 0.0075,
+          "passes": true
+        },
+        "1000ms": {
+          "crypto_budget_pct": 0.0037,
+          "passes": true
+        },
+        "5000ms": {
+          "crypto_budget_pct": 0.0007,
+          "passes": true
+        }
+      },
+      "latency_histogram": {
+        "bins": [
+          0.035687,
+          0.036565,
+          0.037442,
+          0.03832,
+          0.039197,
+          0.040075,
+          0.040953,
+          0.04183,
+          0.042708,
+          0.043585,
+          0.044463,
+          0.045341,
+          0.046218,
+          0.047096,
+          0.047973,
+          0.048851,
+          0.049729,
+          0.050606,
+          0.051484,
+          0.052361,
+          0.053239
+        ],
+        "counts": [
+          23,
+          27,
+          44,
+          3,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    "kyber768+chacha20_poly1305": {
+      "mean_ms": 0.007462,
+      "std_ms": 0.001591,
+      "p95_ms": 0.01074,
+      "p99_ms": 0.015148,
+      "min_ms": 0.006715,
+      "max_ms": 0.015664,
+      "cov": 0.21316,
+      "jitter_ms": 0.008949,
+      "wcet_headroom": 2.0299,
+      "budget_compliance": {
+        "50ms": {
+          "crypto_budget_pct": 0.0149,
+          "passes": true
+        },
+        "100ms": {
+          "crypto_budget_pct": 0.0075,
+          "passes": true
+        },
+        "500ms": {
+          "crypto_budget_pct": 0.0015,
+          "passes": true
+        },
+        "1000ms": {
+          "crypto_budget_pct": 0.0007,
+          "passes": true
+        },
+        "5000ms": {
+          "crypto_budget_pct": 0.0001,
+          "passes": true
+        }
+      },
+      "latency_histogram": {
+        "bins": [
+          0.006715,
+          0.007162,
+          0.00761,
+          0.008057,
+          0.008505,
+          0.008952,
+          0.0094,
+          0.009847,
+          0.010295,
+          0.010742,
+          0.011189,
+          0.011637,
+          0.012084,
+          0.012532,
+          0.012979,
+          0.013427,
+          0.013874,
+          0.014322,
+          0.014769,
+          0.015217,
+          0.015664
+        ],
+        "counts": [
+          80,
+          9,
+          1,
+          1,
+          0,
+          0,
+          0,
+          2,
+          2,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    },
+    "kyber768+aes128_gcm": {
+      "mean_ms": 0.007075,
+      "std_ms": 0.001126,
+      "p95_ms": 0.007405,
+      "p99_ms": 0.011031,
+      "min_ms": 0.006619,
+      "max_ms": 0.017223,
+      "cov": 0.159122,
+      "jitter_ms": 0.010604,
+      "wcet_headroom": 1.5591,
+      "budget_compliance": {
+        "50ms": {
+          "crypto_budget_pct": 0.0141,
+          "passes": true
+        },
+        "100ms": {
+          "crypto_budget_pct": 0.0071,
+          "passes": true
+        },
+        "500ms": {
+          "crypto_budget_pct": 0.0014,
+          "passes": true
+        },
+        "1000ms": {
+          "crypto_budget_pct": 0.0007,
+          "passes": true
+        },
+        "5000ms": {
+          "crypto_budget_pct": 0.0001,
+          "passes": true
+        }
+      },
+      "latency_histogram": {
+        "bins": [
+          0.006619,
+          0.007149,
+          0.007679,
+          0.00821,
+          0.00874,
+          0.00927,
+          0.0098,
+          0.01033,
+          0.010861,
+          0.011391,
+          0.011921,
+          0.012451,
+          0.012981,
+          0.013512,
+          0.014042,
+          0.014572,
+          0.015102,
+          0.015632,
+          0.016163,
+          0.016693,
+          0.017223
+        ],
+        "counts": [
+          90,
+          7,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    "kyber768+aes256_gcm": {
+      "mean_ms": 0.007036,
+      "std_ms": 0.000612,
+      "p95_ms": 0.007253,
+      "p99_ms": 0.010023,
+      "min_ms": 0.00669,
+      "max_ms": 0.012022,
+      "cov": 0.086937,
+      "jitter_ms": 0.005332,
+      "wcet_headroom": 1.4246,
+      "budget_compliance": {
+        "50ms": {
+          "crypto_budget_pct": 0.0141,
+          "passes": true
+        },
+        "100ms": {
+          "crypto_budget_pct": 0.007,
+          "passes": true
+        },
+        "500ms": {
+          "crypto_budget_pct": 0.0014,
+          "passes": true
+        },
+        "1000ms": {
+          "crypto_budget_pct": 0.0007,
+          "passes": true
+        },
+        "5000ms": {
+          "crypto_budget_pct": 0.0001,
+          "passes": true
+        }
+      },
+      "latency_histogram": {
+        "bins": [
+          0.00669,
+          0.006957,
+          0.007223,
+          0.00749,
+          0.007756,
+          0.008023,
+          0.00829,
+          0.008556,
+          0.008823,
+          0.009089,
+          0.009356,
+          0.009623,
+          0.009889,
+          0.010156,
+          0.010422,
+          0.010689,
+          0.010956,
+          0.011222,
+          0.011489,
+          0.011755,
+          0.012022
+        ],
+        "counts": [
+          56,
+          37,
+          4,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    "kyber768+ascon128": {
+      "mean_ms": 0.040532,
+      "std_ms": 0.004083,
+      "p95_ms": 0.046519,
+      "p99_ms": 0.059461,
+      "min_ms": 0.036016,
+      "max_ms": 0.061663,
+      "cov": 0.100733,
+      "jitter_ms": 0.025647,
+      "wcet_headroom": 1.467,
+      "budget_compliance": {
+        "50ms": {
+          "crypto_budget_pct": 0.0811,
+          "passes": true
+        },
+        "100ms": {
+          "crypto_budget_pct": 0.0405,
+          "passes": true
+        },
+        "500ms": {
+          "crypto_budget_pct": 0.0081,
+          "passes": true
+        },
+        "1000ms": {
+          "crypto_budget_pct": 0.0041,
+          "passes": true
+        },
+        "5000ms": {
+          "crypto_budget_pct": 0.0008,
+          "passes": true
+        }
+      },
+      "latency_histogram": {
+        "bins": [
+          0.036016,
+          0.037298,
+          0.038581,
+          0.039863,
+          0.041145,
+          0.042428,
+          0.04371,
+          0.044992,
+          0.046275,
+          0.047557,
+          0.048839,
+          0.050122,
+          0.051404,
+          0.052687,
+          0.053969,
+          0.055251,
+          0.056534,
+          0.057816,
+          0.059098,
+          0.060381,
+          0.061663
+        ],
+        "counts": [
+          16,
+          12,
+          23,
+          23,
+          14,
+          1,
+          2,
+          3,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      }
+    },
+    "kyber1024+chacha20_poly1305": {
+      "mean_ms": 0.007522,
+      "std_ms": 0.001323,
+      "p95_ms": 0.00769,
+      "p99_ms": 0.011562,
+      "min_ms": 0.007067,
+      "max_ms": 0.019836,
+      "cov": 0.175879,
+      "jitter_ms": 0.012769,
+      "wcet_headroom": 1.5371,
+      "budget_compliance": {
+        "50ms": {
+          "crypto_budget_pct": 0.015,
+          "passes": true
+        },
+        "100ms": {
+          "crypto_budget_pct": 0.0075,
+          "passes": true
+        },
+        "500ms": {
+          "crypto_budget_pct": 0.0015,
+          "passes": true
+        },
+        "1000ms": {
+          "crypto_budget_pct": 0.0008,
+          "passes": true
+        },
+        "5000ms": {
+          "crypto_budget_pct": 0.0002,
+          "passes": true
+        }
+      },
+      "latency_histogram": {
+        "bins": [
+          0.007067,
+          0.007705,
+          0.008344,
+          0.008982,
+          0.009621,
+          0.010259,
+          0.010898,
+          0.011536,
+          0.012175,
+          0.012813,
+          0.013451,
+          0.01409,
+          0.014728,
+          0.015367,
+          0.016005,
+          0.016644,
+          0.017282,
+          0.017921,
+          0.018559,
+          0.019198,
+          0.019836
+        ],
+        "counts": [
+          95,
+          2,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    "kyber1024+aes128_gcm": {
+      "mean_ms": 0.006924,
+      "std_ms": 0.001712,
+      "p95_ms": 0.00701,
+      "p99_ms": 0.009735,
+      "min_ms": 0.006412,
+      "max_ms": 0.023519,
+      "cov": 0.247217,
+      "jitter_ms": 0.017107,
+      "wcet_headroom": 1.406,
+      "budget_compliance": {
+        "50ms": {
+          "crypto_budget_pct": 0.0138,
+          "passes": true
+        },
+        "100ms": {
+          "crypto_budget_pct": 0.0069,
+          "passes": true
+        },
+        "500ms": {
+          "crypto_budget_pct": 0.0014,
+          "passes": true
+        },
+        "1000ms": {
+          "crypto_budget_pct": 0.0007,
+          "passes": true
+        },
+        "5000ms": {
+          "crypto_budget_pct": 0.0001,
+          "passes": true
+        }
+      },
+      "latency_histogram": {
+        "bins": [
+          0.006412,
+          0.007267,
+          0.008123,
+          0.008978,
+          0.009833,
+          0.010689,
+          0.011544,
+          0.012399,
+          0.013255,
+          0.01411,
+          0.014965,
+          0.015821,
+          0.016676,
+          0.017532,
+          0.018387,
+          0.019242,
+          0.020098,
+          0.020953,
+          0.021808,
+          0.022664,
+          0.023519
+        ],
+        "counts": [
+          96,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    "kyber1024+aes256_gcm": {
+      "mean_ms": 0.006892,
+      "std_ms": 0.000845,
+      "p95_ms": 0.007264,
+      "p99_ms": 0.008259,
+      "min_ms": 0.006369,
+      "max_ms": 0.014799,
+      "cov": 0.122608,
+      "jitter_ms": 0.00843,
+      "wcet_headroom": 1.1983,
+      "budget_compliance": {
+        "50ms": {
+          "crypto_budget_pct": 0.0138,
+          "passes": true
+        },
+        "100ms": {
+          "crypto_budget_pct": 0.0069,
+          "passes": true
+        },
+        "500ms": {
+          "crypto_budget_pct": 0.0014,
+          "passes": true
+        },
+        "1000ms": {
+          "crypto_budget_pct": 0.0007,
+          "passes": true
+        },
+        "5000ms": {
+          "crypto_budget_pct": 0.0001,
+          "passes": true
+        }
+      },
+      "latency_histogram": {
+        "bins": [
+          0.006369,
+          0.00679,
+          0.007212,
+          0.007633,
+          0.008055,
+          0.008476,
+          0.008898,
+          0.009319,
+          0.009741,
+          0.010162,
+          0.010584,
+          0.011005,
+          0.011427,
+          0.011848,
+          0.01227,
+          0.012691,
+          0.013113,
+          0.013534,
+          0.013956,
+          0.014377,
+          0.014799
+        ],
+        "counts": [
+          46,
+          47,
+          4,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    "kyber1024+ascon128": {
+      "mean_ms": 0.03717,
+      "std_ms": 0.002089,
+      "p95_ms": 0.038508,
+      "p99_ms": 0.045377,
+      "min_ms": 0.035062,
+      "max_ms": 0.052832,
+      "cov": 0.0562,
+      "jitter_ms": 0.01777,
+      "wcet_headroom": 1.2208,
+      "budget_compliance": {
+        "50ms": {
+          "crypto_budget_pct": 0.0743,
+          "passes": true
+        },
+        "100ms": {
+          "crypto_budget_pct": 0.0372,
+          "passes": true
+        },
+        "500ms": {
+          "crypto_budget_pct": 0.0074,
+          "passes": true
+        },
+        "1000ms": {
+          "crypto_budget_pct": 0.0037,
+          "passes": true
+        },
+        "5000ms": {
+          "crypto_budget_pct": 0.0007,
+          "passes": true
+        }
+      },
+      "latency_histogram": {
+        "bins": [
+          0.035062,
+          0.03595,
+          0.036839,
+          0.037727,
+          0.038616,
+          0.039504,
+          0.040393,
+          0.041282,
+          0.04217,
+          0.043059,
+          0.043947,
+          0.044836,
+          0.045724,
+          0.046613,
+          0.047501,
+          0.04839,
+          0.049278,
+          0.050167,
+          0.051055,
+          0.051944,
+          0.052832
+        ],
+        "counts": [
+          22,
+          34,
+          10,
+          30,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    "lightsaber+chacha20_poly1305": {
+      "mean_ms": 0.00719,
+      "std_ms": 0.000888,
+      "p95_ms": 0.007342,
+      "p99_ms": 0.011142,
+      "min_ms": 0.006785,
+      "max_ms": 0.014794,
+      "cov": 0.123446,
+      "jitter_ms": 0.008009,
+      "wcet_headroom": 1.5495,
+      "budget_compliance": {
+        "50ms": {
+          "crypto_budget_pct": 0.0144,
+          "passes": true
+        },
+        "100ms": {
+          "crypto_budget_pct": 0.0072,
+          "passes": true
+        },
+        "500ms": {
+          "crypto_budget_pct": 0.0014,
+          "passes": true
+        },
+        "1000ms": {
+          "crypto_budget_pct": 0.0007,
+          "passes": true
+        },
+        "5000ms": {
+          "crypto_budget_pct": 0.0001,
+          "passes": true
+        }
+      },
+      "latency_histogram": {
+        "bins": [
+          0.006785,
+          0.007185,
+          0.007586,
+          0.007986,
+          0.008387,
+          0.008787,
+          0.009188,
+          0.009588,
+          0.009989,
+          0.010389,
+          0.010789,
+          0.01119,
+          0.01159,
+          0.011991,
+          0.012391,
+          0.012792,
+          0.013192,
+          0.013593,
+          0.013993,
+          0.014394,
+          0.014794
+        ],
+        "counts": [
+          79,
+          18,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    "lightsaber+aes128_gcm": {
+      "mean_ms": 0.007135,
+      "std_ms": 0.000672,
+      "p95_ms": 0.007433,
+      "p99_ms": 0.009391,
+      "min_ms": 0.00673,
+      "max_ms": 0.012896,
+      "cov": 0.094121,
+      "jitter_ms": 0.006166,
+      "wcet_headroom": 1.3163,
+      "budget_compliance": {
+        "50ms": {
+          "crypto_budget_pct": 0.0143,
+          "passes": true
+        },
+        "100ms": {
+          "crypto_budget_pct": 0.0071,
+          "passes": true
+        },
+        "500ms": {
+          "crypto_budget_pct": 0.0014,
+          "passes": true
+        },
+        "1000ms": {
+          "crypto_budget_pct": 0.0007,
+          "passes": true
+        },
+        "5000ms": {
+          "crypto_budget_pct": 0.0001,
+          "passes": true
+        }
+      },
+      "latency_histogram": {
+        "bins": [
+          0.00673,
+          0.007038,
+          0.007347,
+          0.007655,
+          0.007963,
+          0.008271,
+          0.00858,
+          0.008888,
+          0.009196,
+          0.009505,
+          0.009813,
+          0.010121,
+          0.01043,
+          0.010738,
+          0.011046,
+          0.011355,
+          0.011663,
+          0.011971,
+          0.012279,
+          0.012588,
+          0.012896
+        ],
+        "counts": [
+          58,
+          33,
+          4,
+          2,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    "lightsaber+aes256_gcm": {
+      "mean_ms": 0.007613,
+      "std_ms": 0.001605,
+      "p95_ms": 0.011747,
+      "p99_ms": 0.012055,
+      "min_ms": 0.006639,
+      "max_ms": 0.012313,
+      "cov": 0.21088,
+      "jitter_ms": 0.005674,
+      "wcet_headroom": 1.5834,
+      "budget_compliance": {
+        "50ms": {
+          "crypto_budget_pct": 0.0152,
+          "passes": true
+        },
+        "100ms": {
+          "crypto_budget_pct": 0.0076,
+          "passes": true
+        },
+        "500ms": {
+          "crypto_budget_pct": 0.0015,
+          "passes": true
+        },
+        "1000ms": {
+          "crypto_budget_pct": 0.0008,
+          "passes": true
+        },
+        "5000ms": {
+          "crypto_budget_pct": 0.0002,
+          "passes": true
+        }
+      },
+      "latency_histogram": {
+        "bins": [
+          0.006639,
+          0.006923,
+          0.007206,
+          0.00749,
+          0.007774,
+          0.008057,
+          0.008341,
+          0.008625,
+          0.008909,
+          0.009192,
+          0.009476,
+          0.00976,
+          0.010043,
+          0.010327,
+          0.010611,
+          0.010895,
+          0.011178,
+          0.011462,
+          0.011746,
+          0.012029,
+          0.012313
+        ],
+        "counts": [
+          42,
+          33,
+          9,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          2,
+          2,
+          3,
+          3,
+          2
+        ]
+      }
+    },
+    "lightsaber+ascon128": {
+      "mean_ms": 0.041345,
+      "std_ms": 0.012668,
+      "p95_ms": 0.050644,
+      "p99_ms": 0.061187,
+      "min_ms": 0.036379,
+      "max_ms": 0.161478,
+      "cov": 0.306398,
+      "jitter_ms": 0.125099,
+      "wcet_headroom": 1.4799,
+      "budget_compliance": {
+        "50ms": {
+          "crypto_budget_pct": 0.0827,
+          "passes": true
+        },
+        "100ms": {
+          "crypto_budget_pct": 0.0413,
+          "passes": true
+        },
+        "500ms": {
+          "crypto_budget_pct": 0.0083,
+          "passes": true
+        },
+        "1000ms": {
+          "crypto_budget_pct": 0.0041,
+          "passes": true
+        },
+        "5000ms": {
+          "crypto_budget_pct": 0.0008,
+          "passes": true
+        }
+      },
+      "latency_histogram": {
+        "bins": [
+          0.036379,
+          0.042634,
+          0.048889,
+          0.055144,
+          0.061399,
+          0.067654,
+          0.073909,
+          0.080164,
+          0.086419,
+          0.092674,
+          0.098928,
+          0.105183,
+          0.111438,
+          0.117693,
+          0.123948,
+          0.130203,
+          0.136458,
+          0.142713,
+          0.148968,
+          0.155223,
+          0.161478
+        ],
+        "counts": [
+          91,
+          3,
+          3,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    "saber+chacha20_poly1305": {
+      "mean_ms": 0.007652,
+      "std_ms": 0.00111,
+      "p95_ms": 0.007835,
+      "p99_ms": 0.010021,
+      "min_ms": 0.007255,
+      "max_ms": 0.018086,
+      "cov": 0.145,
+      "jitter_ms": 0.010831,
+      "wcet_headroom": 1.3096,
+      "budget_compliance": {
+        "50ms": {
+          "crypto_budget_pct": 0.0153,
+          "passes": true
+        },
+        "100ms": {
+          "crypto_budget_pct": 0.0077,
+          "passes": true
+        },
+        "500ms": {
+          "crypto_budget_pct": 0.0015,
+          "passes": true
+        },
+        "1000ms": {
+          "crypto_budget_pct": 0.0008,
+          "passes": true
+        },
+        "5000ms": {
+          "crypto_budget_pct": 0.0002,
+          "passes": true
+        }
+      },
+      "latency_histogram": {
+        "bins": [
+          0.007255,
+          0.007797,
+          0.008338,
+          0.00888,
+          0.009421,
+          0.009963,
+          0.010504,
+          0.011046,
+          0.011587,
+          0.012129,
+          0.01267,
+          0.013212,
+          0.013754,
+          0.014295,
+          0.014837,
+          0.015378,
+          0.01592,
+          0.016461,
+          0.017003,
+          0.017544,
+          0.018086
+        ],
+        "counts": [
+          94,
+          3,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    "saber+aes128_gcm": {
+      "mean_ms": 0.007416,
+      "std_ms": 0.000788,
+      "p95_ms": 0.00784,
+      "p99_ms": 0.010449,
+      "min_ms": 0.006933,
+      "max_ms": 0.014262,
+      "cov": 0.106208,
+      "jitter_ms": 0.007329,
+      "wcet_headroom": 1.409,
+      "budget_compliance": {
+        "50ms": {
+          "crypto_budget_pct": 0.0148,
+          "passes": true
+        },
+        "100ms": {
+          "crypto_budget_pct": 0.0074,
+          "passes": true
+        },
+        "500ms": {
+          "crypto_budget_pct": 0.0015,
+          "passes": true
+        },
+        "1000ms": {
+          "crypto_budget_pct": 0.0007,
+          "passes": true
+        },
+        "5000ms": {
+          "crypto_budget_pct": 0.0001,
+          "passes": true
+        }
+      },
+      "latency_histogram": {
+        "bins": [
+          0.006933,
+          0.007299,
+          0.007666,
+          0.008032,
+          0.008399,
+          0.008765,
+          0.009132,
+          0.009498,
+          0.009865,
+          0.010231,
+          0.010597,
+          0.010964,
+          0.01133,
+          0.011697,
+          0.012063,
+          0.01243,
+          0.012796,
+          0.013163,
+          0.013529,
+          0.013896,
+          0.014262
+        ],
+        "counts": [
+          52,
+          40,
+          5,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    "saber+aes256_gcm": {
+      "mean_ms": 0.007369,
+      "std_ms": 0.000971,
+      "p95_ms": 0.007592,
+      "p99_ms": 0.012002,
+      "min_ms": 0.006868,
+      "max_ms": 0.015498,
+      "cov": 0.131797,
+      "jitter_ms": 0.00863,
+      "wcet_headroom": 1.6289,
+      "budget_compliance": {
+        "50ms": {
+          "crypto_budget_pct": 0.0147,
+          "passes": true
+        },
+        "100ms": {
+          "crypto_budget_pct": 0.0074,
+          "passes": true
+        },
+        "500ms": {
+          "crypto_budget_pct": 0.0015,
+          "passes": true
+        },
+        "1000ms": {
+          "crypto_budget_pct": 0.0007,
+          "passes": true
+        },
+        "5000ms": {
+          "crypto_budget_pct": 0.0001,
+          "passes": true
+        }
+      },
+      "latency_histogram": {
+        "bins": [
+          0.006868,
+          0.007299,
+          0.007731,
+          0.008162,
+          0.008594,
+          0.009025,
+          0.009457,
+          0.009888,
+          0.01032,
+          0.010751,
+          0.011183,
+          0.011614,
+          0.012046,
+          0.012477,
+          0.012909,
+          0.013341,
+          0.013772,
+          0.014204,
+          0.014635,
+          0.015067,
+          0.015498
+        ],
+        "counts": [
+          74,
+          22,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    "saber+ascon128": {
+      "mean_ms": 0.052303,
+      "std_ms": 0.027608,
+      "p95_ms": 0.076661,
+      "p99_ms": 0.087666,
+      "min_ms": 0.037843,
+      "max_ms": 0.279591,
+      "cov": 0.527845,
+      "jitter_ms": 0.241748,
+      "wcet_headroom": 1.6761,
+      "budget_compliance": {
+        "50ms": {
+          "crypto_budget_pct": 0.1046,
+          "passes": true
+        },
+        "100ms": {
+          "crypto_budget_pct": 0.0523,
+          "passes": true
+        },
+        "500ms": {
+          "crypto_budget_pct": 0.0105,
+          "passes": true
+        },
+        "1000ms": {
+          "crypto_budget_pct": 0.0052,
+          "passes": true
+        },
+        "5000ms": {
+          "crypto_budget_pct": 0.001,
+          "passes": true
+        }
+      },
+      "latency_histogram": {
+        "bins": [
+          0.037843,
+          0.04993,
+          0.062018,
+          0.074105,
+          0.086193,
+          0.09828,
+          0.110367,
+          0.122455,
+          0.134542,
+          0.14663,
+          0.158717,
+          0.170804,
+          0.182892,
+          0.194979,
+          0.207067,
+          0.219154,
+          0.231241,
+          0.243329,
+          0.255416,
+          0.267504,
+          0.279591
+        ],
+        "counts": [
+          65,
+          5,
+          23,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    }
+  }
+}

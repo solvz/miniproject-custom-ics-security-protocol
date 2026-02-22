@@ -1,0 +1,336 @@
+# ICS Hybrid Cryptographic Framework - Docker Testbed
+# Each service simulates a different ICS device tier with real resource constraints
+
+services:
+  # === LOW-RESOURCE DEVICES (Legacy sensors/actuators) ===
+  # Simulates: 32 KB RAM, 50-100 MHz CPU
+  device-sensor-low:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: ics-sensor-low
+    deploy:
+      resources:
+        limits:
+          cpus: "0.05"
+          memory: 32m
+        reservations:
+          cpus: "0.02"
+          memory: 16m
+    command: >
+      --device-name sensor-low
+      --device-tier low
+      --resource-multiplier 20.0
+      --output /app/results/sensor_low.json
+      --mode full
+      --iterations 10
+    volumes:
+      - results:/app/results
+    networks:
+      - ics-network
+
+  device-actuator-low:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: ics-actuator-low
+    deploy:
+      resources:
+        limits:
+          cpus: "0.10"
+          memory: 32m
+        reservations:
+          cpus: "0.05"
+          memory: 16m
+    command: >
+      --device-name actuator-low
+      --device-tier low
+      --resource-multiplier 10.0
+      --output /app/results/actuator_low.json
+      --mode full
+      --iterations 10
+    volumes:
+      - results:/app/results
+    networks:
+      - ics-network
+
+  # === MEDIUM-RESOURCE DEVICES (Modern RTUs) ===
+  # Simulates: 256 KB-2 MB RAM, 200-500 MHz CPU
+  device-rtu-medium:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: ics-rtu-medium
+    deploy:
+      resources:
+        limits:
+          cpus: "0.30"
+          memory: 64m
+        reservations:
+          cpus: "0.10"
+          memory: 32m
+    command: >
+      --device-name rtu-medium
+      --device-tier medium
+      --resource-multiplier 3.0
+      --output /app/results/rtu_medium.json
+      --mode full
+      --iterations 15
+    volumes:
+      - results:/app/results
+    networks:
+      - ics-network
+
+  device-rtu-medium-2:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: ics-rtu-medium-2
+    deploy:
+      resources:
+        limits:
+          cpus: "0.50"
+          memory: 128m
+        reservations:
+          cpus: "0.20"
+          memory: 64m
+    command: >
+      --device-name rtu-medium-2
+      --device-tier medium
+      --resource-multiplier 2.0
+      --output /app/results/rtu_medium_2.json
+      --mode full
+      --iterations 15
+    volumes:
+      - results:/app/results
+    networks:
+      - ics-network
+
+  # === HIGH-RESOURCE DEVICES (PLCs, SCADA) ===
+  # Simulates: 4-16 MB RAM, 1-2 GHz CPU
+  device-plc-high:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: ics-plc-high
+    deploy:
+      resources:
+        limits:
+          cpus: "1.0"
+          memory: 256m
+        reservations:
+          cpus: "0.50"
+          memory: 128m
+    command: >
+      --device-name plc-high
+      --device-tier high
+      --resource-multiplier 1.0
+      --output /app/results/plc_high.json
+      --mode full
+      --iterations 20
+    volumes:
+      - results:/app/results
+    networks:
+      - ics-network
+
+  device-scada-high:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: ics-scada-high
+    deploy:
+      resources:
+        limits:
+          cpus: "2.0"
+          memory: 512m
+        reservations:
+          cpus: "1.0"
+          memory: 256m
+    command: >
+      --device-name scada-high
+      --device-tier high
+      --resource-multiplier 0.5
+      --output /app/results/scada_high.json
+      --mode full
+      --iterations 20
+    volumes:
+      - results:/app/results
+    networks:
+      - ics-network
+
+  # === SCENARIO-SPECIFIC BENCHMARKS ===
+  scenario-water:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: ics-scenario-water
+    deploy:
+      resources:
+        limits:
+          cpus: "1.0"
+          memory: 256m
+    command: >
+      --device-name scenario-water
+      --device-tier high
+      --resource-multiplier 1.0
+      --output /app/results/scenario_water.json
+      --mode scenario
+      --scenario water_treatment
+      --iterations 15
+    volumes:
+      - results:/app/results
+    networks:
+      - ics-network
+
+  scenario-manufacturing:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: ics-scenario-manufacturing
+    deploy:
+      resources:
+        limits:
+          cpus: "1.0"
+          memory: 256m
+    command: >
+      --device-name scenario-manufacturing
+      --device-tier high
+      --resource-multiplier 1.0
+      --output /app/results/scenario_manufacturing.json
+      --mode scenario
+      --scenario manufacturing
+      --iterations 15
+    volumes:
+      - results:/app/results
+    networks:
+      - ics-network
+
+  scenario-power:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: ics-scenario-power
+    deploy:
+      resources:
+        limits:
+          cpus: "1.0"
+          memory: 256m
+    command: >
+      --device-name scenario-power
+      --device-tier high
+      --resource-multiplier 1.0
+      --output /app/results/scenario_power.json
+      --mode scenario
+      --scenario power_substation
+      --iterations 15
+    volumes:
+      - results:/app/results
+    networks:
+      - ics-network
+
+  scenario-pipeline:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: ics-scenario-pipeline
+    deploy:
+      resources:
+        limits:
+          cpus: "1.0"
+          memory: 256m
+    command: >
+      --device-name scenario-pipeline
+      --device-tier high
+      --resource-multiplier 1.0
+      --output /app/results/scenario_pipeline.json
+      --mode scenario
+      --scenario oil_gas_pipeline
+      --iterations 15
+    volumes:
+      - results:/app/results
+    networks:
+      - ics-network
+
+  scenario-building:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: ics-scenario-building
+    deploy:
+      resources:
+        limits:
+          cpus: "1.0"
+          memory: 256m
+    command: >
+      --device-name scenario-building
+      --device-tier high
+      --resource-multiplier 1.0
+      --output /app/results/scenario_building.json
+      --mode scenario
+      --scenario building_automation
+      --iterations 15
+    volumes:
+      - results:/app/results
+    networks:
+      - ics-network
+
+  # === DETERMINISM ANALYSIS ===
+  determinism-analysis:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: ics-determinism
+    deploy:
+      resources:
+        limits:
+          cpus: "1.0"
+          memory: 256m
+    command: >
+      --device-name determinism
+      --device-tier high
+      --resource-multiplier 1.0
+      --output /app/results/determinism.json
+      --mode determinism
+      --iterations 50
+    volumes:
+      - results:/app/results
+    networks:
+      - ics-network
+
+  # === ATTACK SIMULATIONS ===
+  attack-simulation:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: ics-attacks
+    deploy:
+      resources:
+        limits:
+          cpus: "1.0"
+          memory: 256m
+    command: >
+      --device-name attacks
+      --device-tier high
+      --resource-multiplier 1.0
+      --output /app/results/attacks.json
+      --mode attacks
+      --iterations 20
+    volumes:
+      - results:/app/results
+    networks:
+      - ics-network
+
+volumes:
+  results:
+    driver: local
+    driver_opts:
+      type: none
+      o: bind
+      device: ${RESULTS_DIR:-./results}
+
+networks:
+  ics-network:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.28.0.0/16

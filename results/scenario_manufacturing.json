@@ -1,0 +1,308 @@
+{
+  "device_name": "scenario-manufacturing",
+  "device_tier": "high",
+  "resource_multiplier": 1.0,
+  "timestamp": 1771773429.8164694,
+  "mode": "scenario",
+  "scenario": {
+    "scenario": "Manufacturing Assembly Line",
+    "devices": [
+      {
+        "name": "PLC-Robot-1",
+        "type": "plc",
+        "tier": "high",
+        "cpu_mhz": 1500,
+        "ram_kb": 8192,
+        "combos": {
+          "kyber512+chacha20_poly1305": {
+            "handshake_time": 0.0017212549973919522,
+            "protect_mean": 1.378170036332449e-05,
+            "protect_p95": 2.1906497931922812e-05,
+            "protect_p99": 5.0444499574950845e-05,
+            "meets_deadline": true
+          },
+          "kyber512+aes256_gcm": {
+            "handshake_time": 0.00043052300316048786,
+            "protect_mean": 9.254100041289348e-06,
+            "protect_p95": 1.1642697063507521e-05,
+            "protect_p99": 2.1274940954754113e-05,
+            "meets_deadline": true
+          },
+          "kyber768+chacha20_poly1305": {
+            "handshake_time": 0.0006250100013858173,
+            "protect_mean": 8.19094948383281e-06,
+            "protect_p95": 9.449850585951939e-06,
+            "protect_p99": 1.3505969509424169e-05,
+            "meets_deadline": true
+          },
+          "kyber768+aes256_gcm": {
+            "handshake_time": 0.0006246459997782949,
+            "protect_mean": 8.482299926981796e-06,
+            "protect_p95": 9.955800123861996e-06,
+            "protect_p99": 1.4619157809647723e-05,
+            "meets_deadline": true
+          }
+        }
+      },
+      {
+        "name": "PLC-Robot-2",
+        "type": "plc",
+        "tier": "high",
+        "cpu_mhz": 1500,
+        "ram_kb": 8192,
+        "combos": {
+          "kyber512+chacha20_poly1305": {
+            "handshake_time": 0.0003860040014842525,
+            "protect_mean": 8.934399920690339e-06,
+            "protect_p95": 1.3095048598188449e-05,
+            "protect_p99": 2.1592611701635165e-05,
+            "meets_deadline": true
+          },
+          "kyber512+aes256_gcm": {
+            "handshake_time": 0.0003902440003002994,
+            "protect_mean": 9.79350006673485e-06,
+            "protect_p95": 1.4218899741536013e-05,
+            "protect_p99": 2.133098125341347e-05,
+            "meets_deadline": true
+          },
+          "kyber768+chacha20_poly1305": {
+            "handshake_time": 0.0006184710000525229,
+            "protect_mean": 8.515500121575315e-06,
+            "protect_p95": 1.3139701877662446e-05,
+            "protect_p99": 1.3727940495300572e-05,
+            "meets_deadline": true
+          },
+          "kyber768+aes256_gcm": {
+            "handshake_time": 0.0006230110011529177,
+            "protect_mean": 8.590500328864437e-06,
+            "protect_p95": 1.2435098506102811e-05,
+            "protect_p99": 2.0112619567953504e-05,
+            "meets_deadline": true
+          }
+        }
+      },
+      {
+        "name": "PLC-Robot-3",
+        "type": "plc",
+        "tier": "high",
+        "cpu_mhz": 1500,
+        "ram_kb": 8192,
+        "combos": {
+          "kyber512+chacha20_poly1305": {
+            "handshake_time": 0.0003838260017801076,
+            "protect_mean": 7.885799641371705e-06,
+            "protect_p95": 8.78160008142004e-06,
+            "protect_p99": 1.1663520017464175e-05,
+            "meets_deadline": true
+          },
+          "kyber512+aes256_gcm": {
+            "handshake_time": 0.0003812890026893001,
+            "protect_mean": 9.079650044441224e-06,
+            "protect_p95": 1.263235189981061e-05,
+            "protect_p99": 2.2441671499109346e-05,
+            "meets_deadline": true
+          },
+          "kyber768+chacha20_poly1305": {
+            "handshake_time": 0.0006162960016808938,
+            "protect_mean": 9.012250302475877e-06,
+            "protect_p95": 1.2049650649714756e-05,
+            "protect_p99": 1.902113053802167e-05,
+            "meets_deadline": true
+          },
+          "kyber768+aes256_gcm": {
+            "handshake_time": 0.000687703002768103,
+            "protect_mean": 2.679964982235106e-05,
+            "protect_p95": 5.5020448962750574e-05,
+            "protect_p99": 0.00026490888983971635,
+            "meets_deadline": true
+          }
+        }
+      },
+      {
+        "name": "PLC-Robot-4",
+        "type": "plc",
+        "tier": "high",
+        "cpu_mhz": 1500,
+        "ram_kb": 8192,
+        "combos": {
+          "kyber512+chacha20_poly1305": {
+            "handshake_time": 0.000389912001992343,
+            "protect_mean": 8.352450277016032e-06,
+            "protect_p95": 1.0180949720961512e-05,
+            "protect_p99": 1.4679391570098225e-05,
+            "meets_deadline": true
+          },
+          "kyber512+aes256_gcm": {
+            "handshake_time": 0.00038580399996135384,
+            "protect_mean": 8.873499973560684e-06,
+            "protect_p95": 1.3711400060856252e-05,
+            "protect_p99": 1.5587080961267928e-05,
+            "meets_deadline": true
+          },
+          "kyber768+chacha20_poly1305": {
+            "handshake_time": 0.0006567850032297429,
+            "protect_mean": 1.2496749877755065e-05,
+            "protect_p95": 1.3916400712332695e-05,
+            "protect_p99": 2.187208090617786e-05,
+            "meets_deadline": true
+          },
+          "kyber768+aes256_gcm": {
+            "handshake_time": 0.0006353360004140995,
+            "protect_mean": 8.799749775789677e-06,
+            "protect_p95": 1.5045449799799828e-05,
+            "protect_p99": 1.7165091230708635e-05,
+            "meets_deadline": true
+          }
+        }
+      },
+      {
+        "name": "PLC-Robot-5",
+        "type": "plc",
+        "tier": "high",
+        "cpu_mhz": 1500,
+        "ram_kb": 8192,
+        "combos": {
+          "kyber512+chacha20_poly1305": {
+            "handshake_time": 0.0003897560018231161,
+            "protect_mean": 9.08954971237108e-06,
+            "protect_p95": 1.1229498522880024e-05,
+            "protect_p99": 1.4277100162871643e-05,
+            "meets_deadline": true
+          },
+          "kyber512+aes256_gcm": {
+            "handshake_time": 0.0003877099989040289,
+            "protect_mean": 8.038100531848613e-06,
+            "protect_p95": 9.284499537898232e-06,
+            "protect_p99": 1.3730500213569022e-05,
+            "meets_deadline": true
+          },
+          "kyber768+chacha20_poly1305": {
+            "handshake_time": 0.0006179199990583584,
+            "protect_mean": 7.978300163813402e-06,
+            "protect_p95": 9.48389915720327e-06,
+            "protect_p99": 1.2491979832702777e-05,
+            "meets_deadline": true
+          },
+          "kyber768+aes256_gcm": {
+            "handshake_time": 0.0006293609985732473,
+            "protect_mean": 1.2167350178060587e-05,
+            "protect_p95": 1.318075010203757e-05,
+            "protect_p99": 2.0062551629962387e-05,
+            "meets_deadline": true
+          }
+        }
+      },
+      {
+        "name": "PLC-Robot-6",
+        "type": "plc",
+        "tier": "high",
+        "cpu_mhz": 1500,
+        "ram_kb": 8192,
+        "combos": {
+          "kyber512+chacha20_poly1305": {
+            "handshake_time": 0.0003981869995186571,
+            "protect_mean": 1.0823900083778426e-05,
+            "protect_p95": 1.3850797586201231e-05,
+            "protect_p99": 2.017095848714233e-05,
+            "meets_deadline": true
+          },
+          "kyber512+aes256_gcm": {
+            "handshake_time": 0.00039723000008962117,
+            "protect_mean": 1.1272900155745447e-05,
+            "protect_p95": 1.4264851051848385e-05,
+            "protect_p99": 1.7788968689274038e-05,
+            "meets_deadline": true
+          },
+          "kyber768+chacha20_poly1305": {
+            "handshake_time": 0.0006396879980457015,
+            "protect_mean": 1.0408250818727539e-05,
+            "protect_p95": 1.4181800361257048e-05,
+            "protect_p99": 1.7097161326091733e-05,
+            "meets_deadline": true
+          },
+          "kyber768+aes256_gcm": {
+            "handshake_time": 0.0006407059991033748,
+            "protect_mean": 8.467549923807382e-06,
+            "protect_p95": 1.0340952576370918e-05,
+            "protect_p99": 1.8532989925006393e-05,
+            "meets_deadline": true
+          }
+        }
+      },
+      {
+        "name": "PLC-Conveyor-1",
+        "type": "plc",
+        "tier": "high",
+        "cpu_mhz": 1000,
+        "ram_kb": 4096,
+        "combos": {
+          "kyber512+chacha20_poly1305": {
+            "handshake_time": 0.0005799270002171397,
+            "protect_mean": 8.704400534043088e-06,
+            "protect_p95": 1.0871049016714105e-05,
+            "protect_p99": 2.040220948401837e-05,
+            "meets_deadline": true
+          },
+          "kyber512+aes256_gcm": {
+            "handshake_time": 0.0005684150019078515,
+            "protect_mean": 1.3002799641981256e-05,
+            "protect_p95": 3.0353202237165547e-05,
+            "protect_p99": 4.6073040502960765e-05,
+            "meets_deadline": true
+          },
+          "kyber768+chacha20_poly1305": {
+            "handshake_time": 0.0009282149985665455,
+            "protect_mean": 8.39200019981945e-06,
+            "protect_p95": 9.645852514950098e-06,
+            "protect_p99": 1.5495571824430946e-05,
+            "meets_deadline": true
+          },
+          "kyber768+aes256_gcm": {
+            "handshake_time": 0.0009503049986960832,
+            "protect_mean": 9.027849591802805e-06,
+            "protect_p95": 1.670809779170668e-05,
+            "protect_p99": 2.0388018274388735e-05,
+            "meets_deadline": true
+          }
+        }
+      },
+      {
+        "name": "PLC-Conveyor-2",
+        "type": "plc",
+        "tier": "high",
+        "cpu_mhz": 1000,
+        "ram_kb": 4096,
+        "combos": {
+          "kyber512+chacha20_poly1305": {
+            "handshake_time": 0.0005777269980171695,
+            "protect_mean": 8.23774971649982e-06,
+            "protect_p95": 1.1709399404935541e-05,
+            "protect_p99": 1.3797878054901954e-05,
+            "meets_deadline": true
+          },
+          "kyber512+aes256_gcm": {
+            "handshake_time": 0.0005682070004695561,
+            "protect_mean": 8.837749737722333e-06,
+            "protect_p95": 1.2830548803322019e-05,
+            "protect_p99": 1.5179709880612787e-05,
+            "meets_deadline": true
+          },
+          "kyber768+chacha20_poly1305": {
+            "handshake_time": 0.0009171070014417637,
+            "protect_mean": 7.838000783522148e-06,
+            "protect_p95": 8.55489997775294e-06,
+            "protect_p99": 1.1106979945907366e-05,
+            "meets_deadline": true
+          },
+          "kyber768+aes256_gcm": {
+            "handshake_time": 0.0009190899982058909,
+            "protect_mean": 1.0132600436918437e-05,
+            "protect_p95": 1.6173350559256526e-05,
+            "protect_p99": 3.653147196018832e-05,
+            "meets_deadline": true
+          }
+        }
+      }
+    ]
+  }
+}

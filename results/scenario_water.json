@@ -1,0 +1,308 @@
+{
+  "device_name": "scenario-water",
+  "device_tier": "high",
+  "resource_multiplier": 1.0,
+  "timestamp": 1771773429.6988566,
+  "mode": "scenario",
+  "scenario": {
+    "scenario": "Water Treatment Plant",
+    "devices": [
+      {
+        "name": "PLC-Pump-1",
+        "type": "plc",
+        "tier": "high",
+        "cpu_mhz": 1000,
+        "ram_kb": 8192,
+        "combos": {
+          "kyber512+chacha20_poly1305": {
+            "handshake_time": 0.0018164399989473168,
+            "protect_mean": 1.5842449829506223e-05,
+            "protect_p95": 3.922759988199689e-05,
+            "protect_p99": 6.331352091365257e-05,
+            "meets_deadline": true
+          },
+          "kyber512+aes256_gcm": {
+            "handshake_time": 0.0006035589976818301,
+            "protect_mean": 9.225950088875834e-06,
+            "protect_p95": 1.243625119968784e-05,
+            "protect_p99": 2.1529650766751715e-05,
+            "meets_deadline": true
+          },
+          "kyber768+chacha20_poly1305": {
+            "handshake_time": 0.000955116000113776,
+            "protect_mean": 8.884149974619503e-06,
+            "protect_p95": 1.0999352343787912e-05,
+            "protect_p99": 1.8999870335392174e-05,
+            "meets_deadline": true
+          },
+          "kyber768+aes256_gcm": {
+            "handshake_time": 0.0009336069997516461,
+            "protect_mean": 9.06035002117278e-06,
+            "protect_p95": 1.0725197171268526e-05,
+            "protect_p99": 1.773544045136076e-05,
+            "meets_deadline": true
+          }
+        }
+      },
+      {
+        "name": "PLC-Pump-2",
+        "type": "plc",
+        "tier": "high",
+        "cpu_mhz": 1000,
+        "ram_kb": 8192,
+        "combos": {
+          "kyber512+chacha20_poly1305": {
+            "handshake_time": 0.0005802980012958869,
+            "protect_mean": 9.607249739929103e-06,
+            "protect_p95": 1.309835006395588e-05,
+            "protect_p99": 1.6858070048328947e-05,
+            "meets_deadline": true
+          },
+          "kyber512+aes256_gcm": {
+            "handshake_time": 0.0005768890005128924,
+            "protect_mean": 8.995599455374758e-06,
+            "protect_p95": 1.1732799794117457e-05,
+            "protect_p99": 1.4784957929805382e-05,
+            "meets_deadline": true
+          },
+          "kyber768+chacha20_poly1305": {
+            "handshake_time": 0.000924574000237044,
+            "protect_mean": 8.294199869851581e-06,
+            "protect_p95": 9.29725101741497e-06,
+            "protect_p99": 1.3633049748023033e-05,
+            "meets_deadline": true
+          },
+          "kyber768+aes256_gcm": {
+            "handshake_time": 0.000940965001063887,
+            "protect_mean": 9.600599696568679e-06,
+            "protect_p95": 1.7924749045050713e-05,
+            "protect_p99": 2.935135089501271e-05,
+            "meets_deadline": true
+          }
+        }
+      },
+      {
+        "name": "PLC-Valve-1",
+        "type": "plc",
+        "tier": "high",
+        "cpu_mhz": 800,
+        "ram_kb": 4096,
+        "combos": {
+          "kyber512+chacha20_poly1305": {
+            "handshake_time": 0.0007106080010998994,
+            "protect_mean": 8.906099537853152e-06,
+            "protect_p95": 1.4666550669062419e-05,
+            "protect_p99": 1.634691052458947e-05,
+            "meets_deadline": true
+          },
+          "kyber512+aes256_gcm": {
+            "handshake_time": 0.0007045550009934232,
+            "protect_mean": 8.930349940783344e-06,
+            "protect_p95": 1.3824547932017597e-05,
+            "protect_p99": 1.7496110231149935e-05,
+            "meets_deadline": true
+          },
+          "kyber768+chacha20_poly1305": {
+            "handshake_time": 0.0011481760011520237,
+            "protect_mean": 8.190899643523153e-06,
+            "protect_p95": 9.316599243902607e-06,
+            "protect_p99": 1.5132119951886115e-05,
+            "meets_deadline": true
+          },
+          "kyber768+aes256_gcm": {
+            "handshake_time": 0.001145575999544235,
+            "protect_mean": 8.474749847664498e-06,
+            "protect_p95": 1.2504849837569057e-05,
+            "protect_p99": 1.4843368953734167e-05,
+            "meets_deadline": true
+          }
+        }
+      },
+      {
+        "name": "PLC-Valve-2",
+        "type": "plc",
+        "tier": "high",
+        "cpu_mhz": 800,
+        "ram_kb": 4096,
+        "combos": {
+          "kyber512+chacha20_poly1305": {
+            "handshake_time": 0.0007048480001685675,
+            "protect_mean": 8.746349885768723e-06,
+            "protect_p95": 1.2586751654453112e-05,
+            "protect_p99": 1.423975041689118e-05,
+            "meets_deadline": true
+          },
+          "kyber512+aes256_gcm": {
+            "handshake_time": 0.0007030580018181354,
+            "protect_mean": 8.349249947059434e-06,
+            "protect_p95": 1.164059758593794e-05,
+            "protect_p99": 1.2759322344209065e-05,
+            "meets_deadline": true
+          },
+          "kyber768+chacha20_poly1305": {
+            "handshake_time": 0.0011560529965208843,
+            "protect_mean": 8.00949965196196e-06,
+            "protect_p95": 9.369948202220262e-06,
+            "protect_p99": 1.4537188508256795e-05,
+            "meets_deadline": true
+          },
+          "kyber768+aes256_gcm": {
+            "handshake_time": 0.0011486860021250322,
+            "protect_mean": 8.39909989736043e-06,
+            "protect_p95": 1.4241749158827589e-05,
+            "protect_p99": 1.562115081469528e-05,
+            "meets_deadline": true
+          }
+        }
+      },
+      {
+        "name": "PLC-Chemical-1",
+        "type": "plc",
+        "tier": "high",
+        "cpu_mhz": 600,
+        "ram_kb": 4096,
+        "combos": {
+          "kyber512+chacha20_poly1305": {
+            "handshake_time": 0.0009545139982947148,
+            "protect_mean": 8.226649515563623e-06,
+            "protect_p95": 9.578550816513605e-06,
+            "protect_p99": 1.6457310994155692e-05,
+            "meets_deadline": true
+          },
+          "kyber512+aes256_gcm": {
+            "handshake_time": 0.000940590998652624,
+            "protect_mean": 9.431149919691961e-06,
+            "protect_p95": 1.344024803984212e-05,
+            "protect_p99": 1.5997650370991318e-05,
+            "meets_deadline": true
+          },
+          "kyber768+chacha20_poly1305": {
+            "handshake_time": 0.001548418000311358,
+            "protect_mean": 8.565099597035441e-06,
+            "protect_p95": 1.0533651038713295e-05,
+            "protect_p99": 1.922273073432733e-05,
+            "meets_deadline": true
+          },
+          "kyber768+aes256_gcm": {
+            "handshake_time": 0.0015371819972642697,
+            "protect_mean": 1.0072749500977806e-05,
+            "protect_p95": 1.2993250857107347e-05,
+            "protect_p99": 1.898585003800689e-05,
+            "meets_deadline": true
+          }
+        }
+      },
+      {
+        "name": "RTU-Level-1",
+        "type": "rtu",
+        "tier": "medium",
+        "cpu_mhz": 300,
+        "ram_kb": 512,
+        "combos": {
+          "kyber512+chacha20_poly1305": {
+            "handshake_time": 0.0019068770016019698,
+            "protect_mean": 8.963049731391948e-06,
+            "protect_p95": 1.1824498324131133e-05,
+            "protect_p99": 1.8322500800422848e-05,
+            "meets_deadline": true
+          },
+          "kyber512+aes256_gcm": {
+            "handshake_time": 0.001862868000898743,
+            "protect_mean": 9.081150165002327e-06,
+            "protect_p95": 1.4212900714483115e-05,
+            "protect_p99": 1.6962579975370313e-05,
+            "meets_deadline": true
+          },
+          "kyber768+chacha20_poly1305": {
+            "handshake_time": 0.003024081001058221,
+            "protect_mean": 8.443900151178241e-06,
+            "protect_p95": 9.46869786275784e-06,
+            "protect_p99": 1.4160940081637811e-05,
+            "meets_deadline": true
+          },
+          "kyber768+aes256_gcm": {
+            "handshake_time": 0.0030271870018623304,
+            "protect_mean": 8.311700003105216e-06,
+            "protect_p95": 9.764199239725717e-06,
+            "protect_p99": 1.441844116925494e-05,
+            "meets_deadline": true
+          }
+        }
+      },
+      {
+        "name": "RTU-Flow-1",
+        "type": "rtu",
+        "tier": "medium",
+        "cpu_mhz": 300,
+        "ram_kb": 512,
+        "combos": {
+          "kyber512+chacha20_poly1305": {
+            "handshake_time": 0.0018675329993129708,
+            "protect_mean": 9.243649583368096e-06,
+            "protect_p95": 1.77748497662833e-05,
+            "protect_p99": 2.240856811113189e-05,
+            "meets_deadline": true
+          },
+          "kyber512+aes256_gcm": {
+            "handshake_time": 0.0018777340010274202,
+            "protect_mean": 8.684100248501635e-06,
+            "protect_p95": 1.0375548481533777e-05,
+            "protect_p99": 1.862231078121111e-05,
+            "meets_deadline": true
+          },
+          "kyber768+chacha20_poly1305": {
+            "handshake_time": 0.003057177000300726,
+            "protect_mean": 9.152700113190803e-06,
+            "protect_p95": 1.239729972439819e-05,
+            "protect_p99": 2.1947460336377827e-05,
+            "meets_deadline": true
+          },
+          "kyber768+aes256_gcm": {
+            "handshake_time": 0.0030582290019083302,
+            "protect_mean": 9.921150376612786e-06,
+            "protect_p95": 1.292724955419545e-05,
+            "protect_p99": 2.3571052079205384e-05,
+            "meets_deadline": true
+          }
+        }
+      },
+      {
+        "name": "RTU-pH-1",
+        "type": "rtu",
+        "tier": "medium",
+        "cpu_mhz": 200,
+        "ram_kb": 256,
+        "combos": {
+          "kyber512+chacha20_poly1305": {
+            "handshake_time": 0.0028072599998267833,
+            "protect_mean": 1.4310199912870302e-05,
+            "protect_p95": 2.0607500846381307e-05,
+            "protect_p99": 2.8792697921744534e-05,
+            "meets_deadline": true
+          },
+          "kyber512+aes256_gcm": {
+            "handshake_time": 0.002801441001793137,
+            "protect_mean": 1.5714649998699314e-05,
+            "protect_p95": 1.9146552403981342e-05,
+            "protect_p99": 2.8974109045520874e-05,
+            "meets_deadline": true
+          },
+          "kyber768+chacha20_poly1305": {
+            "handshake_time": 0.004610685002262471,
+            "protect_mean": 1.0881749767577276e-05,
+            "protect_p95": 1.3626949839817835e-05,
+            "protect_p99": 2.393178834608987e-05,
+            "meets_deadline": true
+          },
+          "kyber768+aes256_gcm": {
+            "handshake_time": 0.004601171000103932,
+            "protect_mean": 6.637909991695779e-05,
+            "protect_p95": 8.883530135790426e-05,
+            "protect_p99": 0.000878479859748039,
+            "meets_deadline": true
+          }
+        }
+      }
+    ]
+  }
+}
