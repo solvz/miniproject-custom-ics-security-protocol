@@ -361,6 +361,7 @@ SIDEBAR = dbc.Nav(
         dbc.NavLink("Security Analysis", href="/security", active="exact"),
         dbc.NavLink("Scenarios", href="/scenarios", active="exact"),
         dbc.NavLink("Testbed Results", href="/testbed", active="exact"),
+        dbc.NavLink("System Architecture", href="/architecture", active="exact"),
         dbc.NavLink("Gallery", href="/gallery", active="exact"),
         html.Hr(),
         dbc.NavLink("Documentation", href="/docs", active="partial"),
@@ -565,6 +566,91 @@ def page_gallery():
 
 
 # ========================================================================
+# SYSTEM ARCHITECTURE PAGE
+# ========================================================================
+
+_ARCH_DIAGRAMS = [
+    {
+        "file": "arch_high_level.png",
+        "title": "High-Level Architecture",
+        "desc": (
+            "The framework operates as a transparent middleware between the Modbus application layer "
+            "and TCP transport. SCADA servers, HMIs, PLCs, and sensors communicate through the "
+            "ModbusCryptoMiddleware without any changes to existing Modbus implementations. "
+            "Session keys are established via Kyber-768 KEM, derived through HKDF-SHA256, "
+            "managed with automatic rotation, and used for ChaCha20-Poly1305 per-packet AEAD encryption."
+        ),
+    },
+    {
+        "file": "arch_four_layers.png",
+        "title": "Four-Layer Cryptographic Stack",
+        "desc": (
+            "Layer 1 (PQC KEM): Kyber-768 performs a quantum-resistant key exchange producing a 32-byte shared secret. "
+            "Layer 2 (KDF): HKDF-SHA256 derives the session master key from the shared secret with a random salt. "
+            "Layer 3 (Key Management): A hierarchical key tree derives unique per-packet keys and handles automatic rotation every 3600s or 1M packets. "
+            "Layer 4 (AEAD): ChaCha20-Poly1305 encrypts each Modbus PDU and produces a 16-byte authentication tag."
+        ),
+    },
+    {
+        "file": "arch_session_lifecycle.png",
+        "title": "Session Lifecycle & Packet Protection",
+        "desc": (
+            "Session establishment is a one-time Kyber-768 KEM handshake completed in under 1 ms on high-tier devices. "
+            "The server generates a keypair, sends the public key (1,184 B), the client encapsulates a shared secret "
+            "and returns the ciphertext (1,088 B). Both sides then derive the same session key via HKDF. "
+            "For every subsequent packet, a unique per-packet key is derived using the sequence number, "
+            "the PDU is encrypted with ChaCha20-Poly1305, and the MBAP header is bound as authenticated associated data (AAD)."
+        ),
+    },
+    {
+        "file": "arch_key_hierarchy.png",
+        "title": "Key Hierarchy & Rotation",
+        "desc": (
+            "The 32-byte Kyber shared secret feeds into HKDF to produce the session master key. "
+            "Each packet gets a unique encryption key derived from the master key and the packet's sequence number. "
+            "If any single packet key is compromised, only that one packet is exposed — all others remain secure. "
+            "The session master key rotates automatically after 3600 seconds, 1 million packets, or 1 GB of data."
+        ),
+    },
+    {
+        "file": "arch_deployment.png",
+        "title": "Real-World Deployment Model",
+        "desc": (
+            "Crypto gateways are placed at the control center and each field site, handling all PQC handshakes transparently. "
+            "High-powered PLCs and SCADA servers use Kyber-768 + ChaCha20-Poly1305 (default), "
+            "while legacy 50 MHz sensors fall back to Kyber-512 + Ascon-128. "
+            "MBAP headers remain in cleartext for routing compatibility with existing industrial switches — "
+            "protected and unprotected devices can coexist during gradual migration."
+        ),
+    },
+]
+
+
+def page_architecture():
+    """System Architecture page with exported diagram images and explanations."""
+    cards = []
+    for diag in _ARCH_DIAGRAMS:
+        cards.append(html.Div([
+            html.H4(diag["title"], className="text-info mt-4 mb-2"),
+            html.P(diag["desc"], className="text-muted mb-3", style={"fontSize": "0.95em", "lineHeight": "1.6"}),
+            html.Img(
+                src=f"/assets/{diag['file']}",
+                style={"width": "100%", "maxWidth": "1200px", "borderRadius": "8px",
+                       "border": "1px solid #444", "marginBottom": "30px"},
+            ),
+        ]))
+    return html.Div([
+        html.H3("System Architecture", className="mb-2"),
+        html.P(
+            "Hybrid post-quantum cryptographic framework for securing Modbus TCP in ICS environments. "
+            "Selected configuration: Kyber-768 + ChaCha20-Poly1305 + HKDF-SHA256.",
+            className="text-muted mb-4",
+        ),
+        *cards,
+    ])
+
+
+# ========================================================================
 # DOCUMENTATION PAGE (with inner sidebar + Mermaid support)
 # ========================================================================
 
@@ -623,7 +709,7 @@ resizeObserver.observe(document.body);
                 srcDoc=srcdoc,
                 style={
                     "width": "100%", "border": "none",
-                    "minHeight": "300px", "height": "450px",
+                    "minHeight": "500px", "height": "650px",
                     "backgroundColor": "transparent",
                 },
             ))
@@ -728,6 +814,7 @@ def display_page(pathname):
         "/security": page_security,
         "/scenarios": page_scenarios,
         "/testbed": page_testbed,
+        "/architecture": page_architecture,
         "/gallery": page_gallery,
     }
     if pathname in pages:

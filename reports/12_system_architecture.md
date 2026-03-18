@@ -23,14 +23,15 @@ graph TB
     subgraph "Hybrid Crypto Middleware"
         MW["ModbusCryptoMiddleware"]
         
-        subgraph "Session Establishment"
+        subgraph "Session Establishment (one-time)"
             PQC["CRYSTALS-Kyber-768<br/>(Lattice KEM, NIST Level 3)"]
             KDF["HKDF-SHA256<br/>(RFC 5869)"]
         end
         
-        subgraph "Per-Packet Protection"
-            SYM["ChaCha20-Poly1305<br/>(RFC 8439 AEAD)"]
+        subgraph "Per-Packet Protection (every packet)"
             KM["Key Manager<br/>(Rotation + Per-Packet Keys)"]
+            ENC["Encrypt: ChaCha20-Poly1305<br/>(outgoing PDU → ciphertext + tag)"]
+            DEC["Decrypt: ChaCha20-Poly1305<br/>(incoming ciphertext → verified PDU)"]
         end
     end
 
@@ -38,18 +39,20 @@ graph TB
         TCP["Modbus TCP"]
     end
 
-    HMI <--> MW
-    SCADA <--> MW
-    PLC <--> MW
-    MW <--> TCP
+    HMI <-->|"plaintext commands"| MW
+    SCADA <-->|"plaintext commands"| MW
+    PLC <-->|"plaintext commands"| MW
+    MW <-->|"encrypted packets"| TCP
 
     PQC -->|"32-byte shared secret"| KDF
     KDF -->|"session key"| KM
-    KM -->|"per-packet key"| SYM
+    KM -->|"per-packet key"| ENC
+    KM -->|"per-packet key"| DEC
 
     style MW fill:#1a73e8,color:#fff
     style PQC fill:#e65100,color:#fff
-    style SYM fill:#2e7d32,color:#fff
+    style ENC fill:#2e7d32,color:#fff
+    style DEC fill:#1b5e20,color:#fff
     style KDF fill:#6a1b9a,color:#fff
     style KM fill:#00695c,color:#fff
 ```
