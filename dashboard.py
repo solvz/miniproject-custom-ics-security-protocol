@@ -360,12 +360,7 @@ SIDEBAR = dbc.Nav(
         dbc.NavLink("Testbed Results", href="/testbed", active="exact"),
         dbc.NavLink("Gallery", href="/gallery", active="exact"),
         html.Hr(),
-        html.Small("Documentation", className="text-muted ms-3 mb-1"),
-        dbc.NavLink("Reports", href="/reports", active="exact"),
-        dbc.NavLink("Testbed Docs", href="/testbed-docs", active="exact"),
-        dbc.NavLink("Standards", href="/standards", active="exact"),
-        dbc.NavLink("Conclusion", href="/conclusion", active="exact"),
-        dbc.NavLink("Protocol Guide", href="/protocol-guide", active="exact"),
+        dbc.NavLink("Documentation", href="/docs", active="partial"),
     ],
     vertical=True,
     pills=True,
@@ -567,7 +562,7 @@ def page_gallery():
 
 
 # ========================================================================
-# DOCUMENTATION PAGES
+# DOCUMENTATION PAGE (with inner sidebar)
 # ========================================================================
 
 def _load_markdown(filename):
@@ -578,58 +573,85 @@ def _load_markdown(filename):
     return f"*File not found: {filename}*"
 
 
-_MD_STYLE = {"maxHeight": "78vh", "overflowY": "auto", "padding": "20px",
+_MD_STYLE = {"maxHeight": "74vh", "overflowY": "auto", "padding": "20px",
              "backgroundColor": "#2b2b2b", "borderRadius": "5px", "marginTop": "10px"}
 
+# Static doc sections always available
+_STATIC_DOCS = [
+    {"label": "Testbed Docs",    "key": "testbed-docs",    "file": "08_testbed_documentation.md",     "title": "Testbed Documentation"},
+    {"label": "Standards",       "key": "standards",       "file": "09_thresholds_standards.md",       "title": "Standards Compliance & Thresholds"},
+    {"label": "Conclusion",      "key": "conclusion",      "file": "10_conclusion.md",                 "title": "Conclusion"},
+    {"label": "Protocol Guide",  "key": "protocol-guide",  "file": "11_complete_protocol_guide.md",    "title": "Complete Protocol Guide"},
+]
 
-def page_reports():
+
+def _build_doc_inner_sidebar(active_key):
+    """Build the secondary sidebar for the documentation page."""
+    links = [html.P("Reports", className="text-muted small mb-1 mt-2 ms-2", style={"fontWeight": "600"})]
+
+    # Dynamic report files
     report_files = sorted(REPORTS_DIR.glob("*.md")) if REPORTS_DIR.exists() else []
-    if not report_files:
-        return html.P("No reports found. Run the benchmark suite first.")
-
-    tabs = []
     for rf in report_files:
-        # Build readable tab label from filename
         parts = rf.stem.split("_", 1)
-        display = parts[1].replace("_", " ").title() if len(parts) > 1 else rf.stem
-        tabs.append(dcc.Tab(
-            label=display,
-            children=html.Div(dcc.Markdown(rf.read_text()), style=_MD_STYLE),
-            style={"backgroundColor": "#303030", "color": "#e0e0e0", "padding": "6px 12px"},
-            selected_style={"backgroundColor": "#375a7f", "color": "#fff", "padding": "6px 12px"},
-        ))
+        label = parts[1].replace("_", " ").title() if len(parts) > 1 else rf.stem
+        key = f"report-{rf.stem}"
+        links.append(
+            dbc.NavLink(label, href=f"/docs/{key}",
+                        active=(active_key == key),
+                        className="py-1")
+        )
 
+    links.append(html.Hr(className="my-2"))
+    links.append(html.P("Reference", className="text-muted small mb-1 ms-2", style={"fontWeight": "600"}))
+
+    for doc in _STATIC_DOCS:
+        links.append(
+            dbc.NavLink(doc["label"], href=f"/docs/{doc['key']}",
+                        active=(active_key == doc["key"]),
+                        className="py-1")
+        )
+
+    return dbc.Nav(links, vertical=True, pills=True,
+                   style={"borderRight": "1px solid #444", "minHeight": "70vh", "paddingRight": "8px"})
+
+
+def _doc_content(section_key):
+    """Return the content element for a given doc section key."""
+    # Check static docs first
+    for doc in _STATIC_DOCS:
+        if section_key == doc["key"]:
+            return html.Div([
+                html.H4(doc["title"]),
+                html.Div(dcc.Markdown(_load_markdown(doc["file"])), style=_MD_STYLE),
+            ])
+
+    # Check dynamic report files
+    if section_key and section_key.startswith("report-"):
+        stem = section_key[len("report-"):]
+        path = REPORTS_DIR / f"{stem}.md"
+        if path.exists():
+            parts = stem.split("_", 1)
+            title = parts[1].replace("_", " ").title() if len(parts) > 1 else stem
+            return html.Div([
+                html.H4(title),
+                html.Div(dcc.Markdown(path.read_text()), style=_MD_STYLE),
+            ])
+
+    # Default: no selection
     return html.Div([
-        html.H3("Reports"),
-        dcc.Tabs(children=tabs, style={"marginTop": "10px"}),
-    ])
+        html.H4("Documentation", className="text-info"),
+        html.P("Select a document from the sidebar to the left.", className="text-muted mt-3"),
+    ], style={"paddingTop": "40px"})
 
 
-def page_testbed_docs():
+def page_docs(section_key=None):
+    """Documentation page with an inner two-column layout."""
     return html.Div([
-        html.H3("Testbed Documentation"),
-        html.Div(dcc.Markdown(_load_markdown("08_testbed_documentation.md")), style=_MD_STYLE),
-    ])
-
-
-def page_standards():
-    return html.Div([
-        html.H3("Standards Compliance & Thresholds"),
-        html.Div(dcc.Markdown(_load_markdown("09_thresholds_standards.md")), style=_MD_STYLE),
-    ])
-
-
-def page_conclusion():
-    return html.Div([
-        html.H3("Conclusion"),
-        html.Div(dcc.Markdown(_load_markdown("10_conclusion.md")), style=_MD_STYLE),
-    ])
-
-
-def page_protocol_guide():
-    return html.Div([
-        html.H3("Complete Protocol Guide"),
-        html.Div(dcc.Markdown(_load_markdown("11_complete_protocol_guide.md")), style=_MD_STYLE),
+        html.H3("Documentation", className="mb-3"),
+        dbc.Row([
+            dbc.Col(_build_doc_inner_sidebar(section_key), width=3),
+            dbc.Col(_doc_content(section_key), width=9),
+        ]),
     ])
 
 
@@ -649,14 +671,15 @@ def display_page(pathname):
         "/scenarios": page_scenarios,
         "/testbed": page_testbed,
         "/gallery": page_gallery,
-        "/reports": page_reports,
-        "/testbed-docs": page_testbed_docs,
-        "/standards": page_standards,
-        "/conclusion": page_conclusion,
-        "/protocol-guide": page_protocol_guide,
     }
-    page_fn = pages.get(pathname, page_overview)
-    return page_fn()
+    if pathname in pages:
+        return pages[pathname]()
+    if pathname == "/docs" or pathname is None:
+        return page_docs()
+    if pathname.startswith("/docs/"):
+        section = pathname[len("/docs/"):]
+        return page_docs(section)
+    return page_overview()
 
 
 # ========================================================================
