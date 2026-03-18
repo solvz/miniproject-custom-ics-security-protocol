@@ -6,6 +6,7 @@ Uses Dash (Plotly) for web-based interactive visualization.
 
 import json
 import os
+import re
 import sys
 from pathlib import Path
 
@@ -53,6 +54,8 @@ app = dash.Dash(
     suppress_callback_exceptions=True,
     title="ICS Hybrid Crypto Dashboard",
 )
+
+
 
 # Dark theme layout for all Plotly figures
 DARK_LAYOUT = dict(
@@ -562,7 +565,7 @@ def page_gallery():
 
 
 # ========================================================================
-# DOCUMENTATION PAGE (with inner sidebar)
+# DOCUMENTATION PAGE (with inner sidebar + Mermaid support)
 # ========================================================================
 
 def _load_markdown(filename):
@@ -576,8 +579,61 @@ def _load_markdown(filename):
 _MD_STYLE = {"maxHeight": "74vh", "overflowY": "auto", "padding": "20px",
              "backgroundColor": "#2b2b2b", "borderRadius": "5px", "marginTop": "10px"}
 
+# Regex to split markdown on ```mermaid ... ``` blocks
+_MERMAID_RE = re.compile(r'```mermaid\s*\n(.*?)```', re.DOTALL)
+
+
+def _render_markdown_with_mermaid(md_text):
+    """
+    Parse markdown text, splitting out ```mermaid``` code blocks
+    and rendering them as self-contained iframes that load mermaid.js
+    independently. This avoids React/Dash DOM conflicts entirely.
+    """
+    parts = _MERMAID_RE.split(md_text)
+    # parts alternates: [text, mermaid_code, text, mermaid_code, ...]
+    children = []
+    for i, part in enumerate(parts):
+        if i % 2 == 0:
+            # Regular markdown
+            stripped = part.strip()
+            if stripped:
+                children.append(dcc.Markdown(stripped))
+        else:
+            # Mermaid diagram — render inside an isolated iframe
+            mermaid_code = part.strip().replace('`', '\\`').replace('${', '\\${')
+            # Escape for embedding in HTML
+            import html as html_mod
+            safe_code = html_mod.escape(part.strip())
+            srcdoc = f'''<!DOCTYPE html>
+<html><head><style>
+body {{ margin:0; background:transparent; display:flex; justify-content:center; }}
+</style></head><body>
+<pre class="mermaid">{safe_code}</pre>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+mermaid.initialize({{ startOnLoad: true, theme: "dark" }});
+// Auto-resize iframe to fit content
+const resizeObserver = new ResizeObserver(() => {{
+    const h = document.body.scrollHeight;
+    window.parent.postMessage({{ mermaidHeight: h, frameId: "{i}" }}, "*");
+}});
+resizeObserver.observe(document.body);
+</script></body></html>'''
+            children.append(html.Iframe(
+                srcDoc=srcdoc,
+                style={
+                    "width": "100%", "border": "none",
+                    "minHeight": "300px", "height": "450px",
+                    "backgroundColor": "transparent",
+                },
+            ))
+    if not children:
+        children = [dcc.Markdown(md_text)]
+    return children
+
 # Static doc sections always available
 _STATIC_DOCS = [
+    {"label": "System Architecture", "key": "architecture", "file": "12_system_architecture.md", "title": "System Architecture"},
     {"label": "Testbed Docs",    "key": "testbed-docs",    "file": "08_testbed_documentation.md",     "title": "Testbed Documentation"},
     {"label": "Standards",       "key": "standards",       "file": "09_thresholds_standards.md",       "title": "Standards Compliance & Thresholds"},
     {"label": "Conclusion",      "key": "conclusion",      "file": "10_conclusion.md",                 "title": "Conclusion"},
@@ -620,9 +676,10 @@ def _doc_content(section_key):
     # Check static docs first
     for doc in _STATIC_DOCS:
         if section_key == doc["key"]:
+            md_text = _load_markdown(doc["file"])
             return html.Div([
                 html.H4(doc["title"]),
-                html.Div(dcc.Markdown(_load_markdown(doc["file"])), style=_MD_STYLE),
+                html.Div(_render_markdown_with_mermaid(md_text), style=_MD_STYLE),
             ])
 
     # Check dynamic report files
@@ -632,9 +689,10 @@ def _doc_content(section_key):
         if path.exists():
             parts = stem.split("_", 1)
             title = parts[1].replace("_", " ").title() if len(parts) > 1 else stem
+            md_text = path.read_text()
             return html.Div([
                 html.H4(title),
-                html.Div(dcc.Markdown(path.read_text()), style=_MD_STYLE),
+                html.Div(_render_markdown_with_mermaid(md_text), style=_MD_STYLE),
             ])
 
     # Default: no selection
@@ -680,6 +738,7 @@ def display_page(pathname):
         section = pathname[len("/docs/"):]
         return page_docs(section)
     return page_overview()
+
 
 
 # ========================================================================
